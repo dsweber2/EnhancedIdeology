@@ -147,6 +147,9 @@ internal static partial class PreceptPolicy
         "CompanionMounts_MountOwnership",
         // Nikolai's Ideology: Gender Works. Friendship is central (High) vs a distraction from nobler pursuits (Low).
         "NikolaisIdeology_Intimacy",
+        // Ghost in the Machine. DigitalAfterlife -> Expected -> Acceptable -> ColonistsHorrible -> Abhorrent;
+        // Acceptable has the highest default weight and no effects, so it is the neutral.
+        "GITM_Ripscanning",
     ];
     // Issues that copy the axis of an issue from another mod, keyed copy -> original. When the original is loaded,
     // the copy is PositiveOnly and its rungs induce the original's rungs (InducedByPrecept), so the axis counts once.

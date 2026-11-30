@@ -390,6 +390,7 @@ The neutral is the default-weight rung unless the table says otherwise.
 | VXF_XenotypeStrictness | Venerated Xenotype Flexibility | `Tolerant` → `Partial` → `Full` → `Exact` → `Vanilla` | `Full` | all rungs at order 0, so an order override sets loosest to strictest; skipped in opinion and debates when neither faith prefers a xenotype (`PreceptPolicy.IsMootBetween`), because then no rung has an effect |
 | CompanionMounts_MountOwnership | Mount Ownership | `Important` → `Essential` | before `Important` | one-sided; no precept means no personal mounts. Both rungs at order 0, so an order override sets them |
 | NikolaisIdeology_Intimacy | Nikolai's Ideology: Gender Works | `High` → `Low` | between `High` and `Low` | friendship is central vs a distraction from nobler pursuits |
+| GITM_Ripscanning | Ghost in the Machine | `DigitalAfterlife` → `Expected` → `Acceptable` → `ColonistsHorrible` → `Abhorrent` | `Acceptable` | `Acceptable` has weight 1 and no effects; display order is already pro → anti |
 
 
 Rungs on vanilla issues:

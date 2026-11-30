@@ -128,6 +128,28 @@ public class ModIssueLadderTests : SeededTest
         Assert.Equal(0.5f, PreceptLadder.DontCareRank(issue));
     }
 
+    [Fact]
+    public void Ripscanning_IsCuratedAsMoral()
+    {
+        Assert.True(PreceptPolicy.IsCurated("GITM_Ripscanning"));
+        Assert.Equal(PreceptCategory.Moral, PreceptPolicy.CategoryOf(new IssueDef { defName = "GITM_Ripscanning" }));
+    }
+
+    [Fact]
+    public void Ripscanning_RunsProToAnti_AndNeutralIsAcceptable()
+    {
+        var issue = Register("GITM_Ripscanning",
+            ("GITM_Ripscanning_DigitalAfterlife", 10, 0.25f, true), ("GITM_Ripscanning_Expected", 20, 0.25f, true),
+            ("GITM_Ripscanning_Acceptable", 30, 1f, true), ("GITM_Ripscanning_ColonistsHorrible", 40, 0.4f, true),
+            ("GITM_Ripscanning_Abhorrent", 50, 0.3f, true));
+
+        Assert.Equal(
+            ["GITM_Ripscanning_DigitalAfterlife", "GITM_Ripscanning_Expected", "GITM_Ripscanning_Acceptable",
+             "GITM_Ripscanning_ColonistsHorrible", "GITM_Ripscanning_Abhorrent"],
+            RungNames(issue));
+        Assert.Equal(2f, PreceptLadder.DontCareRank(issue));
+    }
+
     [Theory]
     [InlineData("MI_ConversionPower")]
     [InlineData("MI_MeditationFocusGain")]
