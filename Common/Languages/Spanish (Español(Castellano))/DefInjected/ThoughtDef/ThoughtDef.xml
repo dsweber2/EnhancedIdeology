@@ -20,6 +20,10 @@
   <EB_GoodDebate.stages.0.description>Tuvimos un debate estimulante sobre nuestras creencias. Un encuentro de mentes abiertas.</EB_GoodDebate.stages.0.description>
   <EB_BadDebate.stages.0.label>debate herético</EB_BadDebate.stages.0.label>
   <EB_BadDebate.stages.0.description>Tuve que refutar sus creencias desviadas. La diversidad de pensamiento es un veneno.</EB_BadDebate.stages.0.description>
+  <EB_GoodDebateOpinion.stages.0.label>buen debate</EB_GoodDebateOpinion.stages.0.label>
+  <EB_GoodDebateOpinion.stages.0.description>Tuvimos un debate estimulante sobre nuestras creencias. Un encuentro de mentes abiertas.</EB_GoodDebateOpinion.stages.0.description>
+  <EB_BadDebateOpinion.stages.0.label>debate herético</EB_BadDebateOpinion.stages.0.label>
+  <EB_BadDebateOpinion.stages.0.description>Tuve que refutar sus creencias desviadas. La diversidad de pensamiento es un veneno.</EB_BadDebateOpinion.stages.0.description>
   <EB_ProselytizerDebated.stages.0.label>difundió la palabra</EB_ProselytizerDebated.stages.0.label>
   <EB_ProselytizerDebated.stages.0.description>Defendí la verdad de mi fe. Sea cual sea el resultado, el intento en sí fue un acto justo.</EB_ProselytizerDebated.stages.0.description>
   <EB_ProselytizerConverted.stages.0.label>trajo un alma a la fe</EB_ProselytizerConverted.stages.0.label>
@@ -28,6 +32,8 @@
   <EB_ProselytizerFailedConversion.stages.0.description>Intenté traer a alguien a la fe y fracasé. Permanecen en su ignorancia.</EB_ProselytizerFailedConversion.stages.0.description>
   <EB_ApostacyDebated.stages.0.label>fe desafiada</EB_ApostacyDebated.stages.0.label>
   <EB_ApostacyDebated.stages.0.description>Tuve que defender la verdad de mi fe ante un impugnador. El simple hecho de que se atrevieran a cuestionarla es un insulto.</EB_ApostacyDebated.stages.0.description>
+  <EB_HereticCoBeliever.stages.0.label>hereje</EB_HereticCoBeliever.stages.0.label>
+  <EB_HereticCoBeliever.stages.0.description>Dicen compartir mi fe, pero se apartan de sus enseñanzas.</EB_HereticCoBeliever.stages.0.description>
   <EB_CognitiveDissonance.stages.0.label>disonancia cognitiva</EB_CognitiveDissonance.stages.0.label>
   <EB_CognitiveDissonance.stages.0.description>No debería participar en las prácticas de otra ideoligión.</EB_CognitiveDissonance.stages.0.description>
   <EB_FaithReaffirmed.stages.0.label>fe reafirmada</EB_FaithReaffirmed.stages.0.label>

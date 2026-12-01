@@ -45,6 +45,16 @@
 | `EnhancedIdeology.Convert.Factor.Intellectual` | Intellectual debate: {0} vs {1} | Debat intel·lectual: {0} vs {1} |
 | `EnhancedIdeology.Convert.Factor.Social` | Social impact: {0} vs {1} | Impacte social: {0} vs {1} |
 
+## Keyed/IdeoChange.xml
+
+| key | source | translation |
+|-----|--------|-------------|
+| `EnhancedIdeology.LetterLabelIdeoChange` | Ideoligion change | Canvi d'ideoligió |
+| `EnhancedIdeology.IdeoChange.Drift` | {PAWN_labelShort}'s doubts about {OLDIDEO_name} have grown too strong. {PAWN_pronoun} now follows {NEWIDEO_name}. | Els dubtes de {PAWN_labelShort} sobre {OLDIDEO_name} s'han fet massa forts, i ara segueix {NEWIDEO_name}. |
+| `EnhancedIdeology.IdeoChange.Crisis` | {PAWN_labelShort} has abandoned {OLDIDEO_name} and now follows {NEWIDEO_name}. | {PAWN_labelShort} ha abandonat {OLDIDEO_name} i ara segueix {NEWIDEO_name}. |
+| `EnhancedIdeology.IdeoChange.Ritual` | The conversion ritual worked: {PAWN_labelShort} has abandoned {OLDIDEO_name} and now follows {NEWIDEO_name}. | El ritual de conversió ha funcionat: {PAWN_labelShort} ha abandonat {OLDIDEO_name} i ara segueix {NEWIDEO_name}. |
+| `EnhancedIdeology.IdeoChange.BookDestroyed` | Shaken by the destruction of {BOOK_label}, {PAWN_labelShort} has abandoned {OLDIDEO_name} and now follows {NEWIDEO_name}. | La destrucció de {BOOK_label} ha sacsejat {PAWN_labelShort}, que ha abandonat {OLDIDEO_name} i ara segueix {NEWIDEO_name}. |
+
 ## Keyed/Interaction_IdeologicalDebate.xml
 
 | key | source | translation |
@@ -115,6 +125,11 @@
 | `EnhancedIdeology.SaveCompatMinCertainty.Tip` | When loading a vanilla or pre-mod save, pawns whose certainty is below this have their beliefs seeded to at least this target instead of zero. Prevents a pawn with 0% certainty from being left with no convictions whatsoever. | En carregar una partida estàndard o anterior al mod, els peons amb certesa per sota d'aquest valor reben com a mínim aquest objectiu en lloc de zero. Evita que un peó amb 0% de certesa quedi sense cap convicció. |
 | `EnhancedIdeology.ShowOpinionTab` | Show Ideology tab | Mostra la pestanya Ideoligió |
 | `EnhancedIdeology.ShowOpinionTab.Tip` | Show the Ideology tab on pawns and caravans. When off, the Social tab gets an Ideology button instead, which opens the same view in a window that follows the selected pawn. | Mostra la pestanya Ideoligió als personatges i a les caravanes. Si està desactivada, la pestanya Social mostra un botó Ideoligió que obre la mateixa vista en una finestra que segueix el personatge seleccionat. |
+| `EnhancedIdeology.IdeoChangeNotification` | Ideoligion change notifications: | Notificacions de canvi d'ideoligió: |
+| `EnhancedIdeology.IdeoChangeNotification.Tip` | How you are told when a colonist, prisoner or slave changes ideoligion. Rituals, speeches, the convert ability and mental breaks still mention conversions in their own letters and messages. | Forma d'avís quan un colon, presoner o esclau canvia d'ideoligió. Els rituals, els discursos, l'habilitat de conversió i els trencaments mentals continuen esmentant les conversions a les seves pròpies cartes i missatges. |
+| `EnhancedIdeology.IdeoChangeNotification.Letter` | Letter | Carta |
+| `EnhancedIdeology.IdeoChangeNotification.Message` | Message | Missatge |
+| `EnhancedIdeology.IdeoChangeNotification.Off` | Off | Desactivat |
 | `EnhancedIdeology.DebugInteractionWorkers` | DEV: Debug Interaction Workers | DEV: Depura Interaction Workers |
 | `EnhancedIdeology.DebugInteractionWorkers.Tip` | Enables debug logging for interaction workers when dev mode is active. I suggest you leave this off unless debugging Enhanced Ideology specifically. | Activa el registre de depuració per als interaction workers quan el mode de desenvolupament és actiu. Es recomana deixar-ho desactivat tret que s'estigui depurant Enhanced Ideology específicament. |
 
@@ -322,6 +337,10 @@
 | `EB_GoodDebate.stages.0.description` | We had a stimulating debate about our beliefs. A meeting of open minds. | Hem tingut un debat estimulant sobre les nostres creences. Una trobada de ments obertes. |
 | `EB_BadDebate.stages.0.label` | heretical debate | debat heretge |
 | `EB_BadDebate.stages.0.description` | I had to refute their deviant beliefs. Diversity of thought is a poison. | He hagut de refutar les seves creences desviades. La diversitat de pensament és un verí. |
+| `EB_GoodDebateOpinion.stages.0.label` | good debate | bon debat |
+| `EB_GoodDebateOpinion.stages.0.description` | We had a stimulating debate about our beliefs. A meeting of open minds. | Hem tingut un debat estimulant sobre les nostres creences. Una trobada de ments obertes. |
+| `EB_BadDebateOpinion.stages.0.label` | heretical debate | debat heretge |
+| `EB_BadDebateOpinion.stages.0.description` | I had to refute their deviant beliefs. Diversity of thought is a poison. | He hagut de refutar les seves creences desviades. La diversitat de pensament és un verí. |
 | `EB_ProselytizerDebated.stages.0.label` | spread the word | ha difós la paraula |
 | `EB_ProselytizerDebated.stages.0.description` | I argued for the truth of my faith. Whatever the outcome, the attempt itself was a righteous act. | He defensat la veritat de la meva fe. Sigui quin sigui el resultat, l'intent en si mateix va ser un acte just. |
 | `EB_ProselytizerConverted.stages.0.label` | brought a soul to the faith | ha portat una ànima a la fe |
@@ -330,6 +349,8 @@
 | `EB_ProselytizerFailedConversion.stages.0.description` | I tried to bring someone to the faith and failed. They remain in their ignorance. | He intentat portar algú a la fe i he fracassat. Romanen en la seva ignorància. |
 | `EB_ApostacyDebated.stages.0.label` | faith challenged | fe desafiada |
 | `EB_ApostacyDebated.stages.0.description` | I had to defend the truth of my faith against a challenger. The very fact they dared question it is an insult. | He hagut de defensar la veritat de la meva fe davant un desafiador. El simple fet que s'atrevissin a qüestionar-la és un insult. |
+| `EB_HereticCoBeliever.stages.0.label` | heretic | heretge |
+| `EB_HereticCoBeliever.stages.0.description` | They claim to share my faith, yet they stray from its teachings. | Diuen que comparteixen la meva fe, però s'aparten dels seus ensenyaments. |
 | `EB_CognitiveDissonance.stages.0.label` | cognitive dissonance | dissonància cognitiva |
 | `EB_CognitiveDissonance.stages.0.description` | I shouldn't be participating in other ideoligion's practices. | No hauria de participar en les pràctiques d'altres ideoligions. |
 | `EB_FaithReaffirmed.stages.0.label` | faith reaffirmed | fe reafirmada |

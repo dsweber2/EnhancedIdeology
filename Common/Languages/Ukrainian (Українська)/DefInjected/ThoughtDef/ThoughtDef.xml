@@ -20,6 +20,10 @@
   <EB_GoodDebate.stages.0.description>Ми провели жваві дебати про наші переконання. Зустріч відкритих розумів.</EB_GoodDebate.stages.0.description>
   <EB_BadDebate.stages.0.label>єретичні дебати</EB_BadDebate.stages.0.label>
   <EB_BadDebate.stages.0.description>Мені довелося спростовувати їхні єретичні переконання. Різноманітність думок — це отрута.</EB_BadDebate.stages.0.description>
+  <EB_GoodDebateOpinion.stages.0.label>хороші дебати</EB_GoodDebateOpinion.stages.0.label>
+  <EB_GoodDebateOpinion.stages.0.description>Ми провели жваві дебати про наші переконання. Зустріч відкритих розумів.</EB_GoodDebateOpinion.stages.0.description>
+  <EB_BadDebateOpinion.stages.0.label>єретичні дебати</EB_BadDebateOpinion.stages.0.label>
+  <EB_BadDebateOpinion.stages.0.description>Мені довелося спростовувати їхні єретичні переконання. Різноманітність думок — це отрута.</EB_BadDebateOpinion.stages.0.description>
   <EB_ProselytizerDebated.stages.0.label>поширив слово</EB_ProselytizerDebated.stages.0.label>
   <EB_ProselytizerDebated.stages.0.description>Я відстоював істину своєї віри. Яким би не був результат, сама спроба була праведним вчинком.</EB_ProselytizerDebated.stages.0.description>
   <EB_ProselytizerConverted.stages.0.label>привів душу до віри</EB_ProselytizerConverted.stages.0.label>
@@ -28,6 +32,8 @@
   <EB_ProselytizerFailedConversion.stages.0.description>Я намагався привести когось до віри і зазнав невдачі. Вони залишаються у своєму невіданні.</EB_ProselytizerFailedConversion.stages.0.description>
   <EB_ApostacyDebated.stages.0.label>віру оскаржили</EB_ApostacyDebated.stages.0.label>
   <EB_ApostacyDebated.stages.0.description>Мені довелося захищати істину своєї віри від опонента. Сам факт того, що вони насмілилися поставити її під сумнів, — образа.</EB_ApostacyDebated.stages.0.description>
+  <EB_HereticCoBeliever.stages.0.label>єретик</EB_HereticCoBeliever.stages.0.label>
+  <EB_HereticCoBeliever.stages.0.description>Вони стверджують, що поділяють мою віру, але відступають від її вчення.</EB_HereticCoBeliever.stages.0.description>
   <EB_CognitiveDissonance.stages.0.label>когнітивний дисонанс</EB_CognitiveDissonance.stages.0.label>
   <EB_CognitiveDissonance.stages.0.description>Я не повинен брати участь у практиках інших ідеологій.</EB_CognitiveDissonance.stages.0.description>
   <EB_FaithReaffirmed.stages.0.label>віру підтверджено</EB_FaithReaffirmed.stages.0.label>

@@ -9,23 +9,12 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ### Changed
 
-- About 30 issues that make a real value claim now shape a pawn's opinion of other faiths and can be debated meaningfully.
-  This includes armour, barracks, pain, research, blindness, proselytizing, contemplation, and single-rung stances such as "madness exalted" or "recruiting forbidden".
-  Pure stat bonuses (crop yields, crafting speed, and so on) still do not.
-- Debates no longer argue over pure stat bonuses (crop yields, crafting speed, and so on), which changed nothing.
-- The three armour specialties (blunt, sharp, heat) count as the same belief.
-- "Pain required" now implies welcoming rough living, as "pain idealized" already did.
-  Hunting sanguophages or raiding their camps now implies reviling bloodfeeders.
 - Debate moodlets ("faith challenged", "good debate", "heretical debate") only come from debates where the two pawns hold different stances, not only different conviction.
 - The "faith challenged" moodlet now scales with how strictly the faith condemns apostasy, and is half as strong against pawns of another faith.
 - The "good debate" and "heretical debate" moodlets now scale with the faith's diversity precept: mild at the first rung past neutral, stronger than before at exalted or intense bigotry.
   They are half as strong between co-believers.
-
-### Fixed
-
-- Pawn stances now stay on the same belief when an issue's stances are reordered, or when a mod adds or removes one.
-  Before, a reorder could flip a pawn to the opposite view (for example, a faith that holds blinding horrible ended up with followers who found blindness sublime).
-  Saves from before this fix cannot be repaired automatically; use the new dev-mode action "Reset stances to orthodox" to move pawns back onto their faith's views without changing how strongly they hold them.
+- The opinion part of "good debate" and "heretical debate" is now a separate thought with a cap per partner, so repeated debates no longer make bitter enemies.
+- New "heretic" opinion: a faith that condemns apostasy thinks less of a co-believer who disputes a stance with them, up to its opinion of an apostate.
 
 ## [1.3.11] - 2026-11-30
 
@@ -147,11 +136,24 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [1.1.3] - 2026-10-05
 
-### Changed
+### Fixed
 
-- Precept settings are stored in saves, so future changes to precepts apply to existing saves without problems.
+- Pawn stances now stay on the same belief when an issue's stances are reordered, or when a mod adds or removes one.
+  Precept settings are stored in saves to make this possible.
+  Before, a reorder could flip a pawn to the opposite view (for example, a faith that holds blinding horrible ended up with followers who found blindness sublime).
+  Saves from before this fix cannot be repaired automatically; use the new dev-mode action "Reset stances to orthodox" to move pawns back onto their faith's views without changing how strongly they hold them.
 
 ## [1.1.2] - 2026-10-04
+
+### Changed
+
+- About 30 issues that make a real value claim now shape a pawn's opinion of other faiths and can be debated meaningfully.
+  This includes armour, barracks, pain, research, blindness, proselytizing, contemplation, and single-rung stances such as "madness exalted" or "recruiting forbidden".
+  Pure stat bonuses (crop yields, crafting speed, and so on) still do not.
+- Debates no longer argue over pure stat bonuses (crop yields, crafting speed, and so on), which changed nothing.
+- The three armour specialties (blunt, sharp, heat) count as the same belief.
+- "Pain required" now implies welcoming rough living, as "pain idealized" already did.
+  Hunting sanguophages or raiding their camps now implies reviling bloodfeeders.
 
 ## [1.1.1] - 2026-10-04
 

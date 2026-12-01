@@ -45,6 +45,16 @@
 | `EnhancedIdeology.Convert.Factor.Intellectual` | Intellectual debate: {0} vs {1} | Intellektuális vita: {0} vs {1} |
 | `EnhancedIdeology.Convert.Factor.Social` | Social impact: {0} vs {1} | Társadalmi hatás: {0} vs {1} |
 
+## Keyed/IdeoChange.xml
+
+| key | source | translation |
+|-----|--------|-------------|
+| `EnhancedIdeology.LetterLabelIdeoChange` | Ideoligion change | Ideológiaváltás |
+| `EnhancedIdeology.IdeoChange.Drift` | {PAWN_labelShort}'s doubts about {OLDIDEO_name} have grown too strong. {PAWN_pronoun} now follows {NEWIDEO_name}. | {PAWN_labelShort} kételyei a(z) {OLDIDEO_name} ideológiával szemben túl erősek lettek. Mostantól a(z) {NEWIDEO_name} követője. |
+| `EnhancedIdeology.IdeoChange.Crisis` | {PAWN_labelShort} has abandoned {OLDIDEO_name} and now follows {NEWIDEO_name}. | {PAWN_labelShort} elhagyta a(z) {OLDIDEO_name} ideológiát, és mostantól a(z) {NEWIDEO_name} követője. |
+| `EnhancedIdeology.IdeoChange.Ritual` | The conversion ritual worked: {PAWN_labelShort} has abandoned {OLDIDEO_name} and now follows {NEWIDEO_name}. | Az áttérítési szertartás sikerült: {PAWN_labelShort} elhagyta a(z) {OLDIDEO_name} ideológiát, és mostantól a(z) {NEWIDEO_name} követője. |
+| `EnhancedIdeology.IdeoChange.BookDestroyed` | Shaken by the destruction of {BOOK_label}, {PAWN_labelShort} has abandoned {OLDIDEO_name} and now follows {NEWIDEO_name}. | {PAWN_labelShort} megrendült a(z) {BOOK_label} elpusztításától: elhagyta a(z) {OLDIDEO_name} ideológiát, és mostantól a(z) {NEWIDEO_name} követője. |
+
 ## Keyed/Interaction_IdeologicalDebate.xml
 
 | key | source | translation |
@@ -115,6 +125,11 @@
 | `EnhancedIdeology.SaveCompatMinCertainty.Tip` | When loading a vanilla or pre-mod save, pawns whose certainty is below this have their beliefs seeded to at least this target instead of zero. Prevents a pawn with 0% certainty from being left with no convictions whatsoever. | Vanilla vagy mod előtti mentés betöltésekor az ez alatti meggyőződésű karakterek hitét legalább erre a célértékre állítja nulla helyett. Megakadályozza, hogy egy 0%-os meggyőződésű karakter teljesen meggyőződés nélkül maradjon. |
 | `EnhancedIdeology.ShowOpinionTab` | Show Ideology tab | Ideológia fül megjelenítése |
 | `EnhancedIdeology.ShowOpinionTab.Tip` | Show the Ideology tab on pawns and caravans. When off, the Social tab gets an Ideology button instead, which opens the same view in a window that follows the selected pawn. | Megjeleníti az Ideológia fület a karaktereknél és a karavánoknál. Kikapcsolva a Szociális fülön egy Ideológia gomb jelenik meg, amely ugyanezt a nézetet egy, a kijelölt karaktert követő ablakban nyitja meg. |
+| `EnhancedIdeology.IdeoChangeNotification` | Ideoligion change notifications: | Ideológiaváltási értesítések: |
+| `EnhancedIdeology.IdeoChangeNotification.Tip` | How you are told when a colonist, prisoner or slave changes ideoligion. Rituals, speeches, the convert ability and mental breaks still mention conversions in their own letters and messages. | Az értesítés módja, amikor egy gyarmatos, fogoly vagy rabszolga ideológiát vált. A szertartások, beszédek, az áttérítő képesség és a mentális összeomlások továbbra is megemlítik az áttéréseket a saját leveleikben és üzeneteikben. |
+| `EnhancedIdeology.IdeoChangeNotification.Letter` | Letter | Levél |
+| `EnhancedIdeology.IdeoChangeNotification.Message` | Message | Üzenet |
+| `EnhancedIdeology.IdeoChangeNotification.Off` | Off | Ki |
 | `EnhancedIdeology.DebugInteractionWorkers` | DEV: Debug Interaction Workers | FEJ: Interakciós munkások hibakeresése |
 | `EnhancedIdeology.DebugInteractionWorkers.Tip` | Enables debug logging for interaction workers when dev mode is active. I suggest you leave this off unless debugging Enhanced Ideology specifically. | Engedélyezi az interakciós munkások hibakeresési naplózását, ha a fejlesztői mód aktív. Javasolt kikapcsolt állapotban hagyni, kivéve ha kifejezetten az Enhanced Ideology-t hibakeresed. |
 
@@ -322,6 +337,10 @@
 | `EB_GoodDebate.stages.0.description` | We had a stimulating debate about our beliefs. A meeting of open minds. | Serkentő vitát folytattunk hittételeinkről. Nyitott elmék találkozása volt. |
 | `EB_BadDebate.stages.0.label` | heretical debate | eretnek vita |
 | `EB_BadDebate.stages.0.description` | I had to refute their deviant beliefs. Diversity of thought is a poison. | Cáfolnom kellett az eltévelyedett nézeteiket. A gondolatok sokfélesége méreg. |
+| `EB_GoodDebateOpinion.stages.0.label` | good debate | jó vita |
+| `EB_GoodDebateOpinion.stages.0.description` | We had a stimulating debate about our beliefs. A meeting of open minds. | Serkentő vitát folytattunk hittételeinkről. Nyitott elmék találkozása volt. |
+| `EB_BadDebateOpinion.stages.0.label` | heretical debate | eretnek vita |
+| `EB_BadDebateOpinion.stages.0.description` | I had to refute their deviant beliefs. Diversity of thought is a poison. | Cáfolnom kellett az eltévelyedett nézeteiket. A gondolatok sokfélesége méreg. |
 | `EB_ProselytizerDebated.stages.0.label` | spread the word | terjesztette az igét |
 | `EB_ProselytizerDebated.stages.0.description` | I argued for the truth of my faith. Whatever the outcome, the attempt itself was a righteous act. | Érvekkel képviseltem hitem igazságát. Bármi legyen az eredmény, maga a kísérlet igaz tett volt. |
 | `EB_ProselytizerConverted.stages.0.label` | brought a soul to the faith | lelket hozott a hitbe |
@@ -330,6 +349,8 @@
 | `EB_ProselytizerFailedConversion.stages.0.description` | I tried to bring someone to the faith and failed. They remain in their ignorance. | Megpróbáltam valakit a hithez vezérelni, és kudarcot vallottam. Tudatlanságukban maradnak. |
 | `EB_ApostacyDebated.stages.0.label` | faith challenged | hit megkérdőjelezve |
 | `EB_ApostacyDebated.stages.0.description` | I had to defend the truth of my faith against a challenger. The very fact they dared question it is an insult. | Meg kellett védeni hitem igazságát egy kihívóval szemben. Már az is sértés, hogy merték megkérdőjelezni. |
+| `EB_HereticCoBeliever.stages.0.label` | heretic | eretnek |
+| `EB_HereticCoBeliever.stages.0.description` | They claim to share my faith, yet they stray from its teachings. | Azt állítják, hogy osztoznak a hitemben, mégis eltérnek a tanításaitól. |
 | `EB_CognitiveDissonance.stages.0.label` | cognitive dissonance | kognitív disszonancia |
 | `EB_CognitiveDissonance.stages.0.description` | I shouldn't be participating in other ideoligion's practices. | Nem kellene más ideológia szertartásaiban részt vennem. |
 | `EB_FaithReaffirmed.stages.0.label` | faith reaffirmed | hit megerősítve |

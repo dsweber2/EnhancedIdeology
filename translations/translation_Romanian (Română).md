@@ -45,6 +45,16 @@
 | `EnhancedIdeology.Convert.Factor.Intellectual` | Intellectual debate: {0} vs {1} | Dezbatere intelectuală: {0} față de {1} |
 | `EnhancedIdeology.Convert.Factor.Social` | Social impact: {0} vs {1} | Impact social: {0} față de {1} |
 
+## Keyed/IdeoChange.xml
+
+| key | source | translation |
+|-----|--------|-------------|
+| `EnhancedIdeology.LetterLabelIdeoChange` | Ideoligion change | Schimbare de ideoligion |
+| `EnhancedIdeology.IdeoChange.Drift` | {PAWN_labelShort}'s doubts about {OLDIDEO_name} have grown too strong. {PAWN_pronoun} now follows {NEWIDEO_name}. | Îndoielile lui {PAWN_labelShort} față de {OLDIDEO_name} au devenit prea puternice. Acum urmează {NEWIDEO_name}. |
+| `EnhancedIdeology.IdeoChange.Crisis` | {PAWN_labelShort} has abandoned {OLDIDEO_name} and now follows {NEWIDEO_name}. | {PAWN_labelShort} a abandonat {OLDIDEO_name} și acum urmează {NEWIDEO_name}. |
+| `EnhancedIdeology.IdeoChange.Ritual` | The conversion ritual worked: {PAWN_labelShort} has abandoned {OLDIDEO_name} and now follows {NEWIDEO_name}. | Ritualul de convertire a reușit: {PAWN_labelShort} a abandonat {OLDIDEO_name} și acum urmează {NEWIDEO_name}. |
+| `EnhancedIdeology.IdeoChange.BookDestroyed` | Shaken by the destruction of {BOOK_label}, {PAWN_labelShort} has abandoned {OLDIDEO_name} and now follows {NEWIDEO_name}. | După distrugerea cărții {BOOK_label}, {PAWN_labelShort} a abandonat {OLDIDEO_name} și acum urmează {NEWIDEO_name}. |
+
 ## Keyed/Interaction_IdeologicalDebate.xml
 
 | key | source | translation |
@@ -115,6 +125,11 @@
 | `EnhancedIdeology.SaveCompatMinCertainty.Tip` | When loading a vanilla or pre-mod save, pawns whose certainty is below this have their beliefs seeded to at least this target instead of zero. Prevents a pawn with 0% certainty from being left with no convictions whatsoever. | La încărcarea unei salvări vanilla sau anterioare modului, personajele cu certitudinea sub acest prag au credințele inițializate la cel puțin această țintă în loc de zero. Previne ca un personaj cu 0% certitudine să rămână fără nicio convingere. |
 | `EnhancedIdeology.ShowOpinionTab` | Show Ideology tab | Afișează fila Ideoligion |
 | `EnhancedIdeology.ShowOpinionTab.Tip` | Show the Ideology tab on pawns and caravans. When off, the Social tab gets an Ideology button instead, which opens the same view in a window that follows the selected pawn. | Afișează fila Ideoligion la personaje și caravane. Când este dezactivată, fila Social primește un buton Ideoligion care deschide aceeași vedere într-o fereastră ce urmărește personajul selectat. |
+| `EnhancedIdeology.IdeoChangeNotification` | Ideoligion change notifications: | Notificări la schimbarea ideoligionului: |
+| `EnhancedIdeology.IdeoChangeNotification.Tip` | How you are told when a colonist, prisoner or slave changes ideoligion. Rituals, speeches, the convert ability and mental breaks still mention conversions in their own letters and messages. | Modul de notificare când un colonist, prizonier sau sclav își schimbă ideoligionul. Ritualurile, discursurile, abilitatea de convertire și crizele mentale menționează în continuare convertirile în propriile scrisori și mesaje. |
+| `EnhancedIdeology.IdeoChangeNotification.Letter` | Letter | Scrisoare |
+| `EnhancedIdeology.IdeoChangeNotification.Message` | Message | Mesaj |
+| `EnhancedIdeology.IdeoChangeNotification.Off` | Off | Oprit |
 | `EnhancedIdeology.DebugInteractionWorkers` | DEV: Debug Interaction Workers | DEV: Depanare Interaction Workers |
 | `EnhancedIdeology.DebugInteractionWorkers.Tip` | Enables debug logging for interaction workers when dev mode is active. I suggest you leave this off unless debugging Enhanced Ideology specifically. | Activează jurnalizarea de depanare pentru interaction workers când modul dev este activ. Recomand să lăsați dezactivat dacă nu depanați specific Enhanced Ideology. |
 
@@ -322,6 +337,10 @@
 | `EB_GoodDebate.stages.0.description` | We had a stimulating debate about our beliefs. A meeting of open minds. | Am avut o dezbatere stimulantă despre credințele noastre. O întâlnire de minți deschise. |
 | `EB_BadDebate.stages.0.label` | heretical debate | dezbatere eretică |
 | `EB_BadDebate.stages.0.description` | I had to refute their deviant beliefs. Diversity of thought is a poison. | A trebuit să le resping credințele deviante. Diversitatea gândirii este o otravă. |
+| `EB_GoodDebateOpinion.stages.0.label` | good debate | dezbatere bună |
+| `EB_GoodDebateOpinion.stages.0.description` | We had a stimulating debate about our beliefs. A meeting of open minds. | Am avut o dezbatere stimulantă despre credințele noastre. O întâlnire de minți deschise. |
+| `EB_BadDebateOpinion.stages.0.label` | heretical debate | dezbatere eretică |
+| `EB_BadDebateOpinion.stages.0.description` | I had to refute their deviant beliefs. Diversity of thought is a poison. | A trebuit să le resping credințele deviante. Diversitatea gândirii este o otravă. |
 | `EB_ProselytizerDebated.stages.0.label` | spread the word | a răspândit cuvântul |
 | `EB_ProselytizerDebated.stages.0.description` | I argued for the truth of my faith. Whatever the outcome, the attempt itself was a righteous act. | Am susținut adevărul credinței mele. Indiferent de rezultat, tentativa în sine a fost un act drept. |
 | `EB_ProselytizerConverted.stages.0.label` | brought a soul to the faith | a adus un suflet la credință |
@@ -330,6 +349,8 @@
 | `EB_ProselytizerFailedConversion.stages.0.description` | I tried to bring someone to the faith and failed. They remain in their ignorance. | Am încercat să aduc pe cineva la credință și am eșuat. Rămân în ignoranța lor. |
 | `EB_ApostacyDebated.stages.0.label` | faith challenged | credință contestată |
 | `EB_ApostacyDebated.stages.0.description` | I had to defend the truth of my faith against a challenger. The very fact they dared question it is an insult. | A trebuit să apăr adevărul credinței mele împotriva unui contestatar. Simplul fapt că au îndrăznit să o pună sub semnul întrebării este o insultă. |
+| `EB_HereticCoBeliever.stages.0.label` | heretic | eretic |
+| `EB_HereticCoBeliever.stages.0.description` | They claim to share my faith, yet they stray from its teachings. | Pretind că îmi împărtășesc credința, dar se abat de la învățăturile ei. |
 | `EB_CognitiveDissonance.stages.0.label` | cognitive dissonance | disonanță cognitivă |
 | `EB_CognitiveDissonance.stages.0.description` | I shouldn't be participating in other ideoligion's practices. | Nu ar trebui să particip la practicile altor ideoligioni. |
 | `EB_FaithReaffirmed.stages.0.label` | faith reaffirmed | credință reafirmată |

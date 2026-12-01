@@ -20,6 +20,10 @@
   <EB_GoodDebate.stages.0.description>Chúng tôi đã có một cuộc tranh luận kích thích về niềm tin của mình. Một cuộc gặp gỡ của những tâm hồn cởi mở.</EB_GoodDebate.stages.0.description>
   <EB_BadDebate.stages.0.label>tranh luận dị giáo</EB_BadDebate.stages.0.label>
   <EB_BadDebate.stages.0.description>Tôi phải bác bỏ niềm tin lệch lạc của họ. Sự đa dạng tư tưởng là một thứ độc hại.</EB_BadDebate.stages.0.description>
+  <EB_GoodDebateOpinion.stages.0.label>cuộc tranh luận hay</EB_GoodDebateOpinion.stages.0.label>
+  <EB_GoodDebateOpinion.stages.0.description>Chúng tôi đã có một cuộc tranh luận kích thích về niềm tin của mình. Một cuộc gặp gỡ của những tâm hồn cởi mở.</EB_GoodDebateOpinion.stages.0.description>
+  <EB_BadDebateOpinion.stages.0.label>tranh luận dị giáo</EB_BadDebateOpinion.stages.0.label>
+  <EB_BadDebateOpinion.stages.0.description>Tôi phải bác bỏ niềm tin lệch lạc của họ. Sự đa dạng tư tưởng là một thứ độc hại.</EB_BadDebateOpinion.stages.0.description>
   <EB_ProselytizerDebated.stages.0.label>truyền đạo</EB_ProselytizerDebated.stages.0.label>
   <EB_ProselytizerDebated.stages.0.description>Tôi đã biện luận cho sự thật của đức tin mình. Dù kết quả thế nào, bản thân hành động đó đã là một việc làm chính đáng.</EB_ProselytizerDebated.stages.0.description>
   <EB_ProselytizerConverted.stages.0.label>đưa một linh hồn vào đức tin</EB_ProselytizerConverted.stages.0.label>
@@ -28,6 +32,8 @@
   <EB_ProselytizerFailedConversion.stages.0.description>Tôi đã cố đưa ai đó vào đức tin và thất bại. Họ vẫn còn trong sự vô minh của mình.</EB_ProselytizerFailedConversion.stages.0.description>
   <EB_ApostacyDebated.stages.0.label>đức tin bị thách thức</EB_ApostacyDebated.stages.0.label>
   <EB_ApostacyDebated.stages.0.description>Tôi phải bảo vệ sự thật của đức tin mình trước kẻ thách thức. Thực tế họ dám đặt câu hỏi đã là một sự xúc phạm.</EB_ApostacyDebated.stages.0.description>
+  <EB_HereticCoBeliever.stages.0.label>kẻ dị giáo</EB_HereticCoBeliever.stages.0.label>
+  <EB_HereticCoBeliever.stages.0.description>Họ tự nhận cùng chung đức tin với tôi, nhưng lại đi lệch khỏi giáo huấn của nó.</EB_HereticCoBeliever.stages.0.description>
   <EB_CognitiveDissonance.stages.0.label>bất hòa nhận thức</EB_CognitiveDissonance.stages.0.label>
   <EB_CognitiveDissonance.stages.0.description>Tôi không nên tham gia các thực hành của tín ngưỡng khác.</EB_CognitiveDissonance.stages.0.description>
   <EB_FaithReaffirmed.stages.0.label>đức tin được củng cố</EB_FaithReaffirmed.stages.0.label>

@@ -20,6 +20,10 @@
   <EB_GoodDebate.stages.0.description>У нас был увлекательный спор о наших убеждениях. Встреча открытых умов.</EB_GoodDebate.stages.0.description>
   <EB_BadDebate.stages.0.label>еретический спор</EB_BadDebate.stages.0.label>
   <EB_BadDebate.stages.0.description>Мне пришлось опровергать их отклоняющиеся убеждения. Разнообразие мыслей — яд.</EB_BadDebate.stages.0.description>
+  <EB_GoodDebateOpinion.stages.0.label>хороший спор</EB_GoodDebateOpinion.stages.0.label>
+  <EB_GoodDebateOpinion.stages.0.description>У нас был увлекательный спор о наших убеждениях. Встреча открытых умов.</EB_GoodDebateOpinion.stages.0.description>
+  <EB_BadDebateOpinion.stages.0.label>еретический спор</EB_BadDebateOpinion.stages.0.label>
+  <EB_BadDebateOpinion.stages.0.description>Мне пришлось опровергать их отклоняющиеся убеждения. Разнообразие мыслей — яд.</EB_BadDebateOpinion.stages.0.description>
   <EB_ProselytizerDebated.stages.0.label>нёс слово</EB_ProselytizerDebated.stages.0.label>
   <EB_ProselytizerDebated.stages.0.description>Я отстаивал истинность своей веры. Каков бы ни был результат, сама попытка была праведным делом.</EB_ProselytizerDebated.stages.0.description>
   <EB_ProselytizerConverted.stages.0.label>привёл душу к вере</EB_ProselytizerConverted.stages.0.label>
@@ -28,6 +32,8 @@
   <EB_ProselytizerFailedConversion.stages.0.description>Я пытался привести кого-то к вере и потерпел неудачу. Они остаются в своём невежестве.</EB_ProselytizerFailedConversion.stages.0.description>
   <EB_ApostacyDebated.stages.0.label>вера подверглась испытанию</EB_ApostacyDebated.stages.0.label>
   <EB_ApostacyDebated.stages.0.description>Мне пришлось защищать истину своей веры от оппонента. Сам факт, что они осмелились поставить её под сомнение, — оскорбление.</EB_ApostacyDebated.stages.0.description>
+  <EB_HereticCoBeliever.stages.0.label>еретик</EB_HereticCoBeliever.stages.0.label>
+  <EB_HereticCoBeliever.stages.0.description>Они утверждают, что разделяют мою веру, но отступают от её учения.</EB_HereticCoBeliever.stages.0.description>
   <EB_CognitiveDissonance.stages.0.label>когнитивный диссонанс</EB_CognitiveDissonance.stages.0.label>
   <EB_CognitiveDissonance.stages.0.description>Мне не следует участвовать в практиках чужой идеолигии.</EB_CognitiveDissonance.stages.0.description>
   <EB_FaithReaffirmed.stages.0.label>вера подтверждена</EB_FaithReaffirmed.stages.0.label>

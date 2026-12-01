@@ -20,6 +20,10 @@
   <EB_GoodDebate.stages.0.description>Abbiamo avuto un dibattito stimolante sulle nostre credenze. Un incontro di menti aperte.</EB_GoodDebate.stages.0.description>
   <EB_BadDebate.stages.0.label>dibattito eretico</EB_BadDebate.stages.0.label>
   <EB_BadDebate.stages.0.description>Ho dovuto confutare le loro credenze deviate. La diversità di pensiero è un veleno.</EB_BadDebate.stages.0.description>
+  <EB_GoodDebateOpinion.stages.0.label>buon dibattito</EB_GoodDebateOpinion.stages.0.label>
+  <EB_GoodDebateOpinion.stages.0.description>Abbiamo avuto un dibattito stimolante sulle nostre credenze. Un incontro di menti aperte.</EB_GoodDebateOpinion.stages.0.description>
+  <EB_BadDebateOpinion.stages.0.label>dibattito eretico</EB_BadDebateOpinion.stages.0.label>
+  <EB_BadDebateOpinion.stages.0.description>Ho dovuto confutare le loro credenze deviate. La diversità di pensiero è un veleno.</EB_BadDebateOpinion.stages.0.description>
   <EB_ProselytizerDebated.stages.0.label>diffuso la parola</EB_ProselytizerDebated.stages.0.label>
   <EB_ProselytizerDebated.stages.0.description>Ho sostenuto la verità della mia fede. Qualunque sia il risultato, il tentativo stesso è stato un atto giusto.</EB_ProselytizerDebated.stages.0.description>
   <EB_ProselytizerConverted.stages.0.label>portato un'anima alla fede</EB_ProselytizerConverted.stages.0.label>
@@ -28,6 +32,8 @@
   <EB_ProselytizerFailedConversion.stages.0.description>Ho cercato di portare qualcuno alla fede e ho fallito. Rimangono nella loro ignoranza.</EB_ProselytizerFailedConversion.stages.0.description>
   <EB_ApostacyDebated.stages.0.label>fede messa alla prova</EB_ApostacyDebated.stages.0.label>
   <EB_ApostacyDebated.stages.0.description>Ho dovuto difendere la verità della mia fede contro chi la sfidava. Il solo fatto che abbiano osato metterla in discussione è un insulto.</EB_ApostacyDebated.stages.0.description>
+  <EB_HereticCoBeliever.stages.0.label>eretico</EB_HereticCoBeliever.stages.0.label>
+  <EB_HereticCoBeliever.stages.0.description>Dicono di condividere la mia fede, eppure si allontanano dai suoi insegnamenti.</EB_HereticCoBeliever.stages.0.description>
   <EB_CognitiveDissonance.stages.0.label>dissonanza cognitiva</EB_CognitiveDissonance.stages.0.label>
   <EB_CognitiveDissonance.stages.0.description>Non dovrei partecipare alle pratiche di un'altra ideoligione.</EB_CognitiveDissonance.stages.0.description>
   <EB_FaithReaffirmed.stages.0.label>fede riaffermata</EB_FaithReaffirmed.stages.0.label>

@@ -45,6 +45,8 @@ public class ApostacyAftermathTests : SeededTest
 
         Assert.Empty(ApostasyMoodlets(initiator));
         Assert.Empty(ApostasyMoodlets(recipient));
+        Assert.Empty(HereticOpinions(initiator));
+        Assert.Empty(HereticOpinions(recipient));
     }
 
     [Fact]
@@ -59,6 +61,48 @@ public class ApostacyAftermathTests : SeededTest
         var expected = DebateAftermath.ForeignFaithApostacyMoodFactor;
         Assert.Equal(expected, Assert.Single(ApostasyMoodlets(initiator)).moodPowerFactor, 5);
         Assert.Equal(expected, Assert.Single(ApostasyMoodlets(recipient)).moodPowerFactor, 5);
+        Assert.Empty(HereticOpinions(initiator));
+        Assert.Empty(HereticOpinions(recipient));
+    }
+
+    [Fact]
+    public void SameFaith_HereticOpinionIsAShareOfTheApostateOpinion()
+    {
+        var (world, rungs) = Setup();
+        const float apostateOpinion = -5f;
+        rungs[2].comps.Add(new PreceptComp_SituationalThought
+        {
+            thought = new ThoughtDef
+            {
+                defName = "IsApostate_Test_Social",
+                workerClass = typeof(ThoughtWorker_Precept_IsApostate_Social),
+                stages = [new ThoughtStage { baseOpinionOffset = apostateOpinion }],
+            },
+        });
+        var ideo = AddIdeo(world, "Strict", rungs[2]);
+        var initiator = new PawnBuilder().WithIdeo(ideo).WithLabel("Init").Build(world);
+        var recipient = new PawnBuilder().WithIdeo(ideo).WithLabel("Recip").Build(world);
+
+        DebateAftermath.ApplyApostacy(initiator, recipient, rungDispute: true, sameFaith: true);
+
+        var opinion = Assert.Single(HereticOpinions(initiator));
+        Assert.Equal(apostateOpinion / HereticStacks, opinion.opinionOffset, 5);
+        Assert.Equal(recipient, opinion.otherPawn);
+        Assert.Equal(initiator, Assert.Single(HereticOpinions(recipient)).otherPawn);
+    }
+
+    [Fact]
+    public void SameFaith_RungWithoutApostateThought_ScalesTheHereticStageByStrictness()
+    {
+        var (world, rungs) = Setup();
+        var ideo = AddIdeo(world, "Middle", rungs[1]);
+        var initiator = new PawnBuilder().WithIdeo(ideo).WithLabel("Init").Build(world);
+        var recipient = new PawnBuilder().WithIdeo(ideo).WithLabel("Recip").Build(world);
+        var strictness = EnhancedIdeologyUtilities.ApostacyStrictness(ideo);
+
+        DebateAftermath.ApplyApostacy(initiator, recipient, rungDispute: true, sameFaith: true);
+
+        Assert.Equal(HereticStage * strictness / HereticStacks, Assert.Single(HereticOpinions(initiator)).opinionOffset, 5);
     }
 
     [Fact]
@@ -147,6 +191,13 @@ public class ApostacyAftermathTests : SeededTest
         Assert.Single(ApostasyMoodlets(recipient));
     }
 
+    private const float HereticStage = -10f;
+    private const int HereticStacks = 3;
+
+    private static List<Thought_MemorySocial> HereticOpinions(Pawn pawn) =>
+        [.. pawn.needs.mood.thoughts.memories.Memories.OfType<Thought_MemorySocial>()
+            .Where(memory => memory.def == EnhancedIdeologyDefOf.EB_HereticCoBeliever)];
+
     private static List<Thought_Memory> ApostasyMoodlets(Pawn pawn) =>
         [.. pawn.needs.mood.thoughts.memories.Memories.Where(memory => memory.def == EnhancedIdeologyDefOf.EB_ApostacyDebated)];
 
@@ -168,6 +219,13 @@ public class ApostacyAftermathTests : SeededTest
     private static (SimWorld world, PreceptDef[] rungs) Setup()
     {
         EnhancedIdeologyDefOf.EB_ApostacyDebated = new ThoughtDef { defName = "EB_ApostacyDebated" };
+        EnhancedIdeologyDefOf.EB_HereticCoBeliever = new ThoughtDef
+        {
+            defName = "EB_HereticCoBeliever",
+            thoughtClass = typeof(Thought_MemorySocial),
+            stackLimitForSameOtherPawn = HereticStacks,
+            stages = [new ThoughtStage { baseOpinionOffset = HereticStage }],
+        };
         var world = new SimWorld();
         world.Initialize();
         return (world, ApostasyLadder().rungs);

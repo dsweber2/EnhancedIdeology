@@ -45,6 +45,16 @@
 | `EnhancedIdeology.Convert.Factor.Intellectual` | Intellectual debate: {0} vs {1} | 智識辯論：{0} vs {1} |
 | `EnhancedIdeology.Convert.Factor.Social` | Social impact: {0} vs {1} | 社交影響：{0} vs {1} |
 
+## Keyed/IdeoChange.xml
+
+| key | source | translation |
+|-----|--------|-------------|
+| `EnhancedIdeology.LetterLabelIdeoChange` | Ideoligion change | 理念轉變 |
+| `EnhancedIdeology.IdeoChange.Drift` | {PAWN_labelShort}'s doubts about {OLDIDEO_name} have grown too strong. {PAWN_pronoun} now follows {NEWIDEO_name}. | {PAWN_labelShort}對{OLDIDEO_name}的懷疑已無法壓抑，如今改為信奉{NEWIDEO_name}。 |
+| `EnhancedIdeology.IdeoChange.Crisis` | {PAWN_labelShort} has abandoned {OLDIDEO_name} and now follows {NEWIDEO_name}. | {PAWN_labelShort}放棄了{OLDIDEO_name}，如今信奉{NEWIDEO_name}。 |
+| `EnhancedIdeology.IdeoChange.Ritual` | The conversion ritual worked: {PAWN_labelShort} has abandoned {OLDIDEO_name} and now follows {NEWIDEO_name}. | 皈依儀式成功了：{PAWN_labelShort}放棄了{OLDIDEO_name}，如今信奉{NEWIDEO_name}。 |
+| `EnhancedIdeology.IdeoChange.BookDestroyed` | Shaken by the destruction of {BOOK_label}, {PAWN_labelShort} has abandoned {OLDIDEO_name} and now follows {NEWIDEO_name}. | {BOOK_label}遭到摧毀，使{PAWN_labelShort}深受動搖，放棄了{OLDIDEO_name}，如今信奉{NEWIDEO_name}。 |
+
 ## Keyed/Interaction_IdeologicalDebate.xml
 
 | key | source | translation |
@@ -115,6 +125,11 @@
 | `EnhancedIdeology.SaveCompatMinCertainty.Tip` | When loading a vanilla or pre-mod save, pawns whose certainty is below this have their beliefs seeded to at least this target instead of zero. Prevents a pawn with 0% certainty from being left with no convictions whatsoever. | 載入原版或模組前的存檔時，感悟低於此值的棋子，其信念目標至少設為此值而非零。防止感悟0%的棋子完全失去所有信念。 |
 | `EnhancedIdeology.ShowOpinionTab` | Show Ideology tab | 顯示理念分頁 |
 | `EnhancedIdeology.ShowOpinionTab.Tip` | Show the Ideology tab on pawns and caravans. When off, the Social tab gets an Ideology button instead, which opens the same view in a window that follows the selected pawn. | 在角色與旅隊上顯示理念分頁。關閉後，社交分頁會出現一個理念按鈕，在一個跟隨所選角色的視窗中開啟相同的內容。 |
+| `EnhancedIdeology.IdeoChangeNotification` | Ideoligion change notifications: | 理念轉變通知： |
+| `EnhancedIdeology.IdeoChangeNotification.Tip` | How you are told when a colonist, prisoner or slave changes ideoligion. Rituals, speeches, the convert ability and mental breaks still mention conversions in their own letters and messages. | 殖民者、囚犯或奴隸改變理念時的通知方式。儀式、演講、皈依能力與精神崩潰仍會在各自的信件與訊息中提及皈依。 |
+| `EnhancedIdeology.IdeoChangeNotification.Letter` | Letter | 信件 |
+| `EnhancedIdeology.IdeoChangeNotification.Message` | Message | 訊息 |
+| `EnhancedIdeology.IdeoChangeNotification.Off` | Off | 關閉 |
 | `EnhancedIdeology.DebugInteractionWorkers` | DEV: Debug Interaction Workers | 開發：除錯互動工作器 |
 | `EnhancedIdeology.DebugInteractionWorkers.Tip` | Enables debug logging for interaction workers when dev mode is active. I suggest you leave this off unless debugging Enhanced Ideology specifically. | 在開發者模式啟用時，為互動工作器啟用除錯紀錄。建議除非專門除錯「Enhanced Ideology」，否則保持關閉。 |
 
@@ -322,6 +337,10 @@
 | `EB_GoodDebate.stages.0.description` | We had a stimulating debate about our beliefs. A meeting of open minds. | 我們就信念進行了一場精彩刺激的辯論，是開放心靈的相遇。 |
 | `EB_BadDebate.stages.0.label` | heretical debate | 異端辯論 |
 | `EB_BadDebate.stages.0.description` | I had to refute their deviant beliefs. Diversity of thought is a poison. | 我不得不駁斥他們偏離正道的信念。思想多樣性是一種毒素。 |
+| `EB_GoodDebateOpinion.stages.0.label` | good debate | 良好的辯論 |
+| `EB_GoodDebateOpinion.stages.0.description` | We had a stimulating debate about our beliefs. A meeting of open minds. | 我們就信念進行了一場精彩刺激的辯論，是開放心靈的相遇。 |
+| `EB_BadDebateOpinion.stages.0.label` | heretical debate | 異端辯論 |
+| `EB_BadDebateOpinion.stages.0.description` | I had to refute their deviant beliefs. Diversity of thought is a poison. | 我不得不駁斥他們偏離正道的信念。思想多樣性是一種毒素。 |
 | `EB_ProselytizerDebated.stages.0.label` | spread the word | 傳播信仰 |
 | `EB_ProselytizerDebated.stages.0.description` | I argued for the truth of my faith. Whatever the outcome, the attempt itself was a righteous act. | 我為信仰的真理而辯，無論結果如何，這份嘗試本身就是正義之舉。 |
 | `EB_ProselytizerConverted.stages.0.label` | brought a soul to the faith | 引領靈魂皈依 |
@@ -330,6 +349,8 @@
 | `EB_ProselytizerFailedConversion.stages.0.description` | I tried to bring someone to the faith and failed. They remain in their ignorance. | 我嘗試引領某人皈依卻失敗了，他們仍沉浸在無知之中。 |
 | `EB_ApostacyDebated.stages.0.label` | faith challenged | 信仰受到挑戰 |
 | `EB_ApostacyDebated.stages.0.description` | I had to defend the truth of my faith against a challenger. The very fact they dared question it is an insult. | 我不得不抵禦挑戰者，捍衛信仰的真理。他們竟敢質疑，這本身就是一種侮辱。 |
+| `EB_HereticCoBeliever.stages.0.label` | heretic | 異端 |
+| `EB_HereticCoBeliever.stages.0.description` | They claim to share my faith, yet they stray from its teachings. | 他們聲稱與我信仰相同，卻背離了它的教誨。 |
 | `EB_CognitiveDissonance.stages.0.label` | cognitive dissonance | 認知失調 |
 | `EB_CognitiveDissonance.stages.0.description` | I shouldn't be participating in other ideoligion's practices. | 我不應該參與其他理念的活動。 |
 | `EB_FaithReaffirmed.stages.0.label` | faith reaffirmed | 信仰得到肯定 |

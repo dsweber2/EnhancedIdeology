@@ -45,6 +45,16 @@
 | `EnhancedIdeology.Convert.Factor.Intellectual` | Intellectual debate: {0} vs {1} | Intelektuální debata: {0} vs {1} |
 | `EnhancedIdeology.Convert.Factor.Social` | Social impact: {0} vs {1} | Sociální vliv: {0} vs {1} |
 
+## Keyed/IdeoChange.xml
+
+| key | source | translation |
+|-----|--------|-------------|
+| `EnhancedIdeology.LetterLabelIdeoChange` | Ideoligion change | Změna ideobožství |
+| `EnhancedIdeology.IdeoChange.Drift` | {PAWN_labelShort}'s doubts about {OLDIDEO_name} have grown too strong. {PAWN_pronoun} now follows {NEWIDEO_name}. | {PAWN_labelShort} už příliš pochybuje o {OLDIDEO_name} a nyní následuje {NEWIDEO_name}. |
+| `EnhancedIdeology.IdeoChange.Crisis` | {PAWN_labelShort} has abandoned {OLDIDEO_name} and now follows {NEWIDEO_name}. | {PAWN_labelShort} se odvrací od {OLDIDEO_name} a nyní následuje {NEWIDEO_name}. |
+| `EnhancedIdeology.IdeoChange.Ritual` | The conversion ritual worked: {PAWN_labelShort} has abandoned {OLDIDEO_name} and now follows {NEWIDEO_name}. | Rituál konverze uspěl: {PAWN_labelShort} se odvrací od {OLDIDEO_name} a nyní následuje {NEWIDEO_name}. |
+| `EnhancedIdeology.IdeoChange.BookDestroyed` | Shaken by the destruction of {BOOK_label}, {PAWN_labelShort} has abandoned {OLDIDEO_name} and now follows {NEWIDEO_name}. | Po zničení {BOOK_label} se {PAWN_labelShort} odvrací od {OLDIDEO_name} a nyní následuje {NEWIDEO_name}. |
+
 ## Keyed/Interaction_IdeologicalDebate.xml
 
 | key | source | translation |
@@ -115,6 +125,11 @@
 | `EnhancedIdeology.SaveCompatMinCertainty.Tip` | When loading a vanilla or pre-mod save, pawns whose certainty is below this have their beliefs seeded to at least this target instead of zero. Prevents a pawn with 0% certainty from being left with no convictions whatsoever. | Při načtení základní nebo předmodové uložené hry mají pawni s jistotou pod touto hodnotou přesvědčení nastaveno alespoň na tuto cílovou hodnotu místo nuly. Zabraňuje tomu, aby pawn s 0% jistotou zůstal zcela bez přesvědčení. |
 | `EnhancedIdeology.ShowOpinionTab` | Show Ideology tab | Zobrazit záložku Ideobožství |
 | `EnhancedIdeology.ShowOpinionTab.Tip` | Show the Ideology tab on pawns and caravans. When off, the Social tab gets an Ideology button instead, which opens the same view in a window that follows the selected pawn. | Zobrazí záložku Ideobožství u postav a karavan. Když je vypnuto, záložka Vztahy získá tlačítko Ideobožství, které otevře stejný přehled v okně sledujícím vybranou postavu. |
+| `EnhancedIdeology.IdeoChangeNotification` | Ideoligion change notifications: | Oznámení o změně ideobožství: |
+| `EnhancedIdeology.IdeoChangeNotification.Tip` | How you are told when a colonist, prisoner or slave changes ideoligion. Rituals, speeches, the convert ability and mental breaks still mention conversions in their own letters and messages. | Způsob oznámení, když kolonista, vězeň nebo otrok změní ideobožství. Rituály, projevy, schopnost konverze a psychická zhroucení i nadále zmiňují konverze ve vlastních dopisech a zprávách. |
+| `EnhancedIdeology.IdeoChangeNotification.Letter` | Letter | Dopis |
+| `EnhancedIdeology.IdeoChangeNotification.Message` | Message | Zpráva |
+| `EnhancedIdeology.IdeoChangeNotification.Off` | Off | Vypnuto |
 | `EnhancedIdeology.DebugInteractionWorkers` | DEV: Debug Interaction Workers | DEV: Ladění interakčních workerů |
 | `EnhancedIdeology.DebugInteractionWorkers.Tip` | Enables debug logging for interaction workers when dev mode is active. I suggest you leave this off unless debugging Enhanced Ideology specifically. | Povolí ladící protokolování pro interakční workery při aktivním vývojářském režimu. Doporučujeme ponechat vypnuté, pokud neladíte přímo Enhanced Ideology. |
 
@@ -322,6 +337,10 @@
 | `EB_GoodDebate.stages.0.description` | We had a stimulating debate about our beliefs. A meeting of open minds. | Vedli jsme podnětnou debatu o našich přesvědčeních. Setkání otevřených myslí. |
 | `EB_BadDebate.stages.0.label` | heretical debate | kacířská debata |
 | `EB_BadDebate.stages.0.description` | I had to refute their deviant beliefs. Diversity of thought is a poison. | Musel jsem vyvrátit jejich odchylná přesvědčení. Různorodost myšlení je jed. |
+| `EB_GoodDebateOpinion.stages.0.label` | good debate | dobrá debata |
+| `EB_GoodDebateOpinion.stages.0.description` | We had a stimulating debate about our beliefs. A meeting of open minds. | Vedli jsme podnětnou debatu o našich přesvědčeních. Setkání otevřených myslí. |
+| `EB_BadDebateOpinion.stages.0.label` | heretical debate | kacířská debata |
+| `EB_BadDebateOpinion.stages.0.description` | I had to refute their deviant beliefs. Diversity of thought is a poison. | Musel jsem vyvrátit jejich odchylná přesvědčení. Různorodost myšlení je jed. |
 | `EB_ProselytizerDebated.stages.0.label` | spread the word | šířil slovo |
 | `EB_ProselytizerDebated.stages.0.description` | I argued for the truth of my faith. Whatever the outcome, the attempt itself was a righteous act. | Hájil jsem pravdu své víry. Ať byl výsledek jakýkoli, samotný pokus byl spravedlivým činem. |
 | `EB_ProselytizerConverted.stages.0.label` | brought a soul to the faith | přivedl duši k víře |
@@ -330,6 +349,8 @@
 | `EB_ProselytizerFailedConversion.stages.0.description` | I tried to bring someone to the faith and failed. They remain in their ignorance. | Snažil jsem se přivést někoho k víře a neuspěl. Zůstávají ve své nevědomosti. |
 | `EB_ApostacyDebated.stages.0.label` | faith challenged | víra zpochybněna |
 | `EB_ApostacyDebated.stages.0.description` | I had to defend the truth of my faith against a challenger. The very fact they dared question it is an insult. | Musel jsem hájit pravdu své víry proti zpochybňovateli. Již samotný fakt, že si dovolili ji zpochybnit, je urážka. |
+| `EB_HereticCoBeliever.stages.0.label` | heretic | kacíř |
+| `EB_HereticCoBeliever.stages.0.description` | They claim to share my faith, yet they stray from its teachings. | Tvrdí, že sdílí mou víru, a přesto se odchylují od jejího učení. |
 | `EB_CognitiveDissonance.stages.0.label` | cognitive dissonance | kognitivní disonance |
 | `EB_CognitiveDissonance.stages.0.description` | I shouldn't be participating in other ideoligion's practices. | Neměl bych se účastnit praktik jiných ideobožství. |
 | `EB_FaithReaffirmed.stages.0.label` | faith reaffirmed | víra potvrzena |

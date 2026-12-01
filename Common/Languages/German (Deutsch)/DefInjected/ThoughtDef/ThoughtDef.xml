@@ -20,6 +20,10 @@
   <EB_GoodDebate.stages.0.description>Wir hatten eine anregende Debatte über unsere Überzeugungen. Ein Treffen aufgeschlossener Geister.</EB_GoodDebate.stages.0.description>
   <EB_BadDebate.stages.0.label>häretische Debatte</EB_BadDebate.stages.0.label>
   <EB_BadDebate.stages.0.description>Ich musste ihre abweichenden Überzeugungen widerlegen. Gedankenvielfalt ist ein Gift.</EB_BadDebate.stages.0.description>
+  <EB_GoodDebateOpinion.stages.0.label>gute Debatte</EB_GoodDebateOpinion.stages.0.label>
+  <EB_GoodDebateOpinion.stages.0.description>Wir hatten eine anregende Debatte über unsere Überzeugungen. Ein Treffen aufgeschlossener Geister.</EB_GoodDebateOpinion.stages.0.description>
+  <EB_BadDebateOpinion.stages.0.label>häretische Debatte</EB_BadDebateOpinion.stages.0.label>
+  <EB_BadDebateOpinion.stages.0.description>Ich musste ihre abweichenden Überzeugungen widerlegen. Gedankenvielfalt ist ein Gift.</EB_BadDebateOpinion.stages.0.description>
   <EB_ProselytizerDebated.stages.0.label>das Wort verbreitet</EB_ProselytizerDebated.stages.0.label>
   <EB_ProselytizerDebated.stages.0.description>Ich habe für die Wahrheit meines Glaubens argumentiert. Was auch immer das Ergebnis war — der Versuch selbst war eine rechtschaffene Tat.</EB_ProselytizerDebated.stages.0.description>
   <EB_ProselytizerConverted.stages.0.label>eine Seele bekehrt</EB_ProselytizerConverted.stages.0.label>
@@ -28,6 +32,8 @@
   <EB_ProselytizerFailedConversion.stages.0.description>Ich habe versucht, jemanden zum Glauben zu bringen, und bin gescheitert. Sie verharren in ihrer Unwissenheit.</EB_ProselytizerFailedConversion.stages.0.description>
   <EB_ApostacyDebated.stages.0.label>Glaube herausgefordert</EB_ApostacyDebated.stages.0.label>
   <EB_ApostacyDebated.stages.0.description>Ich musste die Wahrheit meines Glaubens gegen einen Herausforderer verteidigen. Die bloße Tatsache, dass sie es wagten, ihn in Frage zu stellen, ist eine Beleidigung.</EB_ApostacyDebated.stages.0.description>
+  <EB_HereticCoBeliever.stages.0.label>Häretiker</EB_HereticCoBeliever.stages.0.label>
+  <EB_HereticCoBeliever.stages.0.description>Sie behaupten, meinen Glauben zu teilen, und weichen doch von seinen Lehren ab.</EB_HereticCoBeliever.stages.0.description>
   <EB_CognitiveDissonance.stages.0.label>kognitive Dissonanz</EB_CognitiveDissonance.stages.0.label>
   <EB_CognitiveDissonance.stages.0.description>Ich sollte nicht an den Praktiken anderer Ideoligionen teilnehmen.</EB_CognitiveDissonance.stages.0.description>
   <EB_FaithReaffirmed.stages.0.label>Glaube bestätigt</EB_FaithReaffirmed.stages.0.label>

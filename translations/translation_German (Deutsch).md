@@ -337,6 +337,10 @@
 | `EB_GoodDebate.stages.0.description` | We had a stimulating debate about our beliefs. A meeting of open minds. | Wir hatten eine anregende Debatte über unsere Überzeugungen. Ein Treffen aufgeschlossener Geister. |
 | `EB_BadDebate.stages.0.label` | heretical debate | häretische Debatte |
 | `EB_BadDebate.stages.0.description` | I had to refute their deviant beliefs. Diversity of thought is a poison. | Ich musste ihre abweichenden Überzeugungen widerlegen. Gedankenvielfalt ist ein Gift. |
+| `EB_GoodDebateOpinion.stages.0.label` | good debate | gute Debatte |
+| `EB_GoodDebateOpinion.stages.0.description` | We had a stimulating debate about our beliefs. A meeting of open minds. | Wir hatten eine anregende Debatte über unsere Überzeugungen. Ein Treffen aufgeschlossener Geister. |
+| `EB_BadDebateOpinion.stages.0.label` | heretical debate | häretische Debatte |
+| `EB_BadDebateOpinion.stages.0.description` | I had to refute their deviant beliefs. Diversity of thought is a poison. | Ich musste ihre abweichenden Überzeugungen widerlegen. Gedankenvielfalt ist ein Gift. |
 | `EB_ProselytizerDebated.stages.0.label` | spread the word | das Wort verbreitet |
 | `EB_ProselytizerDebated.stages.0.description` | I argued for the truth of my faith. Whatever the outcome, the attempt itself was a righteous act. | Ich habe für die Wahrheit meines Glaubens argumentiert. Was auch immer das Ergebnis war — der Versuch selbst war eine rechtschaffene Tat. |
 | `EB_ProselytizerConverted.stages.0.label` | brought a soul to the faith | eine Seele bekehrt |
@@ -345,6 +349,8 @@
 | `EB_ProselytizerFailedConversion.stages.0.description` | I tried to bring someone to the faith and failed. They remain in their ignorance. | Ich habe versucht, jemanden zum Glauben zu bringen, und bin gescheitert. Sie verharren in ihrer Unwissenheit. |
 | `EB_ApostacyDebated.stages.0.label` | faith challenged | Glaube herausgefordert |
 | `EB_ApostacyDebated.stages.0.description` | I had to defend the truth of my faith against a challenger. The very fact they dared question it is an insult. | Ich musste die Wahrheit meines Glaubens gegen einen Herausforderer verteidigen. Die bloße Tatsache, dass sie es wagten, ihn in Frage zu stellen, ist eine Beleidigung. |
+| `EB_HereticCoBeliever.stages.0.label` | heretic | Häretiker |
+| `EB_HereticCoBeliever.stages.0.description` | They claim to share my faith, yet they stray from its teachings. | Sie behaupten, meinen Glauben zu teilen, und weichen doch von seinen Lehren ab. |
 | `EB_CognitiveDissonance.stages.0.label` | cognitive dissonance | kognitive Dissonanz |
 | `EB_CognitiveDissonance.stages.0.description` | I shouldn't be participating in other ideoligion's practices. | Ich sollte nicht an den Praktiken anderer Ideoligionen teilnehmen. |
 | `EB_FaithReaffirmed.stages.0.label` | faith reaffirmed | Glaube bestätigt |

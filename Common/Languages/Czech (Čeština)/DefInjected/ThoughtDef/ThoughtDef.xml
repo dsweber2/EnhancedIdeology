@@ -20,6 +20,10 @@
   <EB_GoodDebate.stages.0.description>Vedli jsme podnětnou debatu o našich přesvědčeních. Setkání otevřených myslí.</EB_GoodDebate.stages.0.description>
   <EB_BadDebate.stages.0.label>kacířská debata</EB_BadDebate.stages.0.label>
   <EB_BadDebate.stages.0.description>Musel jsem vyvrátit jejich odchylná přesvědčení. Různorodost myšlení je jed.</EB_BadDebate.stages.0.description>
+  <EB_GoodDebateOpinion.stages.0.label>dobrá debata</EB_GoodDebateOpinion.stages.0.label>
+  <EB_GoodDebateOpinion.stages.0.description>Vedli jsme podnětnou debatu o našich přesvědčeních. Setkání otevřených myslí.</EB_GoodDebateOpinion.stages.0.description>
+  <EB_BadDebateOpinion.stages.0.label>kacířská debata</EB_BadDebateOpinion.stages.0.label>
+  <EB_BadDebateOpinion.stages.0.description>Musel jsem vyvrátit jejich odchylná přesvědčení. Různorodost myšlení je jed.</EB_BadDebateOpinion.stages.0.description>
   <EB_ProselytizerDebated.stages.0.label>šířil slovo</EB_ProselytizerDebated.stages.0.label>
   <EB_ProselytizerDebated.stages.0.description>Hájil jsem pravdu své víry. Ať byl výsledek jakýkoli, samotný pokus byl spravedlivým činem.</EB_ProselytizerDebated.stages.0.description>
   <EB_ProselytizerConverted.stages.0.label>přivedl duši k víře</EB_ProselytizerConverted.stages.0.label>
@@ -28,6 +32,8 @@
   <EB_ProselytizerFailedConversion.stages.0.description>Snažil jsem se přivést někoho k víře a neuspěl. Zůstávají ve své nevědomosti.</EB_ProselytizerFailedConversion.stages.0.description>
   <EB_ApostacyDebated.stages.0.label>víra zpochybněna</EB_ApostacyDebated.stages.0.label>
   <EB_ApostacyDebated.stages.0.description>Musel jsem hájit pravdu své víry proti zpochybňovateli. Již samotný fakt, že si dovolili ji zpochybnit, je urážka.</EB_ApostacyDebated.stages.0.description>
+  <EB_HereticCoBeliever.stages.0.label>kacíř</EB_HereticCoBeliever.stages.0.label>
+  <EB_HereticCoBeliever.stages.0.description>Tvrdí, že sdílí mou víru, a přesto se odchylují od jejího učení.</EB_HereticCoBeliever.stages.0.description>
   <EB_CognitiveDissonance.stages.0.label>kognitivní disonance</EB_CognitiveDissonance.stages.0.label>
   <EB_CognitiveDissonance.stages.0.description>Neměl bych se účastnit praktik jiných ideobožství.</EB_CognitiveDissonance.stages.0.description>
   <EB_FaithReaffirmed.stages.0.label>víra potvrzena</EB_FaithReaffirmed.stages.0.label>

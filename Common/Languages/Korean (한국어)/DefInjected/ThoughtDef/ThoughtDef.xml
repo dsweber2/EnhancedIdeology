@@ -20,6 +20,10 @@
   <EB_GoodDebate.stages.0.description>우리의 신념에 대해 자극적인 토론을 나눴습니다. 열린 마음의 만남이었습니다.</EB_GoodDebate.stages.0.description>
   <EB_BadDebate.stages.0.label>이단적 토론</EB_BadDebate.stages.0.label>
   <EB_BadDebate.stages.0.description>그들의 이단적 신념을 반박해야 했습니다. 사상의 다양성은 독입니다.</EB_BadDebate.stages.0.description>
+  <EB_GoodDebateOpinion.stages.0.label>좋은 토론</EB_GoodDebateOpinion.stages.0.label>
+  <EB_GoodDebateOpinion.stages.0.description>우리의 신념에 대해 자극적인 토론을 나눴습니다. 열린 마음의 만남이었습니다.</EB_GoodDebateOpinion.stages.0.description>
+  <EB_BadDebateOpinion.stages.0.label>이단적 토론</EB_BadDebateOpinion.stages.0.label>
+  <EB_BadDebateOpinion.stages.0.description>그들의 이단적 신념을 반박해야 했습니다. 사상의 다양성은 독입니다.</EB_BadDebateOpinion.stages.0.description>
   <EB_ProselytizerDebated.stages.0.label>말씀 전파</EB_ProselytizerDebated.stages.0.label>
   <EB_ProselytizerDebated.stages.0.description>내 사상의 진리를 위해 논쟁했습니다. 결과가 어떻든, 시도 자체가 의로운 행동이었습니다.</EB_ProselytizerDebated.stages.0.description>
   <EB_ProselytizerConverted.stages.0.label>영혼을 사상으로 인도함</EB_ProselytizerConverted.stages.0.label>
@@ -28,6 +32,8 @@
   <EB_ProselytizerFailedConversion.stages.0.description>누군가를 사상으로 인도하려 했지만 실패했습니다. 그들은 무지 속에 남아 있습니다.</EB_ProselytizerFailedConversion.stages.0.description>
   <EB_ApostacyDebated.stages.0.label>믿음에 도전받음</EB_ApostacyDebated.stages.0.label>
   <EB_ApostacyDebated.stages.0.description>도전자에 맞서 내 사상의 진리를 지켜야 했습니다. 감히 의심했다는 사실 자체가 모욕입니다.</EB_ApostacyDebated.stages.0.description>
+  <EB_HereticCoBeliever.stages.0.label>이단자</EB_HereticCoBeliever.stages.0.label>
+  <EB_HereticCoBeliever.stages.0.description>나와 같은 믿음을 가졌다면서 그 가르침에서 벗어나고 있다.</EB_HereticCoBeliever.stages.0.description>
   <EB_CognitiveDissonance.stages.0.label>인지 부조화</EB_CognitiveDissonance.stages.0.label>
   <EB_CognitiveDissonance.stages.0.description>다른 사상의 행사에 참여해서는 안 됩니다.</EB_CognitiveDissonance.stages.0.description>
   <EB_FaithReaffirmed.stages.0.label>믿음 재확인</EB_FaithReaffirmed.stages.0.label>

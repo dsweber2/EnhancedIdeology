@@ -45,6 +45,16 @@
 | `EnhancedIdeology.Convert.Factor.Intellectual` | Intellectual debate: {0} vs {1} | 知的議論: {0} 対 {1} |
 | `EnhancedIdeology.Convert.Factor.Social` | Social impact: {0} vs {1} | 社会的影響: {0} 対 {1} |
 
+## Keyed/IdeoChange.xml
+
+| key | source | translation |
+|-----|--------|-------------|
+| `EnhancedIdeology.LetterLabelIdeoChange` | Ideoligion change | 思想の変化 |
+| `EnhancedIdeology.IdeoChange.Drift` | {PAWN_labelShort}'s doubts about {OLDIDEO_name} have grown too strong. {PAWN_pronoun} now follows {NEWIDEO_name}. | {PAWN_labelShort}は{OLDIDEO_name}への疑念を抑えきれなくなり、{NEWIDEO_name}を信奉するようになりました。 |
+| `EnhancedIdeology.IdeoChange.Crisis` | {PAWN_labelShort} has abandoned {OLDIDEO_name} and now follows {NEWIDEO_name}. | {PAWN_labelShort}は{OLDIDEO_name}を捨て、{NEWIDEO_name}を信奉するようになりました。 |
+| `EnhancedIdeology.IdeoChange.Ritual` | The conversion ritual worked: {PAWN_labelShort} has abandoned {OLDIDEO_name} and now follows {NEWIDEO_name}. | 改宗の儀式は成功しました。{PAWN_labelShort}は{OLDIDEO_name}を捨て、{NEWIDEO_name}を信奉するようになりました。 |
+| `EnhancedIdeology.IdeoChange.BookDestroyed` | Shaken by the destruction of {BOOK_label}, {PAWN_labelShort} has abandoned {OLDIDEO_name} and now follows {NEWIDEO_name}. | {BOOK_label}が破壊されたことで{PAWN_labelShort}は動揺し、{OLDIDEO_name}を捨てて{NEWIDEO_name}を信奉するようになりました。 |
+
 ## Keyed/Interaction_IdeologicalDebate.xml
 
 | key | source | translation |
@@ -115,6 +125,11 @@
 | `EnhancedIdeology.SaveCompatMinCertainty.Tip` | When loading a vanilla or pre-mod save, pawns whose certainty is below this have their beliefs seeded to at least this target instead of zero. Prevents a pawn with 0% certainty from being left with no convictions whatsoever. | バニラまたはMOD導入前のセーブを読み込む際、信仰度がこれを下回るポーンの信条はゼロの代わりに最低限この目標値に設定される。信仰度0%のポーンが確信を一切持たない状態になるのを防ぐ。 |
 | `EnhancedIdeology.ShowOpinionTab` | Show Ideology tab | 思想タブを表示 |
 | `EnhancedIdeology.ShowOpinionTab.Tip` | Show the Ideology tab on pawns and caravans. When off, the Social tab gets an Ideology button instead, which opens the same view in a window that follows the selected pawn. | 入植者とキャラバン隊に思想タブを表示します。オフにすると、社交タブに思想ボタンが追加され、選択中の人物に追従するウィンドウで同じ画面を開きます。 |
+| `EnhancedIdeology.IdeoChangeNotification` | Ideoligion change notifications: | 思想の変化の通知： |
+| `EnhancedIdeology.IdeoChangeNotification.Tip` | How you are told when a colonist, prisoner or slave changes ideoligion. Rituals, speeches, the convert ability and mental breaks still mention conversions in their own letters and messages. | 入植者・囚人・奴隷が思想を変えたときの通知方法です。儀式・演説・改宗アビリティ・精神崩壊は、引き続きそれぞれのレターやメッセージで改宗に言及します。 |
+| `EnhancedIdeology.IdeoChangeNotification.Letter` | Letter | レター |
+| `EnhancedIdeology.IdeoChangeNotification.Message` | Message | メッセージ |
+| `EnhancedIdeology.IdeoChangeNotification.Off` | Off | オフ |
 | `EnhancedIdeology.DebugInteractionWorkers` | DEV: Debug Interaction Workers | 開発: インタラクションワーカーのデバッグ |
 | `EnhancedIdeology.DebugInteractionWorkers.Tip` | Enables debug logging for interaction workers when dev mode is active. I suggest you leave this off unless debugging Enhanced Ideology specifically. | 開発モード有効時にインタラクションワーカーのデバッグログを有効にする。Enhanced Ideologyのデバッグ以外ではオフにすることを推奨する。 |
 
@@ -322,6 +337,10 @@
 | `EB_GoodDebate.stages.0.description` | We had a stimulating debate about our beliefs. A meeting of open minds. | 信条について刺激的な議論をした。開かれた心の出会いだった。 |
 | `EB_BadDebate.stages.0.label` | heretical debate | 異端的な議論 |
 | `EB_BadDebate.stages.0.description` | I had to refute their deviant beliefs. Diversity of thought is a poison. | 彼らの逸脱した信条を論駁しなければならなかった。思想の多様性は毒だ。 |
+| `EB_GoodDebateOpinion.stages.0.label` | good debate | 良い議論 |
+| `EB_GoodDebateOpinion.stages.0.description` | We had a stimulating debate about our beliefs. A meeting of open minds. | 信条について刺激的な議論をした。開かれた心の出会いだった。 |
+| `EB_BadDebateOpinion.stages.0.label` | heretical debate | 異端的な議論 |
+| `EB_BadDebateOpinion.stages.0.description` | I had to refute their deviant beliefs. Diversity of thought is a poison. | 彼らの逸脱した信条を論駁しなければならなかった。思想の多様性は毒だ。 |
 | `EB_ProselytizerDebated.stages.0.label` | spread the word | 教えを広めた |
 | `EB_ProselytizerDebated.stages.0.description` | I argued for the truth of my faith. Whatever the outcome, the attempt itself was a righteous act. | 信仰の真実のために議論した。結果がどうあれ、その試み自体が義なる行為だった。 |
 | `EB_ProselytizerConverted.stages.0.label` | brought a soul to the faith | 魂を信仰に導いた |
@@ -330,6 +349,8 @@
 | `EB_ProselytizerFailedConversion.stages.0.description` | I tried to bring someone to the faith and failed. They remain in their ignorance. | 誰かを信仰に導こうとして失敗した。彼らは無知のままだ。 |
 | `EB_ApostacyDebated.stages.0.label` | faith challenged | 信仰に挑まれた |
 | `EB_ApostacyDebated.stages.0.description` | I had to defend the truth of my faith against a challenger. The very fact they dared question it is an insult. | 挑戦者に対して信仰の真実を守らなければならなかった。疑問を呈した事実自体が侮辱だ。 |
+| `EB_HereticCoBeliever.stages.0.label` | heretic | 異端者 |
+| `EB_HereticCoBeliever.stages.0.description` | They claim to share my faith, yet they stray from its teachings. | 私と同じ信仰を持つと言いながら、その教えから外れている。 |
 | `EB_CognitiveDissonance.stages.0.label` | cognitive dissonance | 認知的不協和 |
 | `EB_CognitiveDissonance.stages.0.description` | I shouldn't be participating in other ideoligion's practices. | 他の思想の慣行に参加すべきではなかった。 |
 | `EB_FaithReaffirmed.stages.0.label` | faith reaffirmed | 信仰が再確認された |

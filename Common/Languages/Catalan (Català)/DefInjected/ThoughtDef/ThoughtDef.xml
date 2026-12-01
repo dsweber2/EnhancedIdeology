@@ -20,6 +20,10 @@
   <EB_GoodDebate.stages.0.description>Hem tingut un debat estimulant sobre les nostres creences. Una trobada de ments obertes.</EB_GoodDebate.stages.0.description>
   <EB_BadDebate.stages.0.label>debat heretge</EB_BadDebate.stages.0.label>
   <EB_BadDebate.stages.0.description>He hagut de refutar les seves creences desviades. La diversitat de pensament és un verí.</EB_BadDebate.stages.0.description>
+  <EB_GoodDebateOpinion.stages.0.label>bon debat</EB_GoodDebateOpinion.stages.0.label>
+  <EB_GoodDebateOpinion.stages.0.description>Hem tingut un debat estimulant sobre les nostres creences. Una trobada de ments obertes.</EB_GoodDebateOpinion.stages.0.description>
+  <EB_BadDebateOpinion.stages.0.label>debat heretge</EB_BadDebateOpinion.stages.0.label>
+  <EB_BadDebateOpinion.stages.0.description>He hagut de refutar les seves creences desviades. La diversitat de pensament és un verí.</EB_BadDebateOpinion.stages.0.description>
   <EB_ProselytizerDebated.stages.0.label>ha difós la paraula</EB_ProselytizerDebated.stages.0.label>
   <EB_ProselytizerDebated.stages.0.description>He defensat la veritat de la meva fe. Sigui quin sigui el resultat, l'intent en si mateix va ser un acte just.</EB_ProselytizerDebated.stages.0.description>
   <EB_ProselytizerConverted.stages.0.label>ha portat una ànima a la fe</EB_ProselytizerConverted.stages.0.label>
@@ -28,6 +32,8 @@
   <EB_ProselytizerFailedConversion.stages.0.description>He intentat portar algú a la fe i he fracassat. Romanen en la seva ignorància.</EB_ProselytizerFailedConversion.stages.0.description>
   <EB_ApostacyDebated.stages.0.label>fe desafiada</EB_ApostacyDebated.stages.0.label>
   <EB_ApostacyDebated.stages.0.description>He hagut de defensar la veritat de la meva fe davant un desafiador. El simple fet que s'atrevissin a qüestionar-la és un insult.</EB_ApostacyDebated.stages.0.description>
+  <EB_HereticCoBeliever.stages.0.label>heretge</EB_HereticCoBeliever.stages.0.label>
+  <EB_HereticCoBeliever.stages.0.description>Diuen que comparteixen la meva fe, però s'aparten dels seus ensenyaments.</EB_HereticCoBeliever.stages.0.description>
   <EB_CognitiveDissonance.stages.0.label>dissonància cognitiva</EB_CognitiveDissonance.stages.0.label>
   <EB_CognitiveDissonance.stages.0.description>No hauria de participar en les pràctiques d'altres ideoligions.</EB_CognitiveDissonance.stages.0.description>
   <EB_FaithReaffirmed.stages.0.label>fe reafirmada</EB_FaithReaffirmed.stages.0.label>

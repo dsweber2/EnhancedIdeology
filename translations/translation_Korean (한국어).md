@@ -45,6 +45,16 @@
 | `EnhancedIdeology.Convert.Factor.Intellectual` | Intellectual debate: {0} vs {1} | 지적 토론: {0} vs {1} |
 | `EnhancedIdeology.Convert.Factor.Social` | Social impact: {0} vs {1} | 사회적 영향: {0} vs {1} |
 
+## Keyed/IdeoChange.xml
+
+| key | source | translation |
+|-----|--------|-------------|
+| `EnhancedIdeology.LetterLabelIdeoChange` | Ideoligion change | 사상 변화 |
+| `EnhancedIdeology.IdeoChange.Drift` | {PAWN_labelShort}'s doubts about {OLDIDEO_name} have grown too strong. {PAWN_pronoun} now follows {NEWIDEO_name}. | {OLDIDEO_name}에 대한 {PAWN_labelShort}의 의심이 너무 커졌습니다. 이제 {NEWIDEO_name}을(를) 따릅니다. |
+| `EnhancedIdeology.IdeoChange.Crisis` | {PAWN_labelShort} has abandoned {OLDIDEO_name} and now follows {NEWIDEO_name}. | {PAWN_labelShort}이(가) {OLDIDEO_name}을(를) 버리고 이제 {NEWIDEO_name}을(를) 따릅니다. |
+| `EnhancedIdeology.IdeoChange.Ritual` | The conversion ritual worked: {PAWN_labelShort} has abandoned {OLDIDEO_name} and now follows {NEWIDEO_name}. | 교화 행사가 성공했습니다: {PAWN_labelShort}이(가) {OLDIDEO_name}을(를) 버리고 이제 {NEWIDEO_name}을(를) 따릅니다. |
+| `EnhancedIdeology.IdeoChange.BookDestroyed` | Shaken by the destruction of {BOOK_label}, {PAWN_labelShort} has abandoned {OLDIDEO_name} and now follows {NEWIDEO_name}. | {BOOK_label}의 파괴에 흔들린 {PAWN_labelShort}이(가) {OLDIDEO_name}을(를) 버리고 이제 {NEWIDEO_name}을(를) 따릅니다. |
+
 ## Keyed/Interaction_IdeologicalDebate.xml
 
 | key | source | translation |
@@ -115,6 +125,11 @@
 | `EnhancedIdeology.SaveCompatMinCertainty.Tip` | When loading a vanilla or pre-mod save, pawns whose certainty is below this have their beliefs seeded to at least this target instead of zero. Prevents a pawn with 0% certainty from being left with no convictions whatsoever. | 바닐라 또는 모드 이전 저장 파일을 불러올 때, 믿음이 이 값보다 낮은 폰의 신념이 0 대신 최소한 이 목표값으로 설정됩니다. 0% 믿음의 폰이 아무런 확신 없이 남겨지는 것을 방지합니다. |
 | `EnhancedIdeology.ShowOpinionTab` | Show Ideology tab | 사상 탭 표시 |
 | `EnhancedIdeology.ShowOpinionTab.Tip` | Show the Ideology tab on pawns and caravans. When off, the Social tab gets an Ideology button instead, which opens the same view in a window that follows the selected pawn. | 정착민과 상단에 사상 탭을 표시합니다. 끄면 관계 탭에 사상 버튼이 추가되며, 선택한 인물을 따라가는 창에서 같은 화면을 엽니다. |
+| `EnhancedIdeology.IdeoChangeNotification` | Ideoligion change notifications: | 사상 변화 알림: |
+| `EnhancedIdeology.IdeoChangeNotification.Tip` | How you are told when a colonist, prisoner or slave changes ideoligion. Rituals, speeches, the convert ability and mental breaks still mention conversions in their own letters and messages. | 정착민, 죄수 또는 노예가 사상을 바꿀 때 알리는 방식입니다. 행사, 연설, 교화 능력, 정신 붕괴는 여전히 각자의 편지와 메시지에서 교화를 언급합니다. |
+| `EnhancedIdeology.IdeoChangeNotification.Letter` | Letter | 편지 |
+| `EnhancedIdeology.IdeoChangeNotification.Message` | Message | 메시지 |
+| `EnhancedIdeology.IdeoChangeNotification.Off` | Off | 끄기 |
 | `EnhancedIdeology.DebugInteractionWorkers` | DEV: Debug Interaction Workers | 개발: 상호작용 워커 디버그 |
 | `EnhancedIdeology.DebugInteractionWorkers.Tip` | Enables debug logging for interaction workers when dev mode is active. I suggest you leave this off unless debugging Enhanced Ideology specifically. | 개발자 모드가 활성화되어 있을 때 상호작용 워커의 디버그 로깅을 활성화합니다. Enhanced Ideology를 직접 디버그하지 않는 한 끄는 것을 권장합니다. |
 
@@ -322,6 +337,10 @@
 | `EB_GoodDebate.stages.0.description` | We had a stimulating debate about our beliefs. A meeting of open minds. | 우리의 신념에 대해 자극적인 토론을 나눴습니다. 열린 마음의 만남이었습니다. |
 | `EB_BadDebate.stages.0.label` | heretical debate | 이단적 토론 |
 | `EB_BadDebate.stages.0.description` | I had to refute their deviant beliefs. Diversity of thought is a poison. | 그들의 이단적 신념을 반박해야 했습니다. 사상의 다양성은 독입니다. |
+| `EB_GoodDebateOpinion.stages.0.label` | good debate | 좋은 토론 |
+| `EB_GoodDebateOpinion.stages.0.description` | We had a stimulating debate about our beliefs. A meeting of open minds. | 우리의 신념에 대해 자극적인 토론을 나눴습니다. 열린 마음의 만남이었습니다. |
+| `EB_BadDebateOpinion.stages.0.label` | heretical debate | 이단적 토론 |
+| `EB_BadDebateOpinion.stages.0.description` | I had to refute their deviant beliefs. Diversity of thought is a poison. | 그들의 이단적 신념을 반박해야 했습니다. 사상의 다양성은 독입니다. |
 | `EB_ProselytizerDebated.stages.0.label` | spread the word | 말씀 전파 |
 | `EB_ProselytizerDebated.stages.0.description` | I argued for the truth of my faith. Whatever the outcome, the attempt itself was a righteous act. | 내 사상의 진리를 위해 논쟁했습니다. 결과가 어떻든, 시도 자체가 의로운 행동이었습니다. |
 | `EB_ProselytizerConverted.stages.0.label` | brought a soul to the faith | 영혼을 사상으로 인도함 |
@@ -330,6 +349,8 @@
 | `EB_ProselytizerFailedConversion.stages.0.description` | I tried to bring someone to the faith and failed. They remain in their ignorance. | 누군가를 사상으로 인도하려 했지만 실패했습니다. 그들은 무지 속에 남아 있습니다. |
 | `EB_ApostacyDebated.stages.0.label` | faith challenged | 믿음에 도전받음 |
 | `EB_ApostacyDebated.stages.0.description` | I had to defend the truth of my faith against a challenger. The very fact they dared question it is an insult. | 도전자에 맞서 내 사상의 진리를 지켜야 했습니다. 감히 의심했다는 사실 자체가 모욕입니다. |
+| `EB_HereticCoBeliever.stages.0.label` | heretic | 이단자 |
+| `EB_HereticCoBeliever.stages.0.description` | They claim to share my faith, yet they stray from its teachings. | 나와 같은 믿음을 가졌다면서 그 가르침에서 벗어나고 있다. |
 | `EB_CognitiveDissonance.stages.0.label` | cognitive dissonance | 인지 부조화 |
 | `EB_CognitiveDissonance.stages.0.description` | I shouldn't be participating in other ideoligion's practices. | 다른 사상의 행사에 참여해서는 안 됩니다. |
 | `EB_FaithReaffirmed.stages.0.label` | faith reaffirmed | 믿음 재확인 |

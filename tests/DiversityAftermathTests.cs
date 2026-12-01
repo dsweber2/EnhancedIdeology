@@ -5,12 +5,12 @@ public class DiversityAftermathTests : SeededTest
     private const float Third = 1f / 3f;
 
     [Theory]
-    [InlineData("IdeoDiversity_Approved", DebateAftermath.DiversityExtremeMoodFactor * Third)]
-    [InlineData("IdeoDiversity_Respected", DebateAftermath.DiversityExtremeMoodFactor * 2f * Third)]
-    [InlineData("IdeoDiversity_Exalted", DebateAftermath.DiversityExtremeMoodFactor)]
-    [InlineData("IdeoDiversity_Disapproved", DebateAftermath.DiversityExtremeMoodFactor * Third)]
-    [InlineData("IdeoDiversity_Horrible", DebateAftermath.DiversityExtremeMoodFactor * 2f * Third)]
-    [InlineData("IdeoDiversity_Abhorrent", DebateAftermath.DiversityExtremeMoodFactor)]
+    [InlineData("IdeoDiversity_Approved", DebateAftermath.DiversityExtremeFactor * Third)]
+    [InlineData("IdeoDiversity_Respected", DebateAftermath.DiversityExtremeFactor * 2f * Third)]
+    [InlineData("IdeoDiversity_Exalted", DebateAftermath.DiversityExtremeFactor)]
+    [InlineData("IdeoDiversity_Disapproved", DebateAftermath.DiversityExtremeFactor * Third)]
+    [InlineData("IdeoDiversity_Horrible", DebateAftermath.DiversityExtremeFactor * 2f * Third)]
+    [InlineData("IdeoDiversity_Abhorrent", DebateAftermath.DiversityExtremeFactor)]
     public void CrossFaith_MoodScalesWithDistanceFromStandard(string rung, float expected)
     {
         var (world, rungs) = Setup();
@@ -20,6 +20,9 @@ public class DiversityAftermathTests : SeededTest
         DebateAftermath.ApplyDiversity(initiator, recipient, rungDispute: true, sameFaith: false);
 
         Assert.Equal(expected, Assert.Single(DiversityMoodlets(initiator)).moodPowerFactor, 4);
+        var opinion = Assert.Single(DiversityOpinions(initiator));
+        Assert.Equal(Math.Abs(OpinionCap) * expected / OpinionStacks, Math.Abs(opinion.opinionOffset), 4);
+        Assert.Equal(recipient, opinion.otherPawn);
     }
 
     [Theory]
@@ -34,6 +37,20 @@ public class DiversityAftermathTests : SeededTest
         DebateAftermath.ApplyDiversity(initiator, recipient, rungDispute: true, sameFaith: false);
 
         Assert.Equal(thoughtName, Assert.Single(DiversityMoodlets(initiator)).def.defName);
+        Assert.Equal(thoughtName + "Opinion", Assert.Single(DiversityOpinions(initiator)).def.defName);
+    }
+
+    [Fact]
+    public void Bigoted_OpinionIsNegative_AndTheMoodHasNoPartner()
+    {
+        var (world, rungs) = Setup();
+        var initiator = new PawnBuilder().WithIdeo(AddIdeo(world, "Held", Rung(rungs, "IdeoDiversity_Abhorrent"))).WithLabel("Init").Build(world);
+        var recipient = new PawnBuilder().WithIdeo(AddIdeo(world, "Other", Rung(rungs, "IdeoDiversity_Standard"))).WithLabel("Recip").Build(world);
+
+        DebateAftermath.ApplyDiversity(initiator, recipient, rungDispute: true, sameFaith: false);
+
+        Assert.True(Assert.Single(DiversityOpinions(initiator)).opinionOffset < 0f);
+        Assert.Null(Assert.Single(DiversityMoodlets(initiator)).otherPawn);
     }
 
     [Fact]
@@ -48,6 +65,8 @@ public class DiversityAftermathTests : SeededTest
 
         Assert.Empty(DiversityMoodlets(initiator));
         Assert.Empty(DiversityMoodlets(recipient));
+        Assert.Empty(DiversityOpinions(initiator));
+        Assert.Empty(DiversityOpinions(recipient));
     }
 
     [Fact]
@@ -74,9 +93,10 @@ public class DiversityAftermathTests : SeededTest
 
         DebateAftermath.ApplyDiversity(initiator, recipient, rungDispute: true, sameFaith: true);
 
-        var expected = DebateAftermath.DiversityExtremeMoodFactor * DebateAftermath.SameFaithDiversityMoodFactor;
+        var expected = DebateAftermath.DiversityExtremeFactor * DebateAftermath.SameFaithDiversityFactor;
         Assert.Equal(expected, Assert.Single(DiversityMoodlets(initiator)).moodPowerFactor, 4);
         Assert.Equal(expected, Assert.Single(DiversityMoodlets(recipient)).moodPowerFactor, 4);
+        Assert.Equal(OpinionCap * expected / OpinionStacks, Assert.Single(DiversityOpinions(initiator)).opinionOffset, 4);
     }
 
     [Fact]
@@ -95,6 +115,13 @@ public class DiversityAftermathTests : SeededTest
         Assert.Equal(1f, Assert.Single(DiversityMoodlets(initiator)).moodPowerFactor, 4);
     }
 
+    private const float OpinionCap = -7f;
+    private const int OpinionStacks = 3;
+
+    private static List<Thought_MemorySocial> DiversityOpinions(Pawn pawn) =>
+        [.. pawn.needs.mood.thoughts.memories.Memories.OfType<Thought_MemorySocial>().Where(memory =>
+            memory.def == EnhancedIdeologyDefOf.EB_GoodDebateOpinion || memory.def == EnhancedIdeologyDefOf.EB_BadDebateOpinion)];
+
     private static List<Thought_Memory> DiversityMoodlets(Pawn pawn) =>
         [.. pawn.needs.mood.thoughts.memories.Memories.Where(memory =>
             memory.def == EnhancedIdeologyDefOf.EB_GoodDebate || memory.def == EnhancedIdeologyDefOf.EB_BadDebate)];
@@ -112,7 +139,17 @@ public class DiversityAftermathTests : SeededTest
     {
         EnhancedIdeologyDefOf.EB_GoodDebate = new ThoughtDef { defName = "EB_GoodDebate" };
         EnhancedIdeologyDefOf.EB_BadDebate = new ThoughtDef { defName = "EB_BadDebate" };
+        EnhancedIdeologyDefOf.EB_GoodDebateOpinion = OpinionDef("EB_GoodDebateOpinion", -OpinionCap);
+        EnhancedIdeologyDefOf.EB_BadDebateOpinion = OpinionDef("EB_BadDebateOpinion", OpinionCap);
     }
+
+    private static ThoughtDef OpinionDef(string name, float opinion) => new()
+    {
+        defName = name,
+        thoughtClass = typeof(Thought_MemorySocial),
+        stackLimitForSameOtherPawn = OpinionStacks,
+        stages = [new ThoughtStage { baseOpinionOffset = opinion }],
+    };
 
     private static (SimWorld world, PreceptDef[] rungs) Setup()
     {

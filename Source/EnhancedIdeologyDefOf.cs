@@ -31,8 +31,12 @@ internal static class EnhancedIdeologyDefOf
     public static ThoughtDef EB_FaithReaffirmed;
     public static ThoughtDef EB_GoodDebate;
     public static ThoughtDef EB_BadDebate;
+    public static ThoughtDef EB_GoodDebateOpinion;
+    public static ThoughtDef EB_BadDebateOpinion;
     [MayRequireIdeology]
     public static ThoughtDef EB_ApostacyDebated;
+    [MayRequireIdeology]
+    public static ThoughtDef EB_HereticCoBeliever;
     [MayRequireIdeology]
     public static ThoughtDef EB_LowCertaintyCoBeliever;
     [MayRequireIdeology]

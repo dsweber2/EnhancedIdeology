@@ -20,6 +20,10 @@
   <EB_GoodDebate.stages.0.description>We hadden een stimulerend debat over onze overtuigingen. Een ontmoeting van open geesten.</EB_GoodDebate.stages.0.description>
   <EB_BadDebate.stages.0.label>ketterdebat</EB_BadDebate.stages.0.label>
   <EB_BadDebate.stages.0.description>Ik moest hun afwijkende overtuigingen weerleggen. Diversiteit van gedachte is een gif.</EB_BadDebate.stages.0.description>
+  <EB_GoodDebateOpinion.stages.0.label>goed debat</EB_GoodDebateOpinion.stages.0.label>
+  <EB_GoodDebateOpinion.stages.0.description>We hadden een stimulerend debat over onze overtuigingen. Een ontmoeting van open geesten.</EB_GoodDebateOpinion.stages.0.description>
+  <EB_BadDebateOpinion.stages.0.label>ketterdebat</EB_BadDebateOpinion.stages.0.label>
+  <EB_BadDebateOpinion.stages.0.description>Ik moest hun afwijkende overtuigingen weerleggen. Diversiteit van gedachte is een gif.</EB_BadDebateOpinion.stages.0.description>
   <EB_ProselytizerDebated.stages.0.label>het woord verspreid</EB_ProselytizerDebated.stages.0.label>
   <EB_ProselytizerDebated.stages.0.description>Ik heb gepleit voor de waarheid van mijn geloof. Wat de uitkomst ook zij, de poging zelf was een rechtvaardige daad.</EB_ProselytizerDebated.stages.0.description>
   <EB_ProselytizerConverted.stages.0.label>een ziel tot het geloof gebracht</EB_ProselytizerConverted.stages.0.label>
@@ -28,6 +32,8 @@
   <EB_ProselytizerFailedConversion.stages.0.description>Ik probeerde iemand tot het geloof te brengen en mislukte. Ze blijven in hun onwetendheid.</EB_ProselytizerFailedConversion.stages.0.description>
   <EB_ApostacyDebated.stages.0.label>geloof betwist</EB_ApostacyDebated.stages.0.label>
   <EB_ApostacyDebated.stages.0.description>Ik moest de waarheid van mijn geloof verdedigen tegen een uitdager. Het feit dat ze het durfden te betwisten is al een belediging.</EB_ApostacyDebated.stages.0.description>
+  <EB_HereticCoBeliever.stages.0.label>ketter</EB_HereticCoBeliever.stages.0.label>
+  <EB_HereticCoBeliever.stages.0.description>Ze beweren mijn geloof te delen, maar wijken af van zijn leer.</EB_HereticCoBeliever.stages.0.description>
   <EB_CognitiveDissonance.stages.0.label>cognitieve dissonantie</EB_CognitiveDissonance.stages.0.label>
   <EB_CognitiveDissonance.stages.0.description>Ik zou niet moeten deelnemen aan de praktijken van andere ideoligies.</EB_CognitiveDissonance.stages.0.description>
   <EB_FaithReaffirmed.stages.0.label>geloof herbevestigd</EB_FaithReaffirmed.stages.0.label>

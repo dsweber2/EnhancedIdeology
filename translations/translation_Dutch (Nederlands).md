@@ -45,6 +45,16 @@
 | `EnhancedIdeology.Convert.Factor.Intellectual` | Intellectual debate: {0} vs {1} | Intellectueel debat: {0} vs {1} |
 | `EnhancedIdeology.Convert.Factor.Social` | Social impact: {0} vs {1} | Sociale invloed: {0} vs {1} |
 
+## Keyed/IdeoChange.xml
+
+| key | source | translation |
+|-----|--------|-------------|
+| `EnhancedIdeology.LetterLabelIdeoChange` | Ideoligion change | Ideoligieverandering |
+| `EnhancedIdeology.IdeoChange.Drift` | {PAWN_labelShort}'s doubts about {OLDIDEO_name} have grown too strong. {PAWN_pronoun} now follows {NEWIDEO_name}. | De twijfels van {PAWN_labelShort} over {OLDIDEO_name} zijn te sterk geworden. {PAWN_labelShort} volgt nu {NEWIDEO_name}. |
+| `EnhancedIdeology.IdeoChange.Crisis` | {PAWN_labelShort} has abandoned {OLDIDEO_name} and now follows {NEWIDEO_name}. | {PAWN_labelShort} heeft {OLDIDEO_name} verlaten en volgt nu {NEWIDEO_name}. |
+| `EnhancedIdeology.IdeoChange.Ritual` | The conversion ritual worked: {PAWN_labelShort} has abandoned {OLDIDEO_name} and now follows {NEWIDEO_name}. | Het bekeringsritueel is gelukt: {PAWN_labelShort} heeft {OLDIDEO_name} verlaten en volgt nu {NEWIDEO_name}. |
+| `EnhancedIdeology.IdeoChange.BookDestroyed` | Shaken by the destruction of {BOOK_label}, {PAWN_labelShort} has abandoned {OLDIDEO_name} and now follows {NEWIDEO_name}. | Geschokt door de vernietiging van {BOOK_label} heeft {PAWN_labelShort} {OLDIDEO_name} verlaten en volgt nu {NEWIDEO_name}. |
+
 ## Keyed/Interaction_IdeologicalDebate.xml
 
 | key | source | translation |
@@ -115,6 +125,11 @@
 | `EnhancedIdeology.SaveCompatMinCertainty.Tip` | When loading a vanilla or pre-mod save, pawns whose certainty is below this have their beliefs seeded to at least this target instead of zero. Prevents a pawn with 0% certainty from being left with no convictions whatsoever. | Bij het laden van een standaard- of pre-mod opgeslagen spel krijgen pionnen met zekerheid onder dit niveau hun overtuigingen ingesteld op minimaal dit doelniveau in plaats van nul. Voorkomt dat een pion met 0% zekerheid helemaal zonder overtuigingen achterblijft. |
 | `EnhancedIdeology.ShowOpinionTab` | Show Ideology tab | Tabblad Ideoligie tonen |
 | `EnhancedIdeology.ShowOpinionTab.Tip` | Show the Ideology tab on pawns and caravans. When off, the Social tab gets an Ideology button instead, which opens the same view in a window that follows the selected pawn. | Toont het tabblad Ideoligie bij personages en karavanen. Indien uit, krijgt het tabblad Sociaal een knop Ideoligie die hetzelfde overzicht opent in een venster dat het geselecteerde personage volgt. |
+| `EnhancedIdeology.IdeoChangeNotification` | Ideoligion change notifications: | Meldingen bij ideoligieverandering: |
+| `EnhancedIdeology.IdeoChangeNotification.Tip` | How you are told when a colonist, prisoner or slave changes ideoligion. Rituals, speeches, the convert ability and mental breaks still mention conversions in their own letters and messages. | Hoe er gemeld wordt dat een kolonist, gevangene of slaaf van ideoligie verandert. Rituelen, toespraken, de bekeringsvaardigheid en mentale inzinkingen vermelden bekeringen nog steeds in hun eigen brieven en berichten. |
+| `EnhancedIdeology.IdeoChangeNotification.Letter` | Letter | Brief |
+| `EnhancedIdeology.IdeoChangeNotification.Message` | Message | Bericht |
+| `EnhancedIdeology.IdeoChangeNotification.Off` | Off | Uit |
 | `EnhancedIdeology.DebugInteractionWorkers` | DEV: Debug Interaction Workers | DEV: Debug Interactiewerkers |
 | `EnhancedIdeology.DebugInteractionWorkers.Tip` | Enables debug logging for interaction workers when dev mode is active. I suggest you leave this off unless debugging Enhanced Ideology specifically. | Schakelt debug-logboekregistratie in voor interactiewerkers wanneer de ontwikkelaarsmodus actief is. Laat dit uit tenzij je specifiek Enhanced Ideology debugt. |
 
@@ -322,6 +337,10 @@
 | `EB_GoodDebate.stages.0.description` | We had a stimulating debate about our beliefs. A meeting of open minds. | We hadden een stimulerend debat over onze overtuigingen. Een ontmoeting van open geesten. |
 | `EB_BadDebate.stages.0.label` | heretical debate | ketterdebat |
 | `EB_BadDebate.stages.0.description` | I had to refute their deviant beliefs. Diversity of thought is a poison. | Ik moest hun afwijkende overtuigingen weerleggen. Diversiteit van gedachte is een gif. |
+| `EB_GoodDebateOpinion.stages.0.label` | good debate | goed debat |
+| `EB_GoodDebateOpinion.stages.0.description` | We had a stimulating debate about our beliefs. A meeting of open minds. | We hadden een stimulerend debat over onze overtuigingen. Een ontmoeting van open geesten. |
+| `EB_BadDebateOpinion.stages.0.label` | heretical debate | ketterdebat |
+| `EB_BadDebateOpinion.stages.0.description` | I had to refute their deviant beliefs. Diversity of thought is a poison. | Ik moest hun afwijkende overtuigingen weerleggen. Diversiteit van gedachte is een gif. |
 | `EB_ProselytizerDebated.stages.0.label` | spread the word | het woord verspreid |
 | `EB_ProselytizerDebated.stages.0.description` | I argued for the truth of my faith. Whatever the outcome, the attempt itself was a righteous act. | Ik heb gepleit voor de waarheid van mijn geloof. Wat de uitkomst ook zij, de poging zelf was een rechtvaardige daad. |
 | `EB_ProselytizerConverted.stages.0.label` | brought a soul to the faith | een ziel tot het geloof gebracht |
@@ -330,6 +349,8 @@
 | `EB_ProselytizerFailedConversion.stages.0.description` | I tried to bring someone to the faith and failed. They remain in their ignorance. | Ik probeerde iemand tot het geloof te brengen en mislukte. Ze blijven in hun onwetendheid. |
 | `EB_ApostacyDebated.stages.0.label` | faith challenged | geloof betwist |
 | `EB_ApostacyDebated.stages.0.description` | I had to defend the truth of my faith against a challenger. The very fact they dared question it is an insult. | Ik moest de waarheid van mijn geloof verdedigen tegen een uitdager. Het feit dat ze het durfden te betwisten is al een belediging. |
+| `EB_HereticCoBeliever.stages.0.label` | heretic | ketter |
+| `EB_HereticCoBeliever.stages.0.description` | They claim to share my faith, yet they stray from its teachings. | Ze beweren mijn geloof te delen, maar wijken af van zijn leer. |
 | `EB_CognitiveDissonance.stages.0.label` | cognitive dissonance | cognitieve dissonantie |
 | `EB_CognitiveDissonance.stages.0.description` | I shouldn't be participating in other ideoligion's practices. | Ik zou niet moeten deelnemen aan de praktijken van andere ideoligies. |
 | `EB_FaithReaffirmed.stages.0.label` | faith reaffirmed | geloof herbevestigd |

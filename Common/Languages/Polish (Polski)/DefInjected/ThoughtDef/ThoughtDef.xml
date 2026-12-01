@@ -20,6 +20,10 @@
   <EB_GoodDebate.stages.0.description>Mieliśmy stymulującą debatę o naszych przekonaniach. Spotkanie otwartych umysłów.</EB_GoodDebate.stages.0.description>
   <EB_BadDebate.stages.0.label>heretycka debata</EB_BadDebate.stages.0.label>
   <EB_BadDebate.stages.0.description>Musiałem obalić ich odbiegające przekonania. Różnorodność myśli to trucizna.</EB_BadDebate.stages.0.description>
+  <EB_GoodDebateOpinion.stages.0.label>dobra debata</EB_GoodDebateOpinion.stages.0.label>
+  <EB_GoodDebateOpinion.stages.0.description>Mieliśmy stymulującą debatę o naszych przekonaniach. Spotkanie otwartych umysłów.</EB_GoodDebateOpinion.stages.0.description>
+  <EB_BadDebateOpinion.stages.0.label>heretycka debata</EB_BadDebateOpinion.stages.0.label>
+  <EB_BadDebateOpinion.stages.0.description>Musiałem obalić ich odbiegające przekonania. Różnorodność myśli to trucizna.</EB_BadDebateOpinion.stages.0.description>
   <EB_ProselytizerDebated.stages.0.label>głosił słowo</EB_ProselytizerDebated.stages.0.label>
   <EB_ProselytizerDebated.stages.0.description>Przekonywałem do prawdy swojej wiary. Niezależnie od wyniku, sama próba była prawym czynem.</EB_ProselytizerDebated.stages.0.description>
   <EB_ProselytizerConverted.stages.0.label>przyprowadził duszę do wiary</EB_ProselytizerConverted.stages.0.label>
@@ -28,6 +32,8 @@
   <EB_ProselytizerFailedConversion.stages.0.description>Próbowałem przyprowadzić kogoś do wiary i zawiodłem. Pozostają w swojej ignorancji.</EB_ProselytizerFailedConversion.stages.0.description>
   <EB_ApostacyDebated.stages.0.label>wiara zakwestionowana</EB_ApostacyDebated.stages.0.label>
   <EB_ApostacyDebated.stages.0.description>Musiałem bronić prawdy swojej wiary przed wyzywającym. Sam fakt, że odważył się ją kwestionować, jest obelgą.</EB_ApostacyDebated.stages.0.description>
+  <EB_HereticCoBeliever.stages.0.label>heretyk</EB_HereticCoBeliever.stages.0.label>
+  <EB_HereticCoBeliever.stages.0.description>Twierdzą, że dzielą moją wiarę, a jednak odchodzą od jej nauk.</EB_HereticCoBeliever.stages.0.description>
   <EB_CognitiveDissonance.stages.0.label>dysonans poznawczy</EB_CognitiveDissonance.stages.0.label>
   <EB_CognitiveDissonance.stages.0.description>Nie powinienem uczestniczyć w praktykach innej ideologii.</EB_CognitiveDissonance.stages.0.description>
   <EB_FaithReaffirmed.stages.0.label>wiara potwierdzona</EB_FaithReaffirmed.stages.0.label>

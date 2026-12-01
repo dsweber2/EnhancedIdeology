@@ -20,6 +20,10 @@
   <EB_GoodDebate.stages.0.description>Serkentő vitát folytattunk hittételeinkről. Nyitott elmék találkozása volt.</EB_GoodDebate.stages.0.description>
   <EB_BadDebate.stages.0.label>eretnek vita</EB_BadDebate.stages.0.label>
   <EB_BadDebate.stages.0.description>Cáfolnom kellett az eltévelyedett nézeteiket. A gondolatok sokfélesége méreg.</EB_BadDebate.stages.0.description>
+  <EB_GoodDebateOpinion.stages.0.label>jó vita</EB_GoodDebateOpinion.stages.0.label>
+  <EB_GoodDebateOpinion.stages.0.description>Serkentő vitát folytattunk hittételeinkről. Nyitott elmék találkozása volt.</EB_GoodDebateOpinion.stages.0.description>
+  <EB_BadDebateOpinion.stages.0.label>eretnek vita</EB_BadDebateOpinion.stages.0.label>
+  <EB_BadDebateOpinion.stages.0.description>Cáfolnom kellett az eltévelyedett nézeteiket. A gondolatok sokfélesége méreg.</EB_BadDebateOpinion.stages.0.description>
   <EB_ProselytizerDebated.stages.0.label>terjesztette az igét</EB_ProselytizerDebated.stages.0.label>
   <EB_ProselytizerDebated.stages.0.description>Érvekkel képviseltem hitem igazságát. Bármi legyen az eredmény, maga a kísérlet igaz tett volt.</EB_ProselytizerDebated.stages.0.description>
   <EB_ProselytizerConverted.stages.0.label>lelket hozott a hitbe</EB_ProselytizerConverted.stages.0.label>
@@ -28,6 +32,8 @@
   <EB_ProselytizerFailedConversion.stages.0.description>Megpróbáltam valakit a hithez vezérelni, és kudarcot vallottam. Tudatlanságukban maradnak.</EB_ProselytizerFailedConversion.stages.0.description>
   <EB_ApostacyDebated.stages.0.label>hit megkérdőjelezve</EB_ApostacyDebated.stages.0.label>
   <EB_ApostacyDebated.stages.0.description>Meg kellett védeni hitem igazságát egy kihívóval szemben. Már az is sértés, hogy merték megkérdőjelezni.</EB_ApostacyDebated.stages.0.description>
+  <EB_HereticCoBeliever.stages.0.label>eretnek</EB_HereticCoBeliever.stages.0.label>
+  <EB_HereticCoBeliever.stages.0.description>Azt állítják, hogy osztoznak a hitemben, mégis eltérnek a tanításaitól.</EB_HereticCoBeliever.stages.0.description>
   <EB_CognitiveDissonance.stages.0.label>kognitív disszonancia</EB_CognitiveDissonance.stages.0.label>
   <EB_CognitiveDissonance.stages.0.description>Nem kellene más ideológia szertartásaiban részt vennem.</EB_CognitiveDissonance.stages.0.description>
   <EB_FaithReaffirmed.stages.0.label>hit megerősítve</EB_FaithReaffirmed.stages.0.label>

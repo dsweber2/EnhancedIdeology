@@ -45,6 +45,16 @@
 | `EnhancedIdeology.Convert.Factor.Intellectual` | Intellectual debate: {0} vs {1} | Интеллектуальный спор: {0} против {1} |
 | `EnhancedIdeology.Convert.Factor.Social` | Social impact: {0} vs {1} | Социальное влияние: {0} против {1} |
 
+## Keyed/IdeoChange.xml
+
+| key | source | translation |
+|-----|--------|-------------|
+| `EnhancedIdeology.LetterLabelIdeoChange` | Ideoligion change | Смена идеолигии |
+| `EnhancedIdeology.IdeoChange.Drift` | {PAWN_labelShort}'s doubts about {OLDIDEO_name} have grown too strong. {PAWN_pronoun} now follows {NEWIDEO_name}. | {PAWN_labelShort} слишком сильно сомневается в {OLDIDEO_name} и теперь следует {NEWIDEO_name}. |
+| `EnhancedIdeology.IdeoChange.Crisis` | {PAWN_labelShort} has abandoned {OLDIDEO_name} and now follows {NEWIDEO_name}. | {PAWN_labelShort} отрекается от {OLDIDEO_name} и теперь следует {NEWIDEO_name}. |
+| `EnhancedIdeology.IdeoChange.Ritual` | The conversion ritual worked: {PAWN_labelShort} has abandoned {OLDIDEO_name} and now follows {NEWIDEO_name}. | Ритуал обращения удался: {PAWN_labelShort} отрекается от {OLDIDEO_name} и теперь следует {NEWIDEO_name}. |
+| `EnhancedIdeology.IdeoChange.BookDestroyed` | Shaken by the destruction of {BOOK_label}, {PAWN_labelShort} has abandoned {OLDIDEO_name} and now follows {NEWIDEO_name}. | После уничтожения {BOOK_label} {PAWN_labelShort} отрекается от {OLDIDEO_name} и теперь следует {NEWIDEO_name}. |
+
 ## Keyed/Interaction_IdeologicalDebate.xml
 
 | key | source | translation |
@@ -115,6 +125,11 @@
 | `EnhancedIdeology.SaveCompatMinCertainty.Tip` | When loading a vanilla or pre-mod save, pawns whose certainty is below this have their beliefs seeded to at least this target instead of zero. Prevents a pawn with 0% certainty from being left with no convictions whatsoever. | При загрузке стандартного сохранения или сохранения без мода, персонажи с уверенностью ниже этого значения получают убеждения минимум до этого целевого значения вместо нуля. Предотвращает ситуацию, когда персонаж с 0% уверенности остаётся совсем без убеждений. |
 | `EnhancedIdeology.ShowOpinionTab` | Show Ideology tab | Показывать вкладку «Идеолигия» |
 | `EnhancedIdeology.ShowOpinionTab.Tip` | Show the Ideology tab on pawns and caravans. When off, the Social tab gets an Ideology button instead, which opens the same view in a window that follows the selected pawn. | Показывает вкладку «Идеолигия» у персонажей и караванов. Если выключено, во вкладке «Социум» появляется кнопка «Идеолигия», которая открывает то же самое в окне, следующем за выбранным персонажем. |
+| `EnhancedIdeology.IdeoChangeNotification` | Ideoligion change notifications: | Уведомления о смене идеолигии: |
+| `EnhancedIdeology.IdeoChangeNotification.Tip` | How you are told when a colonist, prisoner or slave changes ideoligion. Rituals, speeches, the convert ability and mental breaks still mention conversions in their own letters and messages. | Способ уведомления, когда поселенец, заключённый или раб меняет идеолигию. Ритуалы, речи, способность обращения и нервные срывы по-прежнему упоминают обращения в своих письмах и сообщениях. |
+| `EnhancedIdeology.IdeoChangeNotification.Letter` | Letter | Письмо |
+| `EnhancedIdeology.IdeoChangeNotification.Message` | Message | Сообщение |
+| `EnhancedIdeology.IdeoChangeNotification.Off` | Off | Выкл. |
 | `EnhancedIdeology.DebugInteractionWorkers` | DEV: Debug Interaction Workers | РАЗР.: Отладка обработчиков взаимодействий |
 | `EnhancedIdeology.DebugInteractionWorkers.Tip` | Enables debug logging for interaction workers when dev mode is active. I suggest you leave this off unless debugging Enhanced Ideology specifically. | Включает отладочное протоколирование для обработчиков взаимодействий в режиме разработчика. Рекомендуется оставить выключенным, если вы специально не отлаживаете Enhanced Ideology. |
 
@@ -322,6 +337,10 @@
 | `EB_GoodDebate.stages.0.description` | We had a stimulating debate about our beliefs. A meeting of open minds. | У нас был увлекательный спор о наших убеждениях. Встреча открытых умов. |
 | `EB_BadDebate.stages.0.label` | heretical debate | еретический спор |
 | `EB_BadDebate.stages.0.description` | I had to refute their deviant beliefs. Diversity of thought is a poison. | Мне пришлось опровергать их отклоняющиеся убеждения. Разнообразие мыслей — яд. |
+| `EB_GoodDebateOpinion.stages.0.label` | good debate | хороший спор |
+| `EB_GoodDebateOpinion.stages.0.description` | We had a stimulating debate about our beliefs. A meeting of open minds. | У нас был увлекательный спор о наших убеждениях. Встреча открытых умов. |
+| `EB_BadDebateOpinion.stages.0.label` | heretical debate | еретический спор |
+| `EB_BadDebateOpinion.stages.0.description` | I had to refute their deviant beliefs. Diversity of thought is a poison. | Мне пришлось опровергать их отклоняющиеся убеждения. Разнообразие мыслей — яд. |
 | `EB_ProselytizerDebated.stages.0.label` | spread the word | нёс слово |
 | `EB_ProselytizerDebated.stages.0.description` | I argued for the truth of my faith. Whatever the outcome, the attempt itself was a righteous act. | Я отстаивал истинность своей веры. Каков бы ни был результат, сама попытка была праведным делом. |
 | `EB_ProselytizerConverted.stages.0.label` | brought a soul to the faith | привёл душу к вере |
@@ -330,6 +349,8 @@
 | `EB_ProselytizerFailedConversion.stages.0.description` | I tried to bring someone to the faith and failed. They remain in their ignorance. | Я пытался привести кого-то к вере и потерпел неудачу. Они остаются в своём невежестве. |
 | `EB_ApostacyDebated.stages.0.label` | faith challenged | вера подверглась испытанию |
 | `EB_ApostacyDebated.stages.0.description` | I had to defend the truth of my faith against a challenger. The very fact they dared question it is an insult. | Мне пришлось защищать истину своей веры от оппонента. Сам факт, что они осмелились поставить её под сомнение, — оскорбление. |
+| `EB_HereticCoBeliever.stages.0.label` | heretic | еретик |
+| `EB_HereticCoBeliever.stages.0.description` | They claim to share my faith, yet they stray from its teachings. | Они утверждают, что разделяют мою веру, но отступают от её учения. |
 | `EB_CognitiveDissonance.stages.0.label` | cognitive dissonance | когнитивный диссонанс |
 | `EB_CognitiveDissonance.stages.0.description` | I shouldn't be participating in other ideoligion's practices. | Мне не следует участвовать в практиках чужой идеолигии. |
 | `EB_FaithReaffirmed.stages.0.label` | faith reaffirmed | вера подтверждена |

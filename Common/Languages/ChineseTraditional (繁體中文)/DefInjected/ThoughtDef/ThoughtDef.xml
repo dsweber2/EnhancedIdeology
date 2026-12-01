@@ -20,6 +20,10 @@
   <EB_GoodDebate.stages.0.description>我們就信念進行了一場精彩刺激的辯論，是開放心靈的相遇。</EB_GoodDebate.stages.0.description>
   <EB_BadDebate.stages.0.label>異端辯論</EB_BadDebate.stages.0.label>
   <EB_BadDebate.stages.0.description>我不得不駁斥他們偏離正道的信念。思想多樣性是一種毒素。</EB_BadDebate.stages.0.description>
+  <EB_GoodDebateOpinion.stages.0.label>良好的辯論</EB_GoodDebateOpinion.stages.0.label>
+  <EB_GoodDebateOpinion.stages.0.description>我們就信念進行了一場精彩刺激的辯論，是開放心靈的相遇。</EB_GoodDebateOpinion.stages.0.description>
+  <EB_BadDebateOpinion.stages.0.label>異端辯論</EB_BadDebateOpinion.stages.0.label>
+  <EB_BadDebateOpinion.stages.0.description>我不得不駁斥他們偏離正道的信念。思想多樣性是一種毒素。</EB_BadDebateOpinion.stages.0.description>
   <EB_ProselytizerDebated.stages.0.label>傳播信仰</EB_ProselytizerDebated.stages.0.label>
   <EB_ProselytizerDebated.stages.0.description>我為信仰的真理而辯，無論結果如何，這份嘗試本身就是正義之舉。</EB_ProselytizerDebated.stages.0.description>
   <EB_ProselytizerConverted.stages.0.label>引領靈魂皈依</EB_ProselytizerConverted.stages.0.label>
@@ -28,6 +32,8 @@
   <EB_ProselytizerFailedConversion.stages.0.description>我嘗試引領某人皈依卻失敗了，他們仍沉浸在無知之中。</EB_ProselytizerFailedConversion.stages.0.description>
   <EB_ApostacyDebated.stages.0.label>信仰受到挑戰</EB_ApostacyDebated.stages.0.label>
   <EB_ApostacyDebated.stages.0.description>我不得不抵禦挑戰者，捍衛信仰的真理。他們竟敢質疑，這本身就是一種侮辱。</EB_ApostacyDebated.stages.0.description>
+  <EB_HereticCoBeliever.stages.0.label>異端</EB_HereticCoBeliever.stages.0.label>
+  <EB_HereticCoBeliever.stages.0.description>他們聲稱與我信仰相同，卻背離了它的教誨。</EB_HereticCoBeliever.stages.0.description>
   <EB_CognitiveDissonance.stages.0.label>認知失調</EB_CognitiveDissonance.stages.0.label>
   <EB_CognitiveDissonance.stages.0.description>我不應該參與其他理念的活動。</EB_CognitiveDissonance.stages.0.description>
   <EB_FaithReaffirmed.stages.0.label>信仰得到肯定</EB_FaithReaffirmed.stages.0.label>

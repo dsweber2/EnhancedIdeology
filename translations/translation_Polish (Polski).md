@@ -45,6 +45,16 @@
 | `EnhancedIdeology.Convert.Factor.Intellectual` | Intellectual debate: {0} vs {1} | Debata intelektualna: {0} vs {1} |
 | `EnhancedIdeology.Convert.Factor.Social` | Social impact: {0} vs {1} | Wpływ społeczny: {0} vs {1} |
 
+## Keyed/IdeoChange.xml
+
+| key | source | translation |
+|-----|--------|-------------|
+| `EnhancedIdeology.LetterLabelIdeoChange` | Ideoligion change | Zmiana ideologii |
+| `EnhancedIdeology.IdeoChange.Drift` | {PAWN_labelShort}'s doubts about {OLDIDEO_name} have grown too strong. {PAWN_pronoun} now follows {NEWIDEO_name}. | {PAWN_labelShort} zbyt mocno wątpi w {OLDIDEO_name} i teraz wyznaje {NEWIDEO_name}. |
+| `EnhancedIdeology.IdeoChange.Crisis` | {PAWN_labelShort} has abandoned {OLDIDEO_name} and now follows {NEWIDEO_name}. | {PAWN_labelShort} porzuca {OLDIDEO_name} i teraz wyznaje {NEWIDEO_name}. |
+| `EnhancedIdeology.IdeoChange.Ritual` | The conversion ritual worked: {PAWN_labelShort} has abandoned {OLDIDEO_name} and now follows {NEWIDEO_name}. | Rytuał nawrócenia się powiódł: {PAWN_labelShort} porzuca {OLDIDEO_name} i teraz wyznaje {NEWIDEO_name}. |
+| `EnhancedIdeology.IdeoChange.BookDestroyed` | Shaken by the destruction of {BOOK_label}, {PAWN_labelShort} has abandoned {OLDIDEO_name} and now follows {NEWIDEO_name}. | Po zniszczeniu {BOOK_label} {PAWN_labelShort} porzuca {OLDIDEO_name} i teraz wyznaje {NEWIDEO_name}. |
+
 ## Keyed/Interaction_IdeologicalDebate.xml
 
 | key | source | translation |
@@ -115,6 +125,11 @@
 | `EnhancedIdeology.SaveCompatMinCertainty.Tip` | When loading a vanilla or pre-mod save, pawns whose certainty is below this have their beliefs seeded to at least this target instead of zero. Prevents a pawn with 0% certainty from being left with no convictions whatsoever. | Przy wczytywaniu zwykłego zapisu lub zapisu sprzed moda, piony o pewności poniżej tej wartości otrzymują ziarno przekonań co najmniej na tym poziomie zamiast zera. Zapobiega pozostawieniu piona bez żadnych przekonań przy pewności 0%. |
 | `EnhancedIdeology.ShowOpinionTab` | Show Ideology tab | Pokaż kartę Ideologia |
 | `EnhancedIdeology.ShowOpinionTab.Tip` | Show the Ideology tab on pawns and caravans. When off, the Social tab gets an Ideology button instead, which opens the same view in a window that follows the selected pawn. | Pokazuje kartę Ideologia u postaci i karawan. Po wyłączeniu karta Relacje otrzymuje przycisk Ideologia, który otwiera ten sam widok w oknie podążającym za zaznaczoną postacią. |
+| `EnhancedIdeology.IdeoChangeNotification` | Ideoligion change notifications: | Powiadomienia o zmianie ideologii: |
+| `EnhancedIdeology.IdeoChangeNotification.Tip` | How you are told when a colonist, prisoner or slave changes ideoligion. Rituals, speeches, the convert ability and mental breaks still mention conversions in their own letters and messages. | Sposób powiadamiania, gdy kolonista, więzień lub niewolnik zmienia ideologię. Rytuały, przemowy, zdolność nawracania i załamania psychiczne nadal wspominają o nawróceniach we własnych listach i wiadomościach. |
+| `EnhancedIdeology.IdeoChangeNotification.Letter` | Letter | List |
+| `EnhancedIdeology.IdeoChangeNotification.Message` | Message | Wiadomość |
+| `EnhancedIdeology.IdeoChangeNotification.Off` | Off | Wyłączone |
 | `EnhancedIdeology.DebugInteractionWorkers` | DEV: Debug Interaction Workers | DEV: Debugowanie pracowników interakcji |
 | `EnhancedIdeology.DebugInteractionWorkers.Tip` | Enables debug logging for interaction workers when dev mode is active. I suggest you leave this off unless debugging Enhanced Ideology specifically. | Włącza logowanie debugowania dla pracowników interakcji w trybie deweloperskim. Zalecam pozostawienie wyłączone, chyba że debugujesz konkretnie Enhanced Ideology. |
 
@@ -322,6 +337,10 @@
 | `EB_GoodDebate.stages.0.description` | We had a stimulating debate about our beliefs. A meeting of open minds. | Mieliśmy stymulującą debatę o naszych przekonaniach. Spotkanie otwartych umysłów. |
 | `EB_BadDebate.stages.0.label` | heretical debate | heretycka debata |
 | `EB_BadDebate.stages.0.description` | I had to refute their deviant beliefs. Diversity of thought is a poison. | Musiałem obalić ich odbiegające przekonania. Różnorodność myśli to trucizna. |
+| `EB_GoodDebateOpinion.stages.0.label` | good debate | dobra debata |
+| `EB_GoodDebateOpinion.stages.0.description` | We had a stimulating debate about our beliefs. A meeting of open minds. | Mieliśmy stymulującą debatę o naszych przekonaniach. Spotkanie otwartych umysłów. |
+| `EB_BadDebateOpinion.stages.0.label` | heretical debate | heretycka debata |
+| `EB_BadDebateOpinion.stages.0.description` | I had to refute their deviant beliefs. Diversity of thought is a poison. | Musiałem obalić ich odbiegające przekonania. Różnorodność myśli to trucizna. |
 | `EB_ProselytizerDebated.stages.0.label` | spread the word | głosił słowo |
 | `EB_ProselytizerDebated.stages.0.description` | I argued for the truth of my faith. Whatever the outcome, the attempt itself was a righteous act. | Przekonywałem do prawdy swojej wiary. Niezależnie od wyniku, sama próba była prawym czynem. |
 | `EB_ProselytizerConverted.stages.0.label` | brought a soul to the faith | przyprowadził duszę do wiary |
@@ -330,6 +349,8 @@
 | `EB_ProselytizerFailedConversion.stages.0.description` | I tried to bring someone to the faith and failed. They remain in their ignorance. | Próbowałem przyprowadzić kogoś do wiary i zawiodłem. Pozostają w swojej ignorancji. |
 | `EB_ApostacyDebated.stages.0.label` | faith challenged | wiara zakwestionowana |
 | `EB_ApostacyDebated.stages.0.description` | I had to defend the truth of my faith against a challenger. The very fact they dared question it is an insult. | Musiałem bronić prawdy swojej wiary przed wyzywającym. Sam fakt, że odważył się ją kwestionować, jest obelgą. |
+| `EB_HereticCoBeliever.stages.0.label` | heretic | heretyk |
+| `EB_HereticCoBeliever.stages.0.description` | They claim to share my faith, yet they stray from its teachings. | Twierdzą, że dzielą moją wiarę, a jednak odchodzą od jej nauk. |
 | `EB_CognitiveDissonance.stages.0.label` | cognitive dissonance | dysonans poznawczy |
 | `EB_CognitiveDissonance.stages.0.description` | I shouldn't be participating in other ideoligion's practices. | Nie powinienem uczestniczyć w praktykach innej ideologii. |
 | `EB_FaithReaffirmed.stages.0.label` | faith reaffirmed | wiara potwierdzona |

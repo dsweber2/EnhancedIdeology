@@ -20,6 +20,10 @@
   <EB_GoodDebate.stages.0.description>Am avut o dezbatere stimulantă despre credințele noastre. O întâlnire de minți deschise.</EB_GoodDebate.stages.0.description>
   <EB_BadDebate.stages.0.label>dezbatere eretică</EB_BadDebate.stages.0.label>
   <EB_BadDebate.stages.0.description>A trebuit să le resping credințele deviante. Diversitatea gândirii este o otravă.</EB_BadDebate.stages.0.description>
+  <EB_GoodDebateOpinion.stages.0.label>dezbatere bună</EB_GoodDebateOpinion.stages.0.label>
+  <EB_GoodDebateOpinion.stages.0.description>Am avut o dezbatere stimulantă despre credințele noastre. O întâlnire de minți deschise.</EB_GoodDebateOpinion.stages.0.description>
+  <EB_BadDebateOpinion.stages.0.label>dezbatere eretică</EB_BadDebateOpinion.stages.0.label>
+  <EB_BadDebateOpinion.stages.0.description>A trebuit să le resping credințele deviante. Diversitatea gândirii este o otravă.</EB_BadDebateOpinion.stages.0.description>
   <EB_ProselytizerDebated.stages.0.label>a răspândit cuvântul</EB_ProselytizerDebated.stages.0.label>
   <EB_ProselytizerDebated.stages.0.description>Am susținut adevărul credinței mele. Indiferent de rezultat, tentativa în sine a fost un act drept.</EB_ProselytizerDebated.stages.0.description>
   <EB_ProselytizerConverted.stages.0.label>a adus un suflet la credință</EB_ProselytizerConverted.stages.0.label>
@@ -28,6 +32,8 @@
   <EB_ProselytizerFailedConversion.stages.0.description>Am încercat să aduc pe cineva la credință și am eșuat. Rămân în ignoranța lor.</EB_ProselytizerFailedConversion.stages.0.description>
   <EB_ApostacyDebated.stages.0.label>credință contestată</EB_ApostacyDebated.stages.0.label>
   <EB_ApostacyDebated.stages.0.description>A trebuit să apăr adevărul credinței mele împotriva unui contestatar. Simplul fapt că au îndrăznit să o pună sub semnul întrebării este o insultă.</EB_ApostacyDebated.stages.0.description>
+  <EB_HereticCoBeliever.stages.0.label>eretic</EB_HereticCoBeliever.stages.0.label>
+  <EB_HereticCoBeliever.stages.0.description>Pretind că îmi împărtășesc credința, dar se abat de la învățăturile ei.</EB_HereticCoBeliever.stages.0.description>
   <EB_CognitiveDissonance.stages.0.label>disonanță cognitivă</EB_CognitiveDissonance.stages.0.label>
   <EB_CognitiveDissonance.stages.0.description>Nu ar trebui să particip la practicile altor ideoligioni.</EB_CognitiveDissonance.stages.0.description>
   <EB_FaithReaffirmed.stages.0.label>credință reafirmată</EB_FaithReaffirmed.stages.0.label>

@@ -20,6 +20,10 @@
   <EB_GoodDebate.stages.0.description>Nous avons eu un débat stimulant sur nos croyances. Une rencontre d'esprits ouverts.</EB_GoodDebate.stages.0.description>
   <EB_BadDebate.stages.0.label>débat hérétique</EB_BadDebate.stages.0.label>
   <EB_BadDebate.stages.0.description>J'ai dû réfuter leurs croyances déviantes. La diversité de pensée est un poison.</EB_BadDebate.stages.0.description>
+  <EB_GoodDebateOpinion.stages.0.label>bon débat</EB_GoodDebateOpinion.stages.0.label>
+  <EB_GoodDebateOpinion.stages.0.description>Nous avons eu un débat stimulant sur nos croyances. Une rencontre d'esprits ouverts.</EB_GoodDebateOpinion.stages.0.description>
+  <EB_BadDebateOpinion.stages.0.label>débat hérétique</EB_BadDebateOpinion.stages.0.label>
+  <EB_BadDebateOpinion.stages.0.description>J'ai dû réfuter leurs croyances déviantes. La diversité de pensée est un poison.</EB_BadDebateOpinion.stages.0.description>
   <EB_ProselytizerDebated.stages.0.label>a répandu la parole</EB_ProselytizerDebated.stages.0.label>
   <EB_ProselytizerDebated.stages.0.description>J'ai défendu la vérité de ma foi. Quel que soit le résultat, la tentative elle-même était un acte juste.</EB_ProselytizerDebated.stages.0.description>
   <EB_ProselytizerConverted.stages.0.label>a amené une âme à la foi</EB_ProselytizerConverted.stages.0.label>
@@ -28,6 +32,8 @@
   <EB_ProselytizerFailedConversion.stages.0.description>J'ai tenté d'amener quelqu'un à la foi et j'ai échoué. Il demeure dans son ignorance.</EB_ProselytizerFailedConversion.stages.0.description>
   <EB_ApostacyDebated.stages.0.label>foi remise en question</EB_ApostacyDebated.stages.0.label>
   <EB_ApostacyDebated.stages.0.description>J'ai dû défendre la vérité de ma foi face à un contestataire. Le simple fait qu'il ose la remettre en question est une insulte.</EB_ApostacyDebated.stages.0.description>
+  <EB_HereticCoBeliever.stages.0.label>hérétique</EB_HereticCoBeliever.stages.0.label>
+  <EB_HereticCoBeliever.stages.0.description>Ils prétendent partager ma foi, mais s'écartent de ses enseignements.</EB_HereticCoBeliever.stages.0.description>
   <EB_CognitiveDissonance.stages.0.label>dissonance cognitive</EB_CognitiveDissonance.stages.0.label>
   <EB_CognitiveDissonance.stages.0.description>Je ne devrais pas participer aux pratiques d'autres idéoligions.</EB_CognitiveDissonance.stages.0.description>
   <EB_FaithReaffirmed.stages.0.label>foi réaffirmée</EB_FaithReaffirmed.stages.0.label>

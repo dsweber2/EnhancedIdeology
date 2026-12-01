@@ -337,6 +337,10 @@
 | `EB_GoodDebate.stages.0.description` | We had a stimulating debate about our beliefs. A meeting of open minds. |  |
 | `EB_BadDebate.stages.0.label` | heretical debate |  |
 | `EB_BadDebate.stages.0.description` | I had to refute their deviant beliefs. Diversity of thought is a poison. |  |
+| `EB_GoodDebateOpinion.stages.0.label` | good debate |  |
+| `EB_GoodDebateOpinion.stages.0.description` | We had a stimulating debate about our beliefs. A meeting of open minds. |  |
+| `EB_BadDebateOpinion.stages.0.label` | heretical debate |  |
+| `EB_BadDebateOpinion.stages.0.description` | I had to refute their deviant beliefs. Diversity of thought is a poison. |  |
 | `EB_ProselytizerDebated.stages.0.label` | spread the word |  |
 | `EB_ProselytizerDebated.stages.0.description` | I argued for the truth of my faith. Whatever the outcome, the attempt itself was a righteous act. |  |
 | `EB_ProselytizerConverted.stages.0.label` | brought a soul to the faith |  |
@@ -345,6 +349,8 @@
 | `EB_ProselytizerFailedConversion.stages.0.description` | I tried to bring someone to the faith and failed. They remain in their ignorance. |  |
 | `EB_ApostacyDebated.stages.0.label` | faith challenged |  |
 | `EB_ApostacyDebated.stages.0.description` | I had to defend the truth of my faith against a challenger. The very fact they dared question it is an insult. |  |
+| `EB_HereticCoBeliever.stages.0.label` | heretic |  |
+| `EB_HereticCoBeliever.stages.0.description` | They claim to share my faith, yet they stray from its teachings. |  |
 | `EB_CognitiveDissonance.stages.0.label` | cognitive dissonance |  |
 | `EB_CognitiveDissonance.stages.0.description` | I shouldn't be participating in other ideoligion's practices. |  |
 | `EB_FaithReaffirmed.stages.0.label` | faith reaffirmed |  |

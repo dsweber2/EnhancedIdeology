@@ -45,6 +45,16 @@
 | `EnhancedIdeology.Convert.Factor.Intellectual` | Intellectual debate: {0} vs {1} | Tranh luận trí tuệ: {0} vs {1} |
 | `EnhancedIdeology.Convert.Factor.Social` | Social impact: {0} vs {1} | Tác động xã hội: {0} vs {1} |
 
+## Keyed/IdeoChange.xml
+
+| key | source | translation |
+|-----|--------|-------------|
+| `EnhancedIdeology.LetterLabelIdeoChange` | Ideoligion change | Thay đổi tín ngưỡng |
+| `EnhancedIdeology.IdeoChange.Drift` | {PAWN_labelShort}'s doubts about {OLDIDEO_name} have grown too strong. {PAWN_pronoun} now follows {NEWIDEO_name}. | Những nghi ngờ của {PAWN_labelShort} về {OLDIDEO_name} đã trở nên quá lớn. Giờ đây {PAWN_labelShort} theo {NEWIDEO_name}. |
+| `EnhancedIdeology.IdeoChange.Crisis` | {PAWN_labelShort} has abandoned {OLDIDEO_name} and now follows {NEWIDEO_name}. | {PAWN_labelShort} đã từ bỏ {OLDIDEO_name} và giờ theo {NEWIDEO_name}. |
+| `EnhancedIdeology.IdeoChange.Ritual` | The conversion ritual worked: {PAWN_labelShort} has abandoned {OLDIDEO_name} and now follows {NEWIDEO_name}. | Nghi thức cải đạo đã thành công: {PAWN_labelShort} đã từ bỏ {OLDIDEO_name} và giờ theo {NEWIDEO_name}. |
+| `EnhancedIdeology.IdeoChange.BookDestroyed` | Shaken by the destruction of {BOOK_label}, {PAWN_labelShort} has abandoned {OLDIDEO_name} and now follows {NEWIDEO_name}. | Bị lung lay bởi việc {BOOK_label} bị phá hủy, {PAWN_labelShort} đã từ bỏ {OLDIDEO_name} và giờ theo {NEWIDEO_name}. |
+
 ## Keyed/Interaction_IdeologicalDebate.xml
 
 | key | source | translation |
@@ -115,6 +125,11 @@
 | `EnhancedIdeology.SaveCompatMinCertainty.Tip` | When loading a vanilla or pre-mod save, pawns whose certainty is below this have their beliefs seeded to at least this target instead of zero. Prevents a pawn with 0% certainty from being left with no convictions whatsoever. | Khi tải bản lưu gốc hoặc bản lưu trước khi có mod, nhân vật có độ chắc chắn dưới mức này sẽ được thiết lập niềm tin ở mức tối thiểu này thay vì bằng không. Ngăn nhân vật 0% độ chắc chắn không có niềm tin gì cả. |
 | `EnhancedIdeology.ShowOpinionTab` | Show Ideology tab | Hiện thẻ Tín ngưỡng |
 | `EnhancedIdeology.ShowOpinionTab.Tip` | Show the Ideology tab on pawns and caravans. When off, the Social tab gets an Ideology button instead, which opens the same view in a window that follows the selected pawn. | Hiện thẻ Tín ngưỡng ở nhân vật và đoàn lữ hành. Khi tắt, thẻ Quan hệ sẽ có nút Tín ngưỡng để mở cùng nội dung đó trong một cửa sổ đi theo nhân vật đang chọn. |
+| `EnhancedIdeology.IdeoChangeNotification` | Ideoligion change notifications: | Thông báo thay đổi tín ngưỡng: |
+| `EnhancedIdeology.IdeoChangeNotification.Tip` | How you are told when a colonist, prisoner or slave changes ideoligion. Rituals, speeches, the convert ability and mental breaks still mention conversions in their own letters and messages. | Cách thông báo khi một cư dân, tù nhân hoặc nô lệ thay đổi tín ngưỡng. Các nghi thức, bài diễn văn, kỹ năng cải đạo và suy sụp tinh thần vẫn nhắc đến việc cải đạo trong thư và tin nhắn riêng của chúng. |
+| `EnhancedIdeology.IdeoChangeNotification.Letter` | Letter | Thư |
+| `EnhancedIdeology.IdeoChangeNotification.Message` | Message | Tin nhắn |
+| `EnhancedIdeology.IdeoChangeNotification.Off` | Off | Tắt |
 | `EnhancedIdeology.DebugInteractionWorkers` | DEV: Debug Interaction Workers | DEV: Gỡ lỗi Interaction Workers |
 | `EnhancedIdeology.DebugInteractionWorkers.Tip` | Enables debug logging for interaction workers when dev mode is active. I suggest you leave this off unless debugging Enhanced Ideology specifically. | Bật ghi nhật ký gỡ lỗi cho interaction workers khi chế độ dev đang hoạt động. Nên tắt tùy chọn này trừ khi đang gỡ lỗi cụ thể cho Enhanced Ideology. |
 
@@ -322,6 +337,10 @@
 | `EB_GoodDebate.stages.0.description` | We had a stimulating debate about our beliefs. A meeting of open minds. | Chúng tôi đã có một cuộc tranh luận kích thích về niềm tin của mình. Một cuộc gặp gỡ của những tâm hồn cởi mở. |
 | `EB_BadDebate.stages.0.label` | heretical debate | tranh luận dị giáo |
 | `EB_BadDebate.stages.0.description` | I had to refute their deviant beliefs. Diversity of thought is a poison. | Tôi phải bác bỏ niềm tin lệch lạc của họ. Sự đa dạng tư tưởng là một thứ độc hại. |
+| `EB_GoodDebateOpinion.stages.0.label` | good debate | cuộc tranh luận hay |
+| `EB_GoodDebateOpinion.stages.0.description` | We had a stimulating debate about our beliefs. A meeting of open minds. | Chúng tôi đã có một cuộc tranh luận kích thích về niềm tin của mình. Một cuộc gặp gỡ của những tâm hồn cởi mở. |
+| `EB_BadDebateOpinion.stages.0.label` | heretical debate | tranh luận dị giáo |
+| `EB_BadDebateOpinion.stages.0.description` | I had to refute their deviant beliefs. Diversity of thought is a poison. | Tôi phải bác bỏ niềm tin lệch lạc của họ. Sự đa dạng tư tưởng là một thứ độc hại. |
 | `EB_ProselytizerDebated.stages.0.label` | spread the word | truyền đạo |
 | `EB_ProselytizerDebated.stages.0.description` | I argued for the truth of my faith. Whatever the outcome, the attempt itself was a righteous act. | Tôi đã biện luận cho sự thật của đức tin mình. Dù kết quả thế nào, bản thân hành động đó đã là một việc làm chính đáng. |
 | `EB_ProselytizerConverted.stages.0.label` | brought a soul to the faith | đưa một linh hồn vào đức tin |
@@ -330,6 +349,8 @@
 | `EB_ProselytizerFailedConversion.stages.0.description` | I tried to bring someone to the faith and failed. They remain in their ignorance. | Tôi đã cố đưa ai đó vào đức tin và thất bại. Họ vẫn còn trong sự vô minh của mình. |
 | `EB_ApostacyDebated.stages.0.label` | faith challenged | đức tin bị thách thức |
 | `EB_ApostacyDebated.stages.0.description` | I had to defend the truth of my faith against a challenger. The very fact they dared question it is an insult. | Tôi phải bảo vệ sự thật của đức tin mình trước kẻ thách thức. Thực tế họ dám đặt câu hỏi đã là một sự xúc phạm. |
+| `EB_HereticCoBeliever.stages.0.label` | heretic | kẻ dị giáo |
+| `EB_HereticCoBeliever.stages.0.description` | They claim to share my faith, yet they stray from its teachings. | Họ tự nhận cùng chung đức tin với tôi, nhưng lại đi lệch khỏi giáo huấn của nó. |
 | `EB_CognitiveDissonance.stages.0.label` | cognitive dissonance | bất hòa nhận thức |
 | `EB_CognitiveDissonance.stages.0.description` | I shouldn't be participating in other ideoligion's practices. | Tôi không nên tham gia các thực hành của tín ngưỡng khác. |
 | `EB_FaithReaffirmed.stages.0.label` | faith reaffirmed | đức tin được củng cố |

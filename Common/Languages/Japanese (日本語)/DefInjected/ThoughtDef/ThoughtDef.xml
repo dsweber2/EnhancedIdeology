@@ -20,6 +20,10 @@
   <EB_GoodDebate.stages.0.description>信条について刺激的な議論をした。開かれた心の出会いだった。</EB_GoodDebate.stages.0.description>
   <EB_BadDebate.stages.0.label>異端的な議論</EB_BadDebate.stages.0.label>
   <EB_BadDebate.stages.0.description>彼らの逸脱した信条を論駁しなければならなかった。思想の多様性は毒だ。</EB_BadDebate.stages.0.description>
+  <EB_GoodDebateOpinion.stages.0.label>良い議論</EB_GoodDebateOpinion.stages.0.label>
+  <EB_GoodDebateOpinion.stages.0.description>信条について刺激的な議論をした。開かれた心の出会いだった。</EB_GoodDebateOpinion.stages.0.description>
+  <EB_BadDebateOpinion.stages.0.label>異端的な議論</EB_BadDebateOpinion.stages.0.label>
+  <EB_BadDebateOpinion.stages.0.description>彼らの逸脱した信条を論駁しなければならなかった。思想の多様性は毒だ。</EB_BadDebateOpinion.stages.0.description>
   <EB_ProselytizerDebated.stages.0.label>教えを広めた</EB_ProselytizerDebated.stages.0.label>
   <EB_ProselytizerDebated.stages.0.description>信仰の真実のために議論した。結果がどうあれ、その試み自体が義なる行為だった。</EB_ProselytizerDebated.stages.0.description>
   <EB_ProselytizerConverted.stages.0.label>魂を信仰に導いた</EB_ProselytizerConverted.stages.0.label>
@@ -28,6 +32,8 @@
   <EB_ProselytizerFailedConversion.stages.0.description>誰かを信仰に導こうとして失敗した。彼らは無知のままだ。</EB_ProselytizerFailedConversion.stages.0.description>
   <EB_ApostacyDebated.stages.0.label>信仰に挑まれた</EB_ApostacyDebated.stages.0.label>
   <EB_ApostacyDebated.stages.0.description>挑戦者に対して信仰の真実を守らなければならなかった。疑問を呈した事実自体が侮辱だ。</EB_ApostacyDebated.stages.0.description>
+  <EB_HereticCoBeliever.stages.0.label>異端者</EB_HereticCoBeliever.stages.0.label>
+  <EB_HereticCoBeliever.stages.0.description>私と同じ信仰を持つと言いながら、その教えから外れている。</EB_HereticCoBeliever.stages.0.description>
   <EB_CognitiveDissonance.stages.0.label>認知的不協和</EB_CognitiveDissonance.stages.0.label>
   <EB_CognitiveDissonance.stages.0.description>他の思想の慣行に参加すべきではなかった。</EB_CognitiveDissonance.stages.0.description>
   <EB_FaithReaffirmed.stages.0.label>信仰が再確認された</EB_FaithReaffirmed.stages.0.label>

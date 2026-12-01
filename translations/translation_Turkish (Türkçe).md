@@ -45,6 +45,16 @@
 | `EnhancedIdeology.Convert.Factor.Intellectual` | Intellectual debate: {0} vs {1} | Entelektüel tartışma: {0} - {1} |
 | `EnhancedIdeology.Convert.Factor.Social` | Social impact: {0} vs {1} | Sosyal etki: {0} - {1} |
 
+## Keyed/IdeoChange.xml
+
+| key | source | translation |
+|-----|--------|-------------|
+| `EnhancedIdeology.LetterLabelIdeoChange` | Ideoligion change | İdeodin değişikliği |
+| `EnhancedIdeology.IdeoChange.Drift` | {PAWN_labelShort}'s doubts about {OLDIDEO_name} have grown too strong. {PAWN_pronoun} now follows {NEWIDEO_name}. | {PAWN_labelShort} adlı kişinin {OLDIDEO_name} hakkındaki şüpheleri fazla güçlendi. Artık {NEWIDEO_name} ideodinini izliyor. |
+| `EnhancedIdeology.IdeoChange.Crisis` | {PAWN_labelShort} has abandoned {OLDIDEO_name} and now follows {NEWIDEO_name}. | {PAWN_labelShort}, {OLDIDEO_name} ideodinini bıraktı ve artık {NEWIDEO_name} ideodinini izliyor. |
+| `EnhancedIdeology.IdeoChange.Ritual` | The conversion ritual worked: {PAWN_labelShort} has abandoned {OLDIDEO_name} and now follows {NEWIDEO_name}. | İhtidâ ritüeli işe yaradı: {PAWN_labelShort}, {OLDIDEO_name} ideodinini bıraktı ve artık {NEWIDEO_name} ideodinini izliyor. |
+| `EnhancedIdeology.IdeoChange.BookDestroyed` | Shaken by the destruction of {BOOK_label}, {PAWN_labelShort} has abandoned {OLDIDEO_name} and now follows {NEWIDEO_name}. | {BOOK_label} yok edilince sarsılan {PAWN_labelShort}, {OLDIDEO_name} ideodinini bıraktı ve artık {NEWIDEO_name} ideodinini izliyor. |
+
 ## Keyed/Interaction_IdeologicalDebate.xml
 
 | key | source | translation |
@@ -115,6 +125,11 @@
 | `EnhancedIdeology.SaveCompatMinCertainty.Tip` | When loading a vanilla or pre-mod save, pawns whose certainty is below this have their beliefs seeded to at least this target instead of zero. Prevents a pawn with 0% certainty from being left with no convictions whatsoever. | Vanilla veya mod öncesi bir kayıt yüklendiğinde, imanı bunun altındaki karakterlerin inançları sıfır yerine en az bu hedefe tohumlanır. %0 imanlı bir karakterin hiç inanç olmadan kalmasını önler. |
 | `EnhancedIdeology.ShowOpinionTab` | Show Ideology tab | İdeoloji sekmesini göster |
 | `EnhancedIdeology.ShowOpinionTab.Tip` | Show the Ideology tab on pawns and caravans. When off, the Social tab gets an Ideology button instead, which opens the same view in a window that follows the selected pawn. | Karakterlerde ve kervanlarda İdeoloji sekmesini gösterir. Kapalıyken Sosyal sekmesine, aynı görünümü seçili karakteri takip eden bir pencerede açan bir İdeoloji düğmesi eklenir. |
+| `EnhancedIdeology.IdeoChangeNotification` | Ideoligion change notifications: | İdeodin değişikliği bildirimleri: |
+| `EnhancedIdeology.IdeoChangeNotification.Tip` | How you are told when a colonist, prisoner or slave changes ideoligion. Rituals, speeches, the convert ability and mental breaks still mention conversions in their own letters and messages. | Bir kolonici, mahkûm veya köle ideodin değiştirdiğinde bildirim şekli. Ritüeller, konuşmalar, ihtidâ yeteneği ve zihinsel çöküşler ihtidâlardan kendi mektup ve mesajlarında bahsetmeye devam eder. |
+| `EnhancedIdeology.IdeoChangeNotification.Letter` | Letter | Mektup |
+| `EnhancedIdeology.IdeoChangeNotification.Message` | Message | Mesaj |
+| `EnhancedIdeology.IdeoChangeNotification.Off` | Off | Kapalı |
 | `EnhancedIdeology.DebugInteractionWorkers` | DEV: Debug Interaction Workers | GEL: Etkileşim İşçilerini Hata Ayıkla |
 | `EnhancedIdeology.DebugInteractionWorkers.Tip` | Enables debug logging for interaction workers when dev mode is active. I suggest you leave this off unless debugging Enhanced Ideology specifically. | Geliştirici modu etkinken etkileşim işçileri için hata ayıklama günlüğünü etkinleştirir. Özellikle Enhanced Ideology hata ayıklamıyorsanız kapalı bırakmanızı öneririm. |
 
@@ -322,6 +337,10 @@
 | `EB_GoodDebate.stages.0.description` | We had a stimulating debate about our beliefs. A meeting of open minds. | İnançlarımız hakkında canlandırıcı bir tartışma yaptık. Açık zihinlerin buluşması. |
 | `EB_BadDebate.stages.0.label` | heretical debate | sapkın tartışma |
 | `EB_BadDebate.stages.0.description` | I had to refute their deviant beliefs. Diversity of thought is a poison. | Sapkın inançlarını çürütmek zorunda kaldım. Düşünce çeşitliliği bir zehirdir. |
+| `EB_GoodDebateOpinion.stages.0.label` | good debate | iyi tartışma |
+| `EB_GoodDebateOpinion.stages.0.description` | We had a stimulating debate about our beliefs. A meeting of open minds. | İnançlarımız hakkında canlandırıcı bir tartışma yaptık. Açık zihinlerin buluşması. |
+| `EB_BadDebateOpinion.stages.0.label` | heretical debate | sapkın tartışma |
+| `EB_BadDebateOpinion.stages.0.description` | I had to refute their deviant beliefs. Diversity of thought is a poison. | Sapkın inançlarını çürütmek zorunda kaldım. Düşünce çeşitliliği bir zehirdir. |
 | `EB_ProselytizerDebated.stages.0.label` | spread the word | mesajı yaydı |
 | `EB_ProselytizerDebated.stages.0.description` | I argued for the truth of my faith. Whatever the outcome, the attempt itself was a righteous act. | İnancımın gerçeği için tartıştım. Sonuç ne olursa olsun, bu girişimin kendisi doğru bir eylemdi. |
 | `EB_ProselytizerConverted.stages.0.label` | brought a soul to the faith | bir ruhu inanca kazandırdı |
@@ -330,6 +349,8 @@
 | `EB_ProselytizerFailedConversion.stages.0.description` | I tried to bring someone to the faith and failed. They remain in their ignorance. | Birini inanca kazandırmaya çalıştım ve başarısız oldum. Cahilliklerinde kalmaya devam ediyorlar. |
 | `EB_ApostacyDebated.stages.0.label` | faith challenged | iman sorgulandı |
 | `EB_ApostacyDebated.stages.0.description` | I had to defend the truth of my faith against a challenger. The very fact they dared question it is an insult. | İnancımın gerçeğini bir meydan okuyucuya karşı savunmak zorunda kaldım. Sorgulamaya cüret etmeleri başlı başına bir hakarettir. |
+| `EB_HereticCoBeliever.stages.0.label` | heretic | sapkın |
+| `EB_HereticCoBeliever.stages.0.description` | They claim to share my faith, yet they stray from its teachings. | İnancımı paylaştıklarını söylüyorlar, ama öğretilerinden sapıyorlar. |
 | `EB_CognitiveDissonance.stages.0.label` | cognitive dissonance | bilişsel çelişki |
 | `EB_CognitiveDissonance.stages.0.description` | I shouldn't be participating in other ideoligion's practices. | Başka bir ideodinin uygulamalarına katılmamalıyım. |
 | `EB_FaithReaffirmed.stages.0.label` | faith reaffirmed | iman pekiştirildi |

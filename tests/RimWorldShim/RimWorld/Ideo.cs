@@ -48,6 +48,13 @@ public class PreceptDef : Def
 
 public abstract class PreceptComp { }
 
+public abstract class PreceptComp_Thought : PreceptComp
+{
+    public ThoughtDef? thought;
+}
+
+public class PreceptComp_SituationalThought : PreceptComp_Thought { }
+
 public class AbilityStatModifiers { }
 
 public class ConditionalStatAffecter { }
@@ -70,6 +77,10 @@ public class Precept_Role
 }
 
 public class ThoughtWorker_Precept : Verse.ThoughtWorker { }
+
+public class ThoughtWorker_Precept_Social : ThoughtWorker_Precept { }
+
+public class ThoughtWorker_Precept_IsApostate_Social : ThoughtWorker_Precept_Social { }
 
 // Weapons issue payload: each precept reveres one weapon class and despises another. Two ideos clash when one
 // reveres what the other despises (see PreceptPolicy weapons handling).

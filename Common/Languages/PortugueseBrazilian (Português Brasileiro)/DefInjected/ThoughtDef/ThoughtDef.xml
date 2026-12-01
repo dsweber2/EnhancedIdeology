@@ -20,6 +20,10 @@
   <EB_GoodDebate.stages.0.description>Tivemos um debate estimulante sobre nossas crenças. Um encontro de mentes abertas.</EB_GoodDebate.stages.0.description>
   <EB_BadDebate.stages.0.label>debate herético</EB_BadDebate.stages.0.label>
   <EB_BadDebate.stages.0.description>Tive que refutar suas crenças desviantes. A diversidade de pensamento é um veneno.</EB_BadDebate.stages.0.description>
+  <EB_GoodDebateOpinion.stages.0.label>bom debate</EB_GoodDebateOpinion.stages.0.label>
+  <EB_GoodDebateOpinion.stages.0.description>Tivemos um debate estimulante sobre nossas crenças. Um encontro de mentes abertas.</EB_GoodDebateOpinion.stages.0.description>
+  <EB_BadDebateOpinion.stages.0.label>debate herético</EB_BadDebateOpinion.stages.0.label>
+  <EB_BadDebateOpinion.stages.0.description>Tive que refutar suas crenças desviantes. A diversidade de pensamento é um veneno.</EB_BadDebateOpinion.stages.0.description>
   <EB_ProselytizerDebated.stages.0.label>difundiu a palavra</EB_ProselytizerDebated.stages.0.label>
   <EB_ProselytizerDebated.stages.0.description>Argumentei pela verdade da minha fé. Qualquer que seja o resultado, a tentativa em si foi um ato justo.</EB_ProselytizerDebated.stages.0.description>
   <EB_ProselytizerConverted.stages.0.label>trouxe uma alma à fé</EB_ProselytizerConverted.stages.0.label>
@@ -28,6 +32,8 @@
   <EB_ProselytizerFailedConversion.stages.0.description>Tentei trazer alguém para a fé e falhei. Eles permanecem em sua ignorância.</EB_ProselytizerFailedConversion.stages.0.description>
   <EB_ApostacyDebated.stages.0.label>fé questionada</EB_ApostacyDebated.stages.0.label>
   <EB_ApostacyDebated.stages.0.description>Tive que defender a verdade da minha fé contra um questionador. O simples fato de terem ousado questioná-la é um insulto.</EB_ApostacyDebated.stages.0.description>
+  <EB_HereticCoBeliever.stages.0.label>herege</EB_HereticCoBeliever.stages.0.label>
+  <EB_HereticCoBeliever.stages.0.description>Dizem compartilhar a minha fé, mas se desviam de seus ensinamentos.</EB_HereticCoBeliever.stages.0.description>
   <EB_CognitiveDissonance.stages.0.label>dissonância cognitiva</EB_CognitiveDissonance.stages.0.label>
   <EB_CognitiveDissonance.stages.0.description>Não deveria estar participando das práticas de outra ideologia.</EB_CognitiveDissonance.stages.0.description>
   <EB_FaithReaffirmed.stages.0.label>fé reafirmada</EB_FaithReaffirmed.stages.0.label>
