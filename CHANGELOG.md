@@ -16,6 +16,10 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 - The three armour specialties (blunt, sharp, heat) count as the same belief.
 - "Pain required" now implies welcoming rough living, as "pain idealized" already did.
   Hunting sanguophages or raiding their camps now implies reviling bloodfeeders.
+- Debate moodlets ("faith challenged", "good debate", "heretical debate") only come from debates where the two pawns hold different stances, not only different conviction.
+- The "faith challenged" moodlet now scales with how strictly the faith condemns apostasy, and is half as strong against pawns of another faith.
+- The "good debate" and "heretical debate" moodlets now scale with the faith's diversity precept: mild at the first rung past neutral, stronger than before at exalted or intense bigotry.
+  They are half as strong between co-believers.
 
 ### Fixed
 
@@ -23,7 +27,139 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
   Before, a reorder could flip a pawn to the opposite view (for example, a faith that holds blinding horrible ended up with followers who found blindness sublime).
   Saves from before this fix cannot be repaired automatically; use the new dev-mode action "Reset stances to orthodox" to move pawns back onto their faith's views without changing how strongly they hold them.
 
-## [1.0.2]
+## [1.3.11] - 2026-11-30
+
+### Added
+
+- Support for Ghost in the Machine.
+
+## [1.3.10] - 2026-11-09
+
+### Added
+
+- Support for Nuanced Child Raiders.
+
+## [1.3.9] - 2026-11-07
+
+### Added
+
+- Support for Way Better Romance.
+
+## [1.3.8] - 2026-11-06
+
+### Added
+
+- Support for Medieval Overhaul.
+  Ideobook writing recipes are added to its book scribe table.
+- Optional notification letters for conversions, with settings to control them.
+
+## [1.3.7] - 2026-11-03
+
+### Added
+
+- A "Show Ideology tab" setting.
+  When off, the Social tab gets an Ideology button that opens the same view in a window.
+
+### Changed
+
+- Better handling of precepts and issues from mods that Enhanced Ideology has no hand-written rules for.
+
+## [1.3.6] - 2026-11-02
+
+### Changed
+
+- Writing ideoligious books takes more time and work.
+
+### Fixed
+
+- An occasional bug in book authorship.
+
+## [1.3.5] - 2026-11-01
+
+### Added
+
+- Support for Mount Ownership.
+
+## [1.3.4] - 2026-11-01
+
+### Added
+
+- Translations for the trait to meme and precept links.
+
+## [1.3.3] - 2026-11-01
+
+### Added
+
+- Support for netrun, Birds of a Feather, Venerated Xenotype Flexibility, several Warhammer 40k mods, and Rim of Ice and Fire.
+
+### Fixed
+
+- The certainty loss factor was applied backwards in several places.
+- Certainty loss factors of zero or below are handled.
+  Innate certainty loss is now separate from the certainty loss that comes from the ideoligion.
+
+## [1.3.2] - 2026-10-22
+
+### Changed
+
+- Tied debates are less likely to end in a fight.
+
+## [1.3.1] - 2026-10-21
+
+### Added
+
+- Patches for various mods.
+- A dev-mode action that logs all precepts.
+- RimWorld 1.7 is listed as supported.
+
+## [1.3.0] - 2026-10-20
+
+### Added
+
+- Much deeper trait integration.
+- An option for the certainty a pawn needs to write books.
+- Support for more mods that add precepts.
+- The Ideology tab shows how issue stances and their strength changed over the past day.
+
+### Changed
+
+- Prisoners can always read.
+
+## [1.2.1] - 2026-10-11
+
+### Added
+
+- Ideoligious books can be written at the typewriter's table.
+  The illuminated book can be made at both Vanilla Books Expanded tables.
+
+## [1.2.0] - 2026-10-10
+
+### Added
+
+- More trait to meme and precept links.
+  They bias pawns' opinions when a faith is created, and how well a faith fits them structurally.
+  This is the first step toward RimPsyche integration.
+
+### Changed
+
+- Performance improvements, mostly caching and memoizing.
+  The crisis of faith pathfinding is much cheaper.
+
+## [1.1.3] - 2026-10-05
+
+### Changed
+
+- Precept settings are stored in saves, so future changes to precepts apply to existing saves without problems.
+
+## [1.1.2] - 2026-10-04
+
+## [1.1.1] - 2026-10-04
+
+## [1.1.0] - 2026-10-03
+
+## [1.0.1] - 2026-08-31
+
+## [1.0.0] - 2026-08-31
 
 Initial release of Enhanced Ideology.
 
@@ -107,7 +243,6 @@ They do not describe Enhanced Ideology.
 
 -   Project layout changed to match how ilyvion works.
 
-[Unreleased]: https://github.com/ilyvion/EnhancedBeliefs-Updated/compare/v0.4.3...HEAD
 [0.4.3]: https://github.com/ilyvion/EnhancedBeliefs-Updated/compare/v0.4.2..v0.4.3
 [0.4.2]: https://github.com/ilyvion/EnhancedBeliefs-Updated/compare/v0.4.1..v0.4.2
 [0.4.1]: https://github.com/ilyvion/EnhancedBeliefs-Updated/compare/v0.4.0..v0.4.1
