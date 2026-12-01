@@ -7,6 +7,8 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+## [1.3.12] - 2026-12-01
+
 ### Changed
 
 - Debate moodlets ("faith challenged", "good debate", "heretical debate") only come from debates where the two pawns hold different stances, not only different conviction.
