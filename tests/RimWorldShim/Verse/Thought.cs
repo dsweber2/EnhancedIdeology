@@ -18,6 +18,7 @@ public abstract class Thought
 
 public class Thought_Memory : Thought
 {
+    public float moodPowerFactor = 1f;
     public override float MoodOffset() => 0f;
     public virtual string Description => def.label ?? string.Empty;
     public virtual bool TryMergeWithExistingMemory(out bool showBubble) { showBubble = true; return false; }

@@ -158,6 +158,10 @@ internal sealed class InteractionWorker_IdeologicalDebatePrecept : InteractionWo
         }
         EnhancedIdeologyMod.DebugIf(EnhancedIdeologyMod.Settings.DebugInteractionWorkers, $"Initiator's precept: {initiatorPrecept}");
 
+        var initiatorStances = StanceMap(initiatorTracker);
+        var recipientStances = StanceMap(recipientTracker);
+        var rungDispute = RungsDiffer(topic, initiatorStances[topic], recipientStances[topic]);
+
         var initiatorRoll = GetDebateRoll(initiator);
         var recipientRoll = GetDebateRoll(recipient);
         EnhancedIdeologyMod.DebugIf(EnhancedIdeologyMod.Settings.DebugInteractionWorkers, $"Debate rolls: initiator={initiatorRoll}, recipient={recipientRoll}");
@@ -165,7 +169,7 @@ internal sealed class InteractionWorker_IdeologicalDebatePrecept : InteractionWo
         if (IsDraw(initiator, recipient, initiatorRoll, recipientRoll))
         {
             EnhancedIdeologyMod.DebugIf(EnhancedIdeologyMod.Settings.DebugInteractionWorkers, "Debate is a draw. Calling HandleDraw.");
-            var topicWeight = TopicWeight(topic, StanceMap(initiatorTracker)[topic], StanceMap(recipientTracker)[topic]);
+            var topicWeight = TopicWeight(topic, initiatorStances[topic], recipientStances[topic]);
             if (HandleDraw(interaction, initiator, recipient, initiatorTracker, recipientTracker, [topic], [topic], topicWeight))
             {
                 EnhancedIdeologyMod.DebugIf(EnhancedIdeologyMod.Settings.DebugInteractionWorkers, "HandleDraw returned true (social fight). Exiting.");
@@ -201,9 +205,10 @@ internal sealed class InteractionWorker_IdeologicalDebatePrecept : InteractionWo
         }
 
         // Precept-driven social aftermath, evaluated per pawn on every non-fight outcome (docs/design.md "Belief change").
-        ApplyDiversityAftermath(initiator, recipient);
-        ApplyApostacyAftermath(initiator, recipient);
-        ApplyProselytizerAftermath(initiator, crossIdeo: initiatorIdeo != recipientIdeo,
+        var sameFaith = initiatorIdeo == recipientIdeo;
+        DebateAftermath.ApplyDiversity(initiator, recipient, rungDispute, sameFaith);
+        DebateAftermath.ApplyApostacy(initiator, recipient, rungDispute, sameFaith);
+        DebateAftermath.ApplyProselytizer(initiator, crossIdeo: initiatorIdeo != recipientIdeo,
             initiatorConverted: lastWinner == initiator && loserConverted);
     }
 
@@ -303,6 +308,11 @@ internal sealed class InteractionWorker_IdeologicalDebatePrecept : InteractionWo
     internal static bool Disagree((float rank, float strength) a, (float rank, float strength) b) =>
         Mathf.Abs(a.rank - b.rank) > DebateRankEpsilon
         || Mathf.Abs(a.strength - b.strength) > DebateStrengthGap;
+
+    // True when the two stances show as different rungs on the opinion card. A gap in conviction only, or a small
+    // drift that still shows the same rung, is not a dispute of position.
+    internal static bool RungsDiffer(IssueDef issue, (float rank, float strength) a, (float rank, float strength) b) =>
+        PreceptLadder.DisplayedRung(issue, a.rank) != PreceptLadder.DisplayedRung(issue, b.rank);
 
     // intellectual impact ranges from 0 to ~2.2 (integer-stepped by the /100)
     internal static float IntellectualImpact(Pawn pawn) => pawn.skills.GetSkill(SkillDefOf.Intellectual).Level * 11 / 100;
@@ -421,94 +431,6 @@ internal sealed class InteractionWorker_IdeologicalDebatePrecept : InteractionWo
         tracker.ShiftIssueStance(issue, 0f, 0f, strengthGain);
         pawn.ideo.Certainty = Mathf.Clamp01(pawn.ideo.Certainty + (DebateEntrenchCertaintyGain * (0.8f + (Rand.Value * 0.4f))));
         EnhancedIdeologyMod.DebugIf(EnhancedIdeologyMod.Settings.DebugInteractionWorkers, $"TryEntrench: {pawn} dug in (+{strengthGain} conviction on {issue}).");
-    }
-
-    // Diversity-of-thought aftermath: how a pawn feels about the person they just debated depends on their
-    // faith's stance on IdeoDiversity, not their personal opinion. A tolerant faith reads a debate as a good
-    // exchange (a mood lift + warmer opinion of the other pawn); a bigoted one reads it as an affront (the
-    // mirror). A neutral or silent faith produces nothing. Applied to each pawn independently every outcome.
-    internal static void ApplyDiversityAftermath(Pawn initiator, Pawn recipient)
-    {
-        GainDiversityMemory(initiator, recipient);
-        GainDiversityMemory(recipient, initiator);
-    }
-
-    private static void GainDiversityMemory(Pawn pawn, Pawn other)
-    {
-        var thoughtDef = DiversityStance(pawn.Ideo!) switch
-        {
-            DiversityReaction.Tolerant => EnhancedIdeologyDefOf.EB_GoodDebate,
-            DiversityReaction.Bigoted => EnhancedIdeologyDefOf.EB_BadDebate,
-            _ => null,
-        };
-        if (thoughtDef != null)
-        {
-            var precept = pawn.Ideo!.precepts.FirstOrDefault(p => p.def.issue?.defName == "IdeoDiversity");
-            pawn.needs.mood?.thoughts.memories.TryGainMemory(thoughtDef, other, precept);
-        }
-    }
-
-    private enum DiversityReaction { None, Bigoted, Neutral, Tolerant }
-
-    // Classify a faith's IdeoDiversity stance relative to its Standard (neutral) rung: anything on the Approved
-    // side is tolerant, anything on the Disapproved side is bigoted.
-    private static DiversityReaction DiversityStance(Ideo ideo)
-    {
-        if (DiversityAxis.Of(ideo) is not { } axis)
-        {
-            return DiversityReaction.None;
-        }
-
-        var delta = axis.HeldDelta;
-        if (delta > 0.5f)
-        {
-            return DiversityReaction.Tolerant;
-        }
-
-        return delta < -0.5f ? DiversityReaction.Bigoted : DiversityReaction.Neutral;
-    }
-
-    // Strict-apostacy aftermath: being debated at all is an affront to a pawn from a faith that treats
-    // apostasy as abhorrent. Scales with how strict the apostacy precept is.
-    // Proselytizer aftermath: a pawn from a proselytizing faith finds cross-ideo debates fulfilling,
-    // with an even stronger boost when they successfully convert the other pawn.
-    internal static void ApplyProselytizerAftermath(Pawn initiator, bool crossIdeo, bool initiatorConverted)
-    {
-        if (!crossIdeo) return;
-        if (initiator.Ideo?.memes.Contains(EnhancedIdeologyDefOf.Proselytizer) != true) return;
-
-        var thought = initiatorConverted
-            ? EnhancedIdeologyDefOf.EB_ProselytizerConverted
-            : EnhancedIdeologyDefOf.EB_ProselytizerDebated;
-        GainProselytizerMemory(initiator, thought);
-        EnhancedIdeologyMod.DebugIf(EnhancedIdeologyMod.Settings.DebugInteractionWorkers, $"ApplyProselytizerAftermath: {initiator} gained {thought.defName}");
-    }
-
-    internal static void GainProselytizerMemory(Pawn pawn, ThoughtDef thoughtDef)
-    {
-        var precept = pawn.Ideo!.precepts.FirstOrDefault(p => p.def.associatedMemes?.Contains(EnhancedIdeologyDefOf.Proselytizer) == true);
-        var thought = (Thought_MemeMemory)ThoughtMaker.MakeThought(thoughtDef);
-        thought.sourcePrecept = precept;
-        thought.SourceMemeLabel = precept == null ? EnhancedIdeologyDefOf.Proselytizer.LabelCap : null;
-        pawn.needs.mood?.thoughts.memories.TryGainMemory(thought);
-    }
-
-    internal static void ApplyApostacyAftermath(Pawn initiator, Pawn recipient)
-    {
-        GainApostacyDebatedMemory(initiator);
-        GainApostacyDebatedMemory(recipient);
-    }
-
-    private static void GainApostacyDebatedMemory(Pawn pawn)
-    {
-        if (EnhancedIdeologyUtilities.ApostacyStrictness(pawn.Ideo) <= 0f)
-        {
-            return;
-        }
-        var apostacyIssue = DefDatabase<IssueDef>.GetNamedSilentFail("Apostasy");
-        var precept = apostacyIssue != null ? pawn.Ideo!.precepts.FirstOrDefault(p => p.def.issue == apostacyIssue) : null;
-        pawn.needs.mood?.thoughts.memories.TryGainMemory(EnhancedIdeologyDefOf.EB_ApostacyDebated, null, precept);
-        EnhancedIdeologyMod.DebugIf(EnhancedIdeologyMod.Settings.DebugInteractionWorkers, $"ApplyApostacyAftermath: {pawn} gained EB_ApostacyDebated (strictness={EnhancedIdeologyUtilities.ApostacyStrictness(pawn.Ideo):F2})");
     }
 
     // The loser is pulled toward the winner's personal stance, not the winner's ideo position. The returned

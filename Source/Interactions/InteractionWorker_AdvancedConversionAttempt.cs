@@ -37,14 +37,14 @@ internal sealed class InteractionWorker_AdvancedConversionAttempt : InteractionW
         if (preacherPersuaded && TryHandleSuccessfulConversion(initiator, recipient, recipientTracker, initiatorIdeo, recipientIdeo, extraSentencePacks))
         {
             if (initiator.Ideo?.memes.Contains(EnhancedIdeologyDefOf.Proselytizer) == true)
-                InteractionWorker_IdeologicalDebatePrecept.GainProselytizerMemory(initiator, EnhancedIdeologyDefOf.EB_ProselytizerConverted);
+                DebateAftermath.GainProselytizerMemory(initiator, EnhancedIdeologyDefOf.EB_ProselytizerConverted);
             return;
         }
 
         // 3) Handle failure/neutral outcomes
         HandleOutcome(initiator, recipient, extraSentencePacks, certaintyBefore);
         if (initiatorIdeo != recipientIdeo && initiator.Ideo?.memes.Contains(EnhancedIdeologyDefOf.Proselytizer) == true)
-            InteractionWorker_IdeologicalDebatePrecept.GainProselytizerMemory(initiator, EnhancedIdeologyDefOf.EB_ProselytizerFailedConversion);
+            DebateAftermath.GainProselytizerMemory(initiator, EnhancedIdeologyDefOf.EB_ProselytizerFailedConversion);
     }
 
     // A directed conversion is an argument over the belief the recipient most opposes about the preacher's faith,

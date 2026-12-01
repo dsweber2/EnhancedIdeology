@@ -474,17 +474,13 @@ internal sealed class OpinionCard
     // rungs have no rung.
     private static string RungLabel(IssueDef issue, float rank, Ideo ownIdeo)
     {
-        var rungs = PreceptLadder.Rungs(issue);
-        var offRung = rank != Mathf.Round(rank)
-            && (rank == PreceptLadder.DontCareRank(issue) || rank == PreceptLadder.IndifferentRank(issue));
-        if (rank < 0f || rungs.Count == 0 || offRung)
+        if (PreceptLadder.DisplayedRung(issue, rank) is not { } index)
         {
             return PreceptLadder.ClassicFallback(issue)?.LabelCap ?? "EnhancedIdeology.StanceDontCare".Translate();
         }
 
-        var index = Mathf.Clamp(Mathf.RoundToInt(rank), 0, rungs.Count - 1);
         var own = ownIdeo.precepts.FirstOrDefault(precept => precept.def.issue == issue && PreceptLadder.RankOf(precept.def) == index);
-        return own?.def.LabelCap ?? rungs[index].LabelCap;
+        return own?.def.LabelCap ?? PreceptLadder.Rungs(issue)[index].LabelCap;
     }
 
     // Only pawns with an ideology have a card. Classic mode has no certainty or stances to show.

@@ -200,7 +200,11 @@ The derivation and plots are in `analysis/conviction_valley.py`.
   The more socially skilled debater calms things down, and smaller disagreements (by the same weight that picks the topic) rarely come to blows.
   Faiths that value diversity fight less, down to a fifth at Exalted; faiths that disapprove of it fight more, up to double at Abhorrent, but only with other faiths.
   Strict apostasy also raises the chance across faiths.
+  Two precepts give both pawns a moodlet after the debate, whatever the outcome, but only when they hold different rungs on a debated issue, as the opinion card shows them.
+  A gap in conviction alone does not count, so co-believers can argue fine points without hurting their mood.
   The diversity precept decides whether each pawn enjoys or resents the argument.
+  Its mood grows with distance from Standard, to 1.5 times the base mood at Exalted or Abhorrent, and is half as strong when both pawns share a faith.
+  A faith that condemns apostasy dislikes dissent from within: its moodlet scales with how strict the apostasy precept is, and is half as strong when the other pawn is of another faith.
   Caravans debate too, although vanilla runs no social interactions there.
   Each pawn has the same chance of a random interaction as at home, with the same interaction weights, but only debates are resolved.
   Prisoners take part like everyone else.

@@ -118,6 +118,18 @@ internal static class PreceptLadder
             : defaults.Sum(entry => entry.weight * entry.rank) / defaults.Sum(entry => entry.weight);
     }
 
+    // Index of the rung that the UI shows for a stance at `rank`. Null when the stance shows as Don't care: an
+    // empty ladder, a rank below rung 0, or a Don't-care or indifferent rank that is between two rungs.
+    public static int? DisplayedRung(IssueDef issue, float rank)
+    {
+        var rungs = Rungs(issue);
+        var offRung = rank != Mathf.Round(rank) && (rank == DontCareRank(issue) || rank == IndifferentRank(issue));
+        if (rank < 0f || rungs.Count == 0 || offRung)
+            return null;
+
+        return Mathf.Clamp(Mathf.RoundToInt(rank), 0, rungs.Count - 1);
+    }
+
     // Invisible classic precept for an issue, or null if none exists. Display code uses its label for an ideo with
     // no rung on the issue (classic mode, or an issue added by a mod after the ideo was made).
     public static PreceptDef? ClassicFallback(IssueDef issue) =>

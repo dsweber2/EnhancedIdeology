@@ -11,8 +11,9 @@ Social interaction workers, ability workers, and play-log entries. The debate wo
 - `AbilityConversion` / `AbilityReassure` — psycast wrappers; `RollTargetIssues` picks contested issues, `Resolve` applies the outcome; both rerouted from vanilla via `CompAbilityEffect_Convert/Reassure_Reroute` patches
 
 **Files:**
-- `InteractionWorker_IdeologicalDebatePrecept.cs` — precept debate; key methods: `WinChance`, `GetDebateRoll`, `DrawThreshold`, `IsDraw` (the draw band, plus `CertaintyLoss.UnmovedChance` for the loser), `HandleDraw`, `TryEntrench`, `ApplyDiversityAftermath`, `ApplyApostacyAftermath`
+- `InteractionWorker_IdeologicalDebatePrecept.cs` — precept debate; key methods: `WinChance`, `GetDebateRoll`, `DrawThreshold`, `IsDraw` (the draw band, plus `CertaintyLoss.UnmovedChance` for the loser), `HandleDraw`, `TryEntrench`, `RungsDiffer` (the gate for the diversity and apostasy moodlets)
 - `InteractionWorker_IdeologicalDebateMeme.cs` — meme debate; `CompatibilityFactorCurve` shapes persuasion by meme-overlap
+- `DebateAftermath.cs` — moodlets after a debate that is not a fight, called by both debate workers: `ApplyDiversity` (good/heretical debate, scaled by distance from Standard via `DiversityMoodFactor`, halved for co-believers), `ApplyApostacy` (scaled by strictness, halved across faiths), `ApplyProselytizer`; diversity and apostasy fire only on a rung dispute (`RungsDiffer`). `GainProselytizerMemory` is also used by the conversion attempt
 - `DebateFights.cs` — `Chance` (a draw's fight chance: mean vanilla `SocialFightChance` at `DrawFightBaseChance`, max-social falloff, topic weight, `DiversityFightFactor`, apostasy cross-faith; flat for iconoclasts) and `Start`; `DiversityAxis` reads a faith's IdeoDiversity rung, also used by the diversity aftermath. Called from `HandleDraw`
 - `InteractionWorker_AdvancedConversionAttempt.cs` — directed conversion attempt; resolves debate then calls `CheckConversion`
 - `AbilityConversion.cs` / `AbilityReassure.cs` — psycast ability logic; `RollTargetIssues`, `Resolve`

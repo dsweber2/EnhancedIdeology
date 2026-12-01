@@ -118,10 +118,9 @@
       </li>
     </stages>
   </ThoughtDef>
-  <!-- Apostacy aftermath: a pawn from a strict-apostacy faith is unsettled by having to defend their
-       beliefs in a debate, regardless of outcome. Scales with how strict the apostacy stance is,
-       but a single memory def covers all levels (the mood magnitude is fixed; resistance/fight
-       chance already scale per pawn in code). -->
+  <!-- Apostacy aftermath: a pawn from a strict-apostacy faith dislikes dealing with dissent. Both debaters
+       get it, whatever the outcome, when they hold different rungs on a debated issue. Code sets
+       moodPowerFactor to the apostasy strictness, halved when the other pawn is of another faith. -->
   <ThoughtDef>
     <defName>EB_ApostacyDebated</defName>
     <durationDays>3</durationDays>

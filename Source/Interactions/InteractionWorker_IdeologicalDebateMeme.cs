@@ -112,6 +112,11 @@ internal sealed class InteractionWorker_IdeologicalDebateMeme : InteractionWorke
         if (topic == null)
             return;
 
+        var initiatorStances = InteractionWorker_IdeologicalDebatePrecept.StanceMap(initiatorTracker);
+        var recipientStances = InteractionWorker_IdeologicalDebatePrecept.StanceMap(recipientTracker);
+        var rungDispute = DisputedIssues(initiatorIdeo, recipientIdeo, topic, initiatorStances, recipientStances)
+            .Any(issue => InteractionWorker_IdeologicalDebatePrecept.RungsDiffer(issue, initiatorStances[issue], recipientStances[issue]));
+
         var initiatorRoll = InteractionWorker_IdeologicalDebatePrecept.GetDebateRoll(initiator);
         var recipientRoll = InteractionWorker_IdeologicalDebatePrecept.GetDebateRoll(recipient);
         EnhancedIdeologyMod.DebugIf(EnhancedIdeologyMod.Settings.DebugInteractionWorkers, $"Debate rolls: initiator={initiatorRoll}, recipient={recipientRoll}");
@@ -150,9 +155,10 @@ internal sealed class InteractionWorker_IdeologicalDebateMeme : InteractionWorke
             }
         }
 
-        InteractionWorker_IdeologicalDebatePrecept.ApplyDiversityAftermath(initiator, recipient);
-        InteractionWorker_IdeologicalDebatePrecept.ApplyApostacyAftermath(initiator, recipient);
-        InteractionWorker_IdeologicalDebatePrecept.ApplyProselytizerAftermath(initiator, crossIdeo: initiatorIdeo != recipientIdeo,
+        var sameFaith = initiatorIdeo == recipientIdeo;
+        DebateAftermath.ApplyDiversity(initiator, recipient, rungDispute, sameFaith);
+        DebateAftermath.ApplyApostacy(initiator, recipient, rungDispute, sameFaith);
+        DebateAftermath.ApplyProselytizer(initiator, crossIdeo: initiatorIdeo != recipientIdeo,
             initiatorConverted: lastWinner == initiator && loserConverted);
     }
 

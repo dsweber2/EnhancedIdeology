@@ -61,6 +61,7 @@
     <Compile Include="../Source/Interactions/DebateOnlookers.cs" />
     <Compile Include="../Source/Interactions/CaravanDebates.cs" />
     <Compile Include="../Source/Interactions/DebateFights.cs" />
+    <Compile Include="../Source/Interactions/DebateAftermath.cs" />
     <Compile Include="../Source/EnhancedIdeologyDefOf.cs" />
     <Compile Include="../Source/EnhancedIdeologyUtilities.cs" />
     <Compile Include="../Source/HotSwappableAttribute.cs" />
