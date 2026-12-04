@@ -7,6 +7,8 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+## [1.3.13] - 2026-12-04
+
 ### Fixed
 - Marked Obsidian (Odyssy DLC) as an optional ingredient for book cover.
 
