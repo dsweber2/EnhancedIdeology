@@ -89,6 +89,9 @@ internal static partial class PreceptPolicy
         // Vanilla Vehicles Expanded (VVE): Indoors (STACKED with VVE_SmallSpaces_Horrible → OrderOverride),
         // VVE_Driving/Flying/Sailing (Required→Forbidden axis, five rungs each).
         "Indoors", "VVE_Driving", "VVE_Flying", "VVE_Sailing",
+        // Map Vehicles - Ocean Expansion: None→Weak→Strong, same shape as GauranlenConnection. MVO_Issue_CompactQuarters
+        // is classified by the ladder heuristic (Undesirable/Accepted).
+        "MVO_Issue_OceanConnection",
         // Language Learning mod: Hatred→Condemned→Neutral→Encouraged→Exalted xenophilia axis.
         "LanguageLearning",
         // Romance on the Rim: permissiveness axes on relationship events. MarriageProposal rungs mix

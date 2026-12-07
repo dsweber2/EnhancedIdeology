@@ -2006,3 +2006,22 @@ Semantic axis: Pacifism → Avoided → Horrible → Disapproved → Defense →
 | 5 | 57 | MorePrecepts | Violence_DefenseMild | defense mild | — |
 | 6 | 60 | MorePrecepts | Violence_Wanted | wanted | — |
 | 7 | 70 | MorePrecepts | Violence_Essential | essential | — |
+
+### Map Vehicles – Ocean Expansion (workshop 3842174841)
+
+Rungs live in `1.7/ModCompat/Ideology/Defs/PreceptDefs/Precepts_Seafarer.xml`.
+The mod adds no traits.
+The two roles (Captain, Navigator) are not issues and are ignored.
+
+New memes:
+
+| meme | description | incompatible | required precepts | associated precepts | disabled precepts | agreeing traits | conflicting traits | notes |
+|---|---|---|---|---|---|---|---|---|
+| `MVO_Seafaring` | The sea is home; living away from open water severs the purpose. | — | one of `OceanConnection_Weak`/`_Strong`; `CompactQuarters_Accepted` | all rungs of both issues | — | — | — | Misc group, impact 2 |
+
+New issues:
+
+| issue | rungs | mechanics | category | neutral | notes |
+|---|---|---|---|---|---|
+| `MVO_Issue_OceanConnection` | None (dsw 1) → Weak → Strong | situational mood: plus on ocean tiles, minus on land tiles; Strong is larger | **Moral** (hand table) | at `None` (default rung) | same shape as `GauranlenConnection` |
+| `MVO_Issue_CompactQuarters` | Undesirable (dsw 1) → Accepted | `Accepted` removes the cramped sleeping penalty (C# comp); `Undesirable` has no effects | **Moral** (ladder heuristic) | at `Undesirable` (default rung) | analogue of `RoughLiving`; `Undesirable` added to the lexicon at −1 |

@@ -300,4 +300,32 @@ public class ModIssueLadderTests : SeededTest
         Assert.Equal([accepted, disliked, strictest], RungNames(issue));
         Assert.Equal(1f, PreceptLadder.DontCareRank(issue));
     }
+
+    [Fact]
+    public void OceanConnection_IsMoral_AndNeutralIsTheDefaultNone()
+    {
+        var issue = Register("MVO_Issue_OceanConnection",
+            ("MVO_Precept_OceanConnection_None", 10, 1f, true), ("MVO_Precept_OceanConnection_Weak", 20, 0f, true),
+            ("MVO_Precept_OceanConnection_Strong", 30, 0f, true));
+
+        Assert.Equal(PreceptCategory.Moral, PreceptPolicy.CategoryOf(issue));
+        Assert.Equal(
+            ["MVO_Precept_OceanConnection_None", "MVO_Precept_OceanConnection_Weak", "MVO_Precept_OceanConnection_Strong"],
+            RungNames(issue));
+        Assert.Equal(0f, PreceptLadder.DontCareRank(issue));
+    }
+
+    [Fact]
+    public void CompactQuarters_HeuristicMakesItMoral_AndNeutralIsTheDefaultUndesirable()
+    {
+        var issue = Register("MVO_Issue_CompactQuarters",
+            ("MVO_Precept_CompactQuarters_Undesirable", 10, 1f, true), ("MVO_Precept_CompactQuarters_Accepted", 20, 0f, true));
+
+        Assert.Equal(PreceptCategory.Moral, PreceptPolicy.CategoryOf(issue));
+        Assert.Equal("", PreceptPolicy.DescribeGuess(issue));
+        Assert.Equal(
+            ["MVO_Precept_CompactQuarters_Undesirable", "MVO_Precept_CompactQuarters_Accepted"],
+            RungNames(issue));
+        Assert.Equal(0f, PreceptLadder.DontCareRank(issue));
+    }
 }

@@ -7,6 +7,9 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+### Added
+- Map Vehicles – Ocean Expansion support: the ocean connection and cramped quarters precepts now affect opinion like other moral precepts.
+
 ## [1.3.13] - 2026-12-04
 
 ### Fixed
