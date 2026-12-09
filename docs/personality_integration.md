@@ -1,7 +1,9 @@
 # RimPsyche integration
 
 This document plans compatibility with [RimPsyche](https://github.com/jagerguy36/Rimpsyche) (local clone: `../otherMods/Rimpsyche`).
-It records how RimPsyche models personality, which parts of it map onto Enhanced Ideology's knobs, and how its religion and beliefs conversations work today.
+It records how RimPsyche models personality, which parts of it map onto Enhanced Ideology's knobs, how its religion and beliefs conversations work today, how it models relationships, and what its two companion mods change.
+The companion mods are [Rimpsyche - Disposition](https://github.com/jagerguy36/Rimpsyche_Disposition) and [Rimpsyche - Sexuality](https://github.com/jagerguy36/Rimpsyche_Sexuality) (local clones: `../otherMods/Rimpsyche_Disposition`, `../otherMods/Rimpsyche_Sexuality`).
+All three are 1.6 only.
 Nothing here is implemented yet.
 For the belief model the knobs refer to, see [design.md](design.md).
 
@@ -52,6 +54,111 @@ pawn.compPsyche().Evaluate(RimpsycheDatabase.ReceiveBase)           // their nam
 `compPsyche()` is an extension method that Prepatcher injects.
 `compPsyche()?.Enabled` is false for pawns without a psyche, for example inhumanized pawns.
 We need either a soft reference to their assembly (a separate compat assembly, loaded only when RimPsyche is active) or reflection.
+
+## Disposition's mechanics
+
+Core RimPsyche gives each pawn a personality and uses it in conversations and social interactions.
+Disposition makes that personality change numbers in many other vanilla systems.
+Every feature reads nodes through `compPsyche().Evaluate(formula)`, so its effects follow facet drift.
+Most features can be turned off in its settings; all are on by default.
+Paths below are relative to `../otherMods/Rimpsyche_Disposition/Source/1.6/`; most formulas are in `FormulaDB.cs`.
+
+A helper that many formulas use: `AsMult(p, m)` maps a value `p` in [−1, 1] to a multiplier in [1/m, m], with 1 at `p = 0`.
+For example, `AsMult(p, 1.5)` gives ×0.67 to ×1.5.
+
+### Mood multipliers
+
+A postfix on `Thought.MoodOffset` (`HarmonyPatches/MoodRelated/Thought_MoodOffset.cs`, `Utils/ThoughtUtil.cs`) scales every mood thought in two steps.
+
+1. **General**: all thoughts, by sign.
+   - Negative offsets × `(1 − 0.25 · Optimism) · (1 + 0.25 · Emotionality)`.
+   - Positive offsets × `(1 + 0.25 · Optimism) · (1 + 0.25 · Emotionality)`.
+   - The Optimism term that makes the effect larger is halved, so the Optimism part is ×0.75 to ×1.125.
+     The total is about ×0.56 to ×1.41.
+   - Both 0.25 constants are settings.
+     During Resilient Spirit, negative offsets are halved again.
+2. **Individual**: only for ThoughtDefs listed in a `ThoughtTagMappingDef`.
+   Each tag is a formula `MoodMultCurve(x)`, where `x` is the sum of one or two nodes.
+   With the default constant 0.6, `x = ±1` gives ×1.4 / ×0.6, and `x = ±2` gives ×1.48 / ×0.52.
+   Unlisted thoughts, including all of ours, get only the general step.
+
+The same tag formulas scale the opinion offset of tagged social thoughts (`Thought_SituationalSocial_OpinionOffset.cs`).
+Social thoughts get no general step.
+
+In "performance" mode Disposition patches `ThoughtHandler.MoodOffsetOfGroup` instead of `Thought.MoodOffset`.
+The total mood is the same, but code that reads one thought's `MoodOffset()` gets the unscaled value.
+
+The Ideology map (`Mods/Ideology/1.6/Defs/ThoughtTagMappingDefs/RP_Ideology_MappingDef.xml`) tags about 390 precept thoughts.
+The pattern: "horrible" and "abhorrent" thoughts follow Morality; "disapproved" thoughts follow closed-mindedness (−Openness).
+
+| Tag                 | `x`                                       | Count | Examples                                                                 |
+|---------------------+-------------------------------------------+-------+--------------------------------------------------------------------------|
+| `Tag_Judgemental`   | −Openness                                 | 77    | `AteMeat_Disapproved`, `AteNonMeat_Disapproved`, `AgeReversalDemanded`   |
+| `Tag_Empathy_M`     | Compassion + Morality                     | 71    | `AteHumanMeat_Abhorrent`, `ButcheredHuman_Horrible`                      |
+| `Tag_Morality`      | Morality                                  | 68    | `AdministeredDrug_Horrible`, `AdministeredHardDrug_Know_Horrible`        |
+| `Tag_Empathy_J`     | Compassion − Openness                     | 34    | `AteHumanMeat_Disapproved`, `ButcheredHuman_Know_Disapproved`            |
+| `Tag_Decency_J`     | Propriety − Openness                      | 31    | `AnyBodyPartCovered_Disapproved_Female` and the other covering thoughts  |
+| `Tag_Sympathy_J`    | −Compassion − Openness                    | 26    | `AteHumanMeat_Preferred`, `EnslavedPrisoner_Honorable`                   |
+| `Tag_Preference`    | Expectation and Openness (`Part_Pref`)    | 14    | `AteFungus_Preferred`, `AteInsectMeat_Loved`                             |
+| `Tag_Gathering`     | Sociability                               | 10    | `FunFestival`, `TerribleSkyLanterns`                                     |
+| `Tag_Openmindedness`| Openness                                  | 7     | `IdeoDiversity_Approved`, `IdeoDiversity_Exalted`                        |
+| `Tag_Charity_M` / `_J` | Morality − SelfInterest / −SelfInterest − Openness | 6 + 6 | `CharityRefused_Essential_Beggars`, `CharityFulfilled_Worthwhile_Beggars` |
+| `Tag_Worry_M` / `_J`   | Compassion and Optimism (`Part_Worry`) + Morality / − Openness | 5 + 4 | `CharityRefused_Essential_IntroWimp` |
+| `Tag_Decency_M`     | Propriety + Morality                      | 4     | `GotLovin_Horrible`, `Lovin_Know_Abhorrent`                              |
+| `Tag_Sympathy_P` / `_M` | −Compassion + `Part_Pref` / Compassion and Morality | 3 + 1 | `HumanLeatherApparel_Preferred`, `AteHumanMeat_RequiredRavenous` |
+| `Tag_Affluence`     | Expectation (`Part_Demand`)               | 1     | `IdeoRoleLost`                                                           |
+| `Tag_Decency`       | Propriety                                 | 1     | `IdeoRoleApparelRequirementNotMet`                                       |
+
+### Shame
+
+- The Ideology covering thoughts (`*_Disapproved_Male` / `_Female`) and vanilla nudity get the thought class `Thought_Situational_Shame`.
+- While such a thought is active and another pawn can see the pawn, shame rises at `ModestShameGain`.
+  This is 0 for Propriety ≤ 0.35 and grows with the fourth power of Propriety above that.
+  When no shame thought is active or the pawn is not seen, shame falls at `ModestShameLose`.
+- At full shame the pawn is overwhelmed and runs away from onlookers (`JobDriver_FleeInShame`).
+- So our nudity and covering precepts can cause a pawn to flee, but only for modest pawns.
+
+### Stat parts
+
+| Stat                              | Nodes                     | Effect                                                    |
+|-----------------------------------+---------------------------+-----------------------------------------------------------|
+| `MentalBreakThreshold`            | Tension                   | + 0.1 · Tension                                           |
+| `WorkSpeedGlobal`                 | Diligence; room organization | + from Diligence; × room factor for organized rooms     |
+| Most work speeds, yields, success chances, tend and surgery quality, food poison chance, butchery efficiency | Deliberation | Deliberate pawns work slower and make fewer mistakes |
+| `ResearchSpeed`                   | Reflectiveness            | ×                                                         |
+| `MeditationFocusGain`             | Reflectiveness            | +                                                         |
+| `NegotiationAbility`              | Tact, Confidence, SelfInterest | ×                                                    |
+| `TradePriceImprovement`           | Tact, SelfInterest        | ×                                                         |
+| `PainShockThreshold`              | Bravery, Tenacity         | +                                                         |
+| `AimingDelayFactor`, `ShootingAccuracyPawn` | Deliberation    | +                                                         |
+| `CertaintyLossFactor` (Ideology)  | Trust, Confidence, Openness | × `AsMult((Trust − (Confidence − Openness) / 2) / 2, 1.5)` |
+| `ConversionPower` (Ideology)      | Tact, Confidence, Openness, Authenticity | × `AsMult((Tact + sincerity) / 2, 1.5)`, where sincerity combines Confidence − Openness with Authenticity |
+| `SocialIdeoSpreadFrequencyFactor` (Ideology) | Talkativeness, Confidence, Openness, Passion | × `AsMult((Talkativeness + zeal) / 2, 1.5)`, where zeal combines Confidence − Openness with Passion |
+| `SuppressionPower` (Ideology)     | Aggressiveness            | + 0.1 · Aggressiveness                                    |
+| `SlaveSuppressionFallRate` (Ideology) | Tenacity              | + 0.15 · Tenacity                                         |
+| `Terror` (Ideology)               | Bravery                   | × (1 − 0.5 · Bravery)                                     |
+
+### Other features
+
+- **Sense of Progress**: skill XP, item quality, research, recruits and similar events give a mood boost, scaled by Ambition.
+  Ambitious pawns get a negative mood if they go too long without progress (`ThoughtWorker_AmbitionMood`).
+- **Experimentation**: while crafting or building, a pawn may experiment, which raises or lowers the quality (`Utils/QualityUtil.cs`).
+  A failed experiment gives "insight" and skill XP.
+- **Resilient Spirit**: when a mental break would start, the chance `0.25 · Tenacity + 0.025 · (1 + Discipline)` cancels it and gives a three-day buff instead.
+  Cooldown 60 days.
+- **Fight-or-flight**: in combat, fearful pawns can have a panic attack and flee; brave or aggressive pawns can get an adrenaline rush.
+- **Joy**: each recreation type gets a chance multiplier from personality (`JoyGiverDB/`).
+  Meditation is made available to every pawn.
+- **Drugs**: addiction chance × a Discipline-based multiplier.
+- **Prisoners and slaves**:
+  - Loyalty decides if a pawn can be recruited at all, and sets initial resistance inside the pawn kind's range.
+  - Each recruit attempt's resistance reduction × (1 − 0.25 · Loyalty).
+  - Tenacity sets initial will (Ideology), and reduces the will lost to each enslave attempt.
+  - Suppression gain is scaled by Tenacity and Bravery.
+- **Counsel** (Ideology): success chance × `(1 + 0.15 · counselor Tact) · (1 + 0.2 · listener Trust)`.
+  In performance mode the counsel mood thought is scaled too.
+
+What these mean for Enhanced Ideology is under "Companion mods".
 
 ## Traits already accounted for
 
@@ -134,7 +241,7 @@ Precept Affinity is in addition to precepts implied by meme affinity
 | Talkativeness   | outspoken / taciturn        | fill from above | —                                      |               |                  | Assertiveness +.40, Sociability +.25, Enthusiasm +.15, Insecurity −.15                                                    |
 | Sociability     | friendly / reserved         | fill from above | Recluse                                |               |                  | Sociability +.50, Cooperation +.20, Enthusiasm +.15, Insecurity −.15                                                      |
 | Tact            | diplomatic / brash          | fill from above | Abrasive                               |               |                  | Cooperation +.35, Compassion +.20, Humbleness +.20, Volatility −.15                                                       |
-| Openness        | open-minded / traditional   | fill from above | BodyPurist, Transhumanist              | transhumanist              |                  | Curiosity +.35, Orderliness −.20, Intellect +.15, Integrity −.15, Cooperation +.10                                        |
+| Openness        | open-minded / traditional   | fill from above | BodyPurist, Transhumanist              | transhumanist |                  | Curiosity +.35, Orderliness −.20, Intellect +.15, Integrity −.15, Cooperation +.10                                        |
 | Confidence      | confident / insecure        | fill from above | —                                      |               |                  | Insecurity −.50, Assertiveness +.40, Pessimism −.10                                                                       |
 | Inquisitiveness | inquisitive / indifferent   | fill from above | —                                      |               |                  | Curiosity +.50, Intellect +.20, Enthusiasm +.15, Sociability +.10                                                         |
 | Propriety       | modest / uninhibited        | fill from above | Nudist                                 |               |                  | Orderliness +.25, Curiosity −.20, Humbleness +.20, Integrity +.15, Insecurity +.15                                        |
@@ -220,11 +327,105 @@ With C = 0 the saddle function reduces to `x * y` before boosting, so alignment 
 
 | Hook                                              | Use                                                                                                                         |
 |---------------------------------------------------+-----------------------------------------------------------------------------------------------------------------------------|
-| Prefix on `Topic.GetScore` for `religion` / `beliefs` | Replace the personality attitude with an ideological one, for example certainty or stance distance between the two pawns. Alignment then reflects real agreement. Remember `TopicOpinionCache`: an ideology-derived value must bypass it or be invalidated when stances change. |
+| Prefix on `Topic.GetScore` for `religion` / `beliefs` | Replace the personality attitude with an ideological one, for example certainty or stance distance between the two pawns. Alignment then reflects real agreement. Remember `TopicOpinionCache`: an ideology-derived value must bypass it or be invalidated when stances change. Since late 2026 the method also has `out initiatorAttitude, out recipientAttitude`; a skipping prefix must set all three outs. |
 | XML patch on the topic's `weights` or `controversiality` | Cheap retuning without code.                                                                                                |
 | XML patch to add a `result` (`ConvoResultBase`) subclass | Turn a religion talk into a small belief event: move stances or certainty from the alignment and opinion offsets. No Harmony needed. |
 | Postfix on `InteractionHook`                     | Same data as `result`, but for all topics. Useful to react to non-religion topics too, for example a "beliefs" talk that touches an issue. |
 | Prefix on `CompPsyche.AffectPawn`                | Suppress or redirect facet drift for religion topics, if we decide that ideology talk should move stances instead of personality. |
+
+Sexuality's `LearnOrientation` (`Source/1.6/ConvoResult/LearnOrientation.cs`, attached by `RPS_InterestDomainPatch.xml`) is a working example of the `result` hook.
+
+## Relationships
+
+RimPsyche has three separate things that act on relationships.
+Only the first one is a stored relationship value.
+
+### Romantic bond
+
+- Each pawn stores `Pawn_SexualityTracker.relationship`, a `Dictionary<int, float>` keyed by the other pawn's `thingIDNumber`, with values in [0, 1].
+  The value is one-way: A's value for B and B's value for A are separate.
+- The field and its read methods are in core, but every writer is in the Sexuality module.
+  Without Sexuality the dictionary stays empty, and every read returns 0.
+- Writers (Sexuality):
+  - Each completed lovin adds 0.01 for both pawns (`JobDriver_Lovin_MakeNewToils_Patch`).
+    The RJW, Intimacy and Romance on the Rim compat assemblies add the same kind of increment for their own lovin events.
+  - A romance attempt adds 0. This only creates the key: a key means "has found this pawn attractive at least once".
+  - A breakup lowers both values to at most 0.05 (`ClampRelationshipWith`).
+- The ceiling is 0.1, or 1 if the pair has a lover, fiancé or spouse relation (`SexualityHelper.LoverDefHash`).
+  A casual partner stays at or below 0.1; a couple reaches 1 after about 100 lovins.
+- The value does not decay.
+- Readers:
+  - Core conversation (`InteractionWorker_StartConversation.Interacted`).
+    The bond raises the interest factor through `min(opinion + bond, 1)`, adds `0.5 · bond` to each side's score in a positive talk, and adds `0.5 · bond` to each side's receptiveness in a negative talk.
+    So partners have more pleasant talks, and when they disagree they more often get a "good argument" than a bad talk.
+  - Attraction (`GetAdjustedAttraction`): if the key exists, attraction to that pawn is at least `minRelAttraction` (0.7 by default), multiplied by `1 + 0.25 · bond`.
+- Access: `pawn.compPsyche().Sexuality.GetRelationshipWith(other)`.
+
+### Opinion from conversations
+
+- Each conversation with a non-zero result gives each side a `Rimpsyche_ConversationOpinion` memory (`Thought_MemoryPostDefined`), with opinion offset = score × length factor, about −10 to +20 per talk.
+- The memory lasts `40 + |offset|` days.
+  A pawn keeps at most 10 per other pawn; when full, a new memory replaces the weakest ones only if it is stronger (`Rimpsyche_Utility.GainCoversationMemoryFast`).
+- These are ordinary social memories, so they go into `OpinionOf`.
+
+### Vanilla social formulas it replaces
+
+- `NegativeInteractionUtility.NegativeInteractionChanceFactor`: a transpiler removes the vanilla `CompatibilityWith` term.
+  A postfix multiplies in `InitIntentFactor` (Aggressiveness, Compassion, Tension, Competitiveness, Sociability), an age-gap term, the initiator's Tact, the recipient's Tension, Stability and Confidence, and a Playfulness mismatch.
+  Insults and slights now follow personality, not compatibility.
+- `Pawn_InteractionsTracker.SocialFightChance`: multiplied by `SocialFightChanceMultiplier` (Aggressiveness, Emotionality, Compassion), clamped to 1.
+- Interaction interval: multiplied by `1 − 0.7 · Sociability`, so sociable pawns interact more often.
+- If opinion is below −25, the initiator can give up on a conversation, and the recipient can brush it off (`Rimpsyche_ConvoIgnored` memory).
+- `Pawn_RelationsTracker.CompatibilityWith` itself is not patched.
+
+### What this means for us
+
+- The relational band of the certainty setpoint reads `OpinionOf` for co-religionists (`OpinionCache`).
+  RimPsyche conversation memories become a large part of that opinion, so every talk, on any topic, moves relational certainty.
+  That matches what the band means ("how do I feel about my co-religionists").
+  But if we also add a `result` to the religion and beliefs topics, those talks reach certainty twice: through opinion and through the result.
+- Our debate selection weight uses `CompatibilityWith` (`InteractionWorker_IdeologicalDebatePrecept.cs:113`, `InteractionWorker_IdeologicalDebateMeme.cs:75`).
+  RimPsyche removed compatibility from negative interactions, so under RimPsyche our debate is the only social choice that still uses it.
+  When RimPsyche is active, replace it with the K4 personality term.
+- Debate fights use vanilla `SocialFightChance` (`DebateFights.cs`), so RimPsyche's multiplier already applies.
+  K6 must not add Aggressiveness, Emotionality or Compassion again.
+- The romantic bond does not conflict with anything of ours.
+  It is a possible input: a strong bond could increase the pull between partners in a debate or as onlookers (per-pair K2 and K8), or lower the chance that a debate between partners becomes a fight.
+  The read returns 0 without Sexuality, so it needs no separate check for that module.
+
+## Companion mods
+
+### Disposition
+The mechanics are described in "Disposition's mechanics".
+Several of its changes act on stats and values that we already read, so the personality effect is applied before our knobs see the value.
+If a knob reads the same nodes again, those nodes count twice.
+
+| What Disposition changes                                                                                                                                                                                                   | Nodes                                        | Where we read it                                                                                                                             | Knob that would count it twice |
+|----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|----------------------------------------------|----------------------------------------------------------------------------------------------------------------------------------------------|--------------------------------|
+| `CertaintyLossFactor` × `AsMult((Trust − (Confidence − Openness) / 2) / 2, 1.5)` (`PsycheCertaintyLossStatPart`)                                                                                                           | Trust (+), Confidence (−), Openness (+)      | `CertaintyLoss.Factor`: crisis threshold, conversion hazard, stance drain, debate pull, dig-in, books                                        | K2, K5, K7, K10, K11           |
+| `ConversionPower` × mult from Tact and "sincerity" (Confidence, Openness, Authenticity) (`PsycheConversionPowerStatPart`)                                                                                                  | Tact, Confidence, Openness, Authenticity     | `ConvictionMath.PullStance`, debate roll, convert and reassure tooltips                                                                      | K3                             |
+| `SocialIdeoSpreadFrequencyFactor` × mult from Talkativeness and "zeal" (Confidence, Openness, Passion) (`PsycheIdeoSpreadStatPart`)                                                                                        | Talkativeness, Confidence, Openness, Passion | Debate selection weight                                                                                                                      | K4                             |
+| `Thought.MoodOffset` postfix: negative offsets × f(Optimism, Emotionality), positive offsets × g(Optimism, Emotionality), then a per-thought tag formula for about 390 Ideology ThoughtDefs (`RP_Ideology_MappingDef.xml`) | Optimism, Emotionality, plus the tag's nodes | `MoodletConvictionDelta` (`GameComponent_EnhancedIdeology.cs:81`), `MemoryThoughts_TryGainMemory`, `IdeoTrackerData`, `RelicConviction`      | K9                             |
+| Social memory `OpinionOffset` × tag formula, tagged thoughts only                                                                                                                                                          | Tag's nodes                                  | Our own opinion thoughts are not tagged, so they do not change. Tagged vanilla thoughts go into `OpinionOf` and so into the relational band. | —                              |
+| `SocialCardUtility.DrawPawnCertainty` transpiler adds a psyche line to the certainty tooltip                                                                                                                               | —                                            | Our prefix skips the original method, so their line never shows.                                                                             | —                              |
+| Counsel chance (Tact, Trust); slave will, suppression and terror stat parts                                                                                                                                                | —                                            | Not used                                                                                                                                     | —                              |
+
+Notes:
+
+- The `Thought.MoodOffset` postfix is only active in the default "precision" thought mode.
+  In "performance" mode Disposition patches `ThoughtHandler.MoodOffsetOfGroup` instead, and our per-thought `MoodOffset()` reads get the unscaled value.
+  So K9 counts Optimism and Emotionality twice in one mode and once in the other.
+- `CertaintyLoss.InnateFactor` rebuilds the trait and gene part of `CertaintyLossFactor` and treats everything else as non-innate.
+  Disposition's psyche multiplier is therefore treated as non-innate, so `InnatePull` (factor / innate²) slows the walk toward trait stance targets for a shaky personality and speeds it up for a firm one.
+  Personality is innate, so under Disposition `InnateFactor` should include the psyche multiplier.
+- Recommendation: when Disposition is active, leave our stat reads unchanged and remove from each knob the nodes that Disposition already applies through that stat.
+
+### Sexuality
+
+- It has no Ideology code: it does not reference precepts, ideos or certainty.
+- It patches romance chance (preference workers, including one that compares personalities), lovin, marriage proposal weight and acceptance (Loyalty, Passion, Confidence, Sociability), breakup weight (Loyalty), Word of Love targets and orientation assignment.
+  We do not patch any of these.
+- What matters for us is only that it writes the romantic bond (see "Romantic bond").
 
 ## Open questions
 
@@ -232,3 +433,5 @@ With C = 0 the saddle function reduces to `x * y` before boosting, so alignment 
 - Should their religion talks replace our debate's random selection weight, or should both stay, with ours limited to explicit arguments?
 - Optimism: keep the current one-sided NaturalMood behaviour in K1, or let optimists gain conviction?
 - For each conflict in the trait table, does the node or the meme affinity win?
+- Should the romantic bond feed into debates between partners, and if so, through pull (K2, K8) or through fight chance?
+- Under Disposition, should `CertaintyLoss.InnateFactor` include the psyche multiplier?

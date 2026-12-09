@@ -217,6 +217,9 @@ internal static partial class PreceptPolicy
         // Cybranian - Weapon Proficiency: stronger versions of one stance. No rung opposes it, and an outsider does
         // not object to it.
         "WeaponProficiency",
+        // Cybranian - Ideology Heroes: each precept is one named figure of the faith, like a relic or ritual.
+        // A faith holds many at once, so the rungs are not a ladder.
+        "Heroes",
         // Not locally installed — safe PositiveOnly default pending ladder verification.
         "VRE_AndroidsIssue",
     ];

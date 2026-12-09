@@ -7,6 +7,9 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+### Fixed
+- Cybranian - Ideology Heroes no longer logs an "unclassified multi-rung issue" error at startup.
+
 ## [1.3.14] - 2026-12-07
 
 ### Added
