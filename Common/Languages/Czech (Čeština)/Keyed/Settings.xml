@@ -23,6 +23,14 @@
   <EnhancedIdeology.ConversionPace.Tip>Jak rychle pawni sami opouštějí nevyhovující víru, relativně k výchozí hodnotě. Vyšší = spontánní konverze jsou pravděpodobnější.</EnhancedIdeology.ConversionPace.Tip>
   <EnhancedIdeology.ConversionCertaintyKnock>Ztráta jistoty při pokusu o konverzi: {0}</EnhancedIdeology.ConversionCertaintyKnock>
   <EnhancedIdeology.ConversionCertaintyKnock.Tip>Když morální průvodce vyhraje konverzní debatu, ale pawn se okamžitě nepřevede, jeho jistota se vynásobí touto hodnotou. 1× = pawn s 80% jistotou zůstane na 80 %; 0,8× = pawn s 80% jistotou klesne na 64 %. Nižší = pokusy o konverzi jsou účinnější.</EnhancedIdeology.ConversionCertaintyKnock.Tip>
+  <EnhancedIdeology.ConversionReach>Dosah konverze</EnhancedIdeology.ConversionReach>
+  <EnhancedIdeology.ConversionReach.Tip>Ke kterým ideobožstvím může pawn sám přejít nebo se k nim obrátit v krizi víry.</EnhancedIdeology.ConversionReach.Tip>
+  <EnhancedIdeology.ConversionReach.Global>Globální</EnhancedIdeology.ConversionReach.Global>
+  <EnhancedIdeology.ConversionReach.Global.Tip>Každé ideobožství na světě je možným cílem.</EnhancedIdeology.ConversionReach.Global.Tip>
+  <EnhancedIdeology.ConversionReach.Exposure>Kontakt</EnhancedIdeology.ConversionReach.Exposure>
+  <EnhancedIdeology.ConversionReach.Exposure.Tip>Ideobožství je možným cílem, pokud s ním kolonie měla v uplynulém roce dost kontaktu: přispívají návštěvníci, obchodníci a hosté, návštěvy karavan, úkoly i rádiové hovory. Spojenecké frakce a osoby na mapě, které nejsou nepřátelské, se počítají vždy.</EnhancedIdeology.ConversionReach.Exposure.Tip>
+  <EnhancedIdeology.ConversionReach.Local>Pouze místní</EnhancedIdeology.ConversionReach.Local>
+  <EnhancedIdeology.ConversionReach.Local.Tip>Ideobožství je možným cílem jen tehdy, když ho vyznává osoba, která není nepřátelská, na stejné mapě nebo ve stejné karavaně.</EnhancedIdeology.ConversionReach.Local.Tip>
   <EnhancedIdeology.ConvictionDecayRate>Rozpad přesvědčení: {0}/quadrum</EnhancedIdeology.ConvictionDecayRate>
   <EnhancedIdeology.ConvictionDecayRate.Tip>O kolik síla přesvědčení zásad klesá za quadrum. Zásady spojené s rysem se místo toho posouvají k postoji daného rysu. Pozn.: 100% přesvědčení odpovídá průměru zásad 20, maximum je 50. Vyšší = silnější potřeba posilovat přesvědčení.</EnhancedIdeology.ConvictionDecayRate.Tip>
   <EnhancedIdeology.PreceptOppositionScale>Odpor k opačnému postoji: {0}</EnhancedIdeology.PreceptOppositionScale>

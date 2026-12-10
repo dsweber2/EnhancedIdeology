@@ -23,6 +23,14 @@
   <EnhancedIdeology.ConversionPace.Tip>Quanto velocemente i pedoni abbandonano da soli una fede poco adatta, rispetto all'impostazione predefinita. Più alto = le conversioni spontanee sono più probabili.</EnhancedIdeology.ConversionPace.Tip>
   <EnhancedIdeology.ConversionCertaintyKnock>Perdita di certezza per tentativo di conversione: {0}</EnhancedIdeology.ConversionCertaintyKnock>
   <EnhancedIdeology.ConversionCertaintyKnock.Tip>Quando una guida morale vince un dibattito di conversione ma non converte immediatamente il pedone, la sua certezza viene moltiplicata per questo valore. 1x = un pedone all'80% di certezza rimane all'80%; 0,8x = scende al 64%. Più basso = i tentativi di conversione sono più incisivi.</EnhancedIdeology.ConversionCertaintyKnock.Tip>
+  <EnhancedIdeology.ConversionReach>Portata della conversione</EnhancedIdeology.ConversionReach>
+  <EnhancedIdeology.ConversionReach.Tip>Le ideoligioni verso cui un pedone può spostarsi da solo, o a cui rivolgersi in una crisi di fede.</EnhancedIdeology.ConversionReach.Tip>
+  <EnhancedIdeology.ConversionReach.Global>Globale</EnhancedIdeology.ConversionReach.Global>
+  <EnhancedIdeology.ConversionReach.Global.Tip>Ogni ideoligione del mondo è un possibile obiettivo.</EnhancedIdeology.ConversionReach.Global.Tip>
+  <EnhancedIdeology.ConversionReach.Exposure>Esposizione</EnhancedIdeology.ConversionReach.Exposure>
+  <EnhancedIdeology.ConversionReach.Exposure.Tip>Un'ideoligione è un possibile obiettivo se la colonia ha avuto abbastanza contatti con essa nell'ultimo anno: visitatori, mercanti e ospiti, visite in carovana, missioni e chiamate radio contribuiscono tutti. Le fazioni alleate e le persone non ostili sulla mappa contano sempre.</EnhancedIdeology.ConversionReach.Exposure.Tip>
+  <EnhancedIdeology.ConversionReach.Local>Solo locale</EnhancedIdeology.ConversionReach.Local>
+  <EnhancedIdeology.ConversionReach.Local.Tip>Un'ideoligione è un possibile obiettivo solo se la segue una persona non ostile sulla stessa mappa o nella stessa carovana.</EnhancedIdeology.ConversionReach.Local.Tip>
   <EnhancedIdeology.ConvictionDecayRate>Decadimento della convinzione: {0}/quadro</EnhancedIdeology.ConvictionDecayRate>
   <EnhancedIdeology.ConvictionDecayRate.Tip>Quanta forza di convinzione perdono i precetti per quadro. I precetti legati a un tratto tendono invece verso la posizione del tratto. Nota: 100% di convinzione corrisponde a una media di precetto di 20, massimo 50. Più alto = maggiore necessità di rafforzare le credenze.</EnhancedIdeology.ConvictionDecayRate.Tip>
   <EnhancedIdeology.PreceptOppositionScale>Opposizione alla posizione contraria: {0}</EnhancedIdeology.PreceptOppositionScale>

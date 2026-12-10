@@ -111,6 +111,14 @@
 | `EnhancedIdeology.ConversionPace.Tip` | How quickly pawns abandon a poorly-fitting faith on their own, relative to default. Higher = spontaneous conversions are more likely. | Насколько быстро персонажи самостоятельно отказываются от плохо подходящей веры относительно стандарта. Выше = спонтанные обращения более вероятны. |
 | `EnhancedIdeology.ConversionCertaintyKnock` | Conversion attempt Certainty loss: {0} | Потеря уверенности при попытке обращения: {0} |
 | `EnhancedIdeology.ConversionCertaintyKnock.Tip` | When a moral guide wins a conversion debate but doesn't immediately flip the pawn, their certainty is multiplied by this. 1x = an 80%-certain pawn stays at 80%; 0.8x = an 80%-certain pawn drops to 64%. Lower = conversion attempts more impactful. | Когда моральный наставник побеждает в споре об обращении, но не переворачивает персонажа немедленно, его уверенность умножается на это значение. 1x = персонаж с 80% уверенностью остаётся на 80%; 0.8x = персонаж с 80% падает до 64%. Ниже = попытки обращения более действенны. |
+| `EnhancedIdeology.ConversionReach` | Conversion reach | Охват обращения |
+| `EnhancedIdeology.ConversionReach.Tip` | Which ideoligions a pawn can drift into on their own, or turn to in a crisis of faith. | В какие идеолигии персонаж может перейти сам или к каким обратиться во время кризиса веры. |
+| `EnhancedIdeology.ConversionReach.Global` | Global | Глобально |
+| `EnhancedIdeology.ConversionReach.Global.Tip` | Every ideoligion in the world is a possible target. | Любая идеолигия в мире — возможная цель. |
+| `EnhancedIdeology.ConversionReach.Exposure` | Exposure | Контакт |
+| `EnhancedIdeology.ConversionReach.Exposure.Tip` | An ideoligion is a possible target if the colony has had enough contact in the past year: visitors, traders and guests, caravan visits, quests, and comms calls all contribute. Allied factions and map non-hostile pawns always count. | Идеолигия — возможная цель, если у колонии был с ней достаточный контакт за последний год: посетители, торговцы и гости, визиты караванов, задания и радиопереговоры — всё это учитывается. Союзные фракции и невраждебные персонажи на карте учитываются всегда. |
+| `EnhancedIdeology.ConversionReach.Local` | Local only | Только локально |
+| `EnhancedIdeology.ConversionReach.Local.Tip` | An ideoligion is a possible target only if held by a non-hostile pawn on the same map or caravan. | Идеолигия — возможная цель, только если её придерживается невраждебный персонаж на той же карте или в том же караване. |
 | `EnhancedIdeology.ConvictionDecayRate` | Conviction decay: {0}/quadrum | Угасание убеждённости: {0}/квартал |
 | `EnhancedIdeology.ConvictionDecayRate.Tip` | How much conviction strength precepts lose per quadrum. Precepts linked to a trait drift toward the trait's stance instead. Note that 100% conviction is at a precept average of 20, max is 50. Higher = stronger need for reinforcing beliefs. | Насколько ослабевает убеждённость в принципах за квартал. Принципы, связанные с чертой характера, вместо этого смещаются к позиции этой черты. Заметьте: 100% убеждённость соответствует среднему значению принципа 20, максимум — 50. Выше = сильнее нужда в подкреплении убеждений. |
 | `EnhancedIdeology.PreceptOppositionScale` | Opposite-stance opposition: {0} | Противостояние противоположным позициям: {0} |
@@ -155,6 +163,8 @@
 | `EnhancedIdeology.PawnOptionToolTip.FromMemesAndPrecepts` | From memes and precepts: {0} | От черт и принципов: {0} |
 | `EnhancedIdeology.PawnOptionToolTip.FromPersonalBeliefs` | From personal beliefs: {0} | От личных убеждений: {0} |
 | `EnhancedIdeology.PawnOptionToolTip.FromInterpersonalRelationships` | From interpersonal relationships: {0} | От межличностных отношений: {0} |
+| `EnhancedIdeology.Unreachable.NoContact` | Too little contact with this ideoligion in the past year to convert to it (contact {0}, needs more than {1}). | Слишком мало контакта с этой идеолигией за последний год, чтобы перейти в неё (контакт {0}, нужно больше {1}). |
+| `EnhancedIdeology.Unreachable.NotLocal` | Nobody nearby holds this ideoligion, so it is not a conversion target. | Никто поблизости не придерживается этой идеолигии, поэтому она не цель обращения. |
 
 ## Keyed/TabSocial.xml
 

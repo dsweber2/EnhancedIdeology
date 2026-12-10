@@ -19,4 +19,6 @@
   <EnhancedIdeology.PawnOptionToolTip.FromMemesAndPrecepts>가르침과 규율에서: {0}</EnhancedIdeology.PawnOptionToolTip.FromMemesAndPrecepts>
   <EnhancedIdeology.PawnOptionToolTip.FromPersonalBeliefs>개인 신념에서: {0}</EnhancedIdeology.PawnOptionToolTip.FromPersonalBeliefs>
   <EnhancedIdeology.PawnOptionToolTip.FromInterpersonalRelationships>대인 관계에서: {0}</EnhancedIdeology.PawnOptionToolTip.FromInterpersonalRelationships>
+  <EnhancedIdeology.Unreachable.NoContact>지난 1년간 이 사상과의 접촉이 너무 적어 개종할 수 없습니다 (접촉 {0}, {1} 초과 필요).</EnhancedIdeology.Unreachable.NoContact>
+  <EnhancedIdeology.Unreachable.NotLocal>근처에 이 사상을 따르는 사람이 없어 교화 대상이 아닙니다.</EnhancedIdeology.Unreachable.NotLocal>
 </LanguageData>

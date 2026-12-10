@@ -23,6 +23,14 @@
   <EnhancedIdeology.ConversionPace.Tip>Jak szybko piony same porzucają słabo pasującą wiarę, względem wartości domyślnej. Wyższe = spontaniczne nawrócenia są częstsze.</EnhancedIdeology.ConversionPace.Tip>
   <EnhancedIdeology.ConversionCertaintyKnock>Utrata pewności przy próbie nawrócenia: {0}</EnhancedIdeology.ConversionCertaintyKnock>
   <EnhancedIdeology.ConversionCertaintyKnock.Tip>Gdy przewodnik moralny wygra debatę nawrócenia, ale pion natychmiast nie zmienia wiary, jego pewność jest mnożona przez tę wartość. 1x = pion o 80% pewności pozostaje na 80%; 0,8x = spada do 64%. Niższe = próby nawrócenia mają większy efekt.</EnhancedIdeology.ConversionCertaintyKnock.Tip>
+  <EnhancedIdeology.ConversionReach>Zasięg nawrócenia</EnhancedIdeology.ConversionReach>
+  <EnhancedIdeology.ConversionReach.Tip>Na które ideologie pion może sam przejść lub zwrócić się ku nim w kryzysie wiary.</EnhancedIdeology.ConversionReach.Tip>
+  <EnhancedIdeology.ConversionReach.Global>Globalny</EnhancedIdeology.ConversionReach.Global>
+  <EnhancedIdeology.ConversionReach.Global.Tip>Każda ideologia na świecie jest możliwym celem.</EnhancedIdeology.ConversionReach.Global.Tip>
+  <EnhancedIdeology.ConversionReach.Exposure>Kontakt</EnhancedIdeology.ConversionReach.Exposure>
+  <EnhancedIdeology.ConversionReach.Exposure.Tip>Ideologia jest możliwym celem, jeśli kolonia miała z nią wystarczająco dużo kontaktu w ciągu ostatniego roku: odwiedzający, handlarze i goście, wizyty karawan, zadania i rozmowy radiowe — wszystko się liczy. Sojusznicze frakcje i niewrogie osoby na mapie liczą się zawsze.</EnhancedIdeology.ConversionReach.Exposure.Tip>
+  <EnhancedIdeology.ConversionReach.Local>Tylko lokalnie</EnhancedIdeology.ConversionReach.Local>
+  <EnhancedIdeology.ConversionReach.Local.Tip>Ideologia jest możliwym celem tylko wtedy, gdy wyznaje ją niewroga osoba na tej samej mapie lub w tej samej karawanie.</EnhancedIdeology.ConversionReach.Local.Tip>
   <EnhancedIdeology.ConvictionDecayRate>Zanik przekonań: {0}/kwartał</EnhancedIdeology.ConvictionDecayRate>
   <EnhancedIdeology.ConvictionDecayRate.Tip>O ile zmniejsza się siła przekonań zasad na kwartał. Zasady powiązane z cechą dryfują zamiast tego ku stanowisku tej cechy. 100% przekonań odpowiada średniej zasady wynoszącej 20, maksimum to 50. Wyższe = większa potrzeba umacniania wiary.</EnhancedIdeology.ConvictionDecayRate.Tip>
   <EnhancedIdeology.PreceptOppositionScale>Sprzeciw wobec przeciwnej postawy: {0}</EnhancedIdeology.PreceptOppositionScale>

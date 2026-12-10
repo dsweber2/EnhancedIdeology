@@ -23,6 +23,14 @@
   <EnhancedIdeology.ConversionPace.Tip>Karakterlerin uymayan bir inancı kendi kendine ne kadar hızlı terk ettiği, varsayılana göre. Yüksek değer = kendiliğinden ihtidâlar daha olası.</EnhancedIdeology.ConversionPace.Tip>
   <EnhancedIdeology.ConversionCertaintyKnock>İhtidâ girişiminde iman kaybı: {0}</EnhancedIdeology.ConversionCertaintyKnock>
   <EnhancedIdeology.ConversionCertaintyKnock.Tip>Ahlak rehberi bir ihtidâ tartışmasını kazandığında ama karakteri hemen döndüremediğinde, karakterin imanı bununla çarpılır. 1x = %80 imanlı karakter %80'de kalır; 0.8x = %80 imanlı karakter %64'e düşer. Düşük değer = ihtidâ girişimleri daha etkili.</EnhancedIdeology.ConversionCertaintyKnock.Tip>
+  <EnhancedIdeology.ConversionReach>İhtidâ menzili</EnhancedIdeology.ConversionReach>
+  <EnhancedIdeology.ConversionReach.Tip>Bir karakterin kendiliğinden geçebileceği ya da iman krizinde yöneleceği ideodinler.</EnhancedIdeology.ConversionReach.Tip>
+  <EnhancedIdeology.ConversionReach.Global>Küresel</EnhancedIdeology.ConversionReach.Global>
+  <EnhancedIdeology.ConversionReach.Global.Tip>Dünyadaki her ideodin olası bir hedeftir.</EnhancedIdeology.ConversionReach.Global.Tip>
+  <EnhancedIdeology.ConversionReach.Exposure>Temas</EnhancedIdeology.ConversionReach.Exposure>
+  <EnhancedIdeology.ConversionReach.Exposure.Tip>Koloni geçen yıl bir ideodinle yeterince temas ettiyse o ideodin olası bir hedeftir: ziyaretçiler, tüccarlar ve misafirler, kervan ziyaretleri, görevler ve telsiz görüşmeleri katkıda bulunur. Müttefik fraksiyonlar ve haritadaki düşman olmayan kişiler her zaman sayılır.</EnhancedIdeology.ConversionReach.Exposure.Tip>
+  <EnhancedIdeology.ConversionReach.Local>Yalnızca yerel</EnhancedIdeology.ConversionReach.Local>
+  <EnhancedIdeology.ConversionReach.Local.Tip>Bir ideodin, yalnızca aynı haritada veya kervanda düşman olmayan bir kişi ona bağlıysa olası bir hedeftir.</EnhancedIdeology.ConversionReach.Local.Tip>
   <EnhancedIdeology.ConvictionDecayRate>İnanç bozunması: {0}/çeyrek</EnhancedIdeology.ConvictionDecayRate>
   <EnhancedIdeology.ConvictionDecayRate.Tip>Öğretilerin her çeyrekte ne kadar inanç gücü kaybedeceği. Bir kişisel özelliğe bağlı öğretiler bunun yerine o özelliğin tutumuna doğru kayar. %100 inancın öğreti ortalaması 20 olduğunu, maksimumun 50 olduğunu unutmayın. Yüksek değer = inançları pekiştirme ihtiyacı daha güçlü.</EnhancedIdeology.ConvictionDecayRate.Tip>
   <EnhancedIdeology.PreceptOppositionScale>Karşıt tutum muhalefeti: {0}</EnhancedIdeology.PreceptOppositionScale>

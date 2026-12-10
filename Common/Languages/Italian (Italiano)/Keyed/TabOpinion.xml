@@ -19,4 +19,6 @@
   <EnhancedIdeology.PawnOptionToolTip.FromMemesAndPrecepts>Da meme e precetti: {0}</EnhancedIdeology.PawnOptionToolTip.FromMemesAndPrecepts>
   <EnhancedIdeology.PawnOptionToolTip.FromPersonalBeliefs>Da credenze personali: {0}</EnhancedIdeology.PawnOptionToolTip.FromPersonalBeliefs>
   <EnhancedIdeology.PawnOptionToolTip.FromInterpersonalRelationships>Da relazioni interpersonali: {0}</EnhancedIdeology.PawnOptionToolTip.FromInterpersonalRelationships>
+  <EnhancedIdeology.Unreachable.NoContact>Troppo pochi contatti con questa ideoligione nell'ultimo anno per convertirsi (contatto {0}, serve più di {1}).</EnhancedIdeology.Unreachable.NoContact>
+  <EnhancedIdeology.Unreachable.NotLocal>Nessuno nelle vicinanze segue questa ideoligione, quindi non è un obiettivo di conversione.</EnhancedIdeology.Unreachable.NotLocal>
 </LanguageData>

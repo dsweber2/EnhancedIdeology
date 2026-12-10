@@ -23,6 +23,14 @@
   <EnhancedIdeology.ConversionPace.Tip>棋子自发放弃不适合信仰的速度（相对于默认值）。越高则自发转化越容易发生。</EnhancedIdeology.ConversionPace.Tip>
   <EnhancedIdeology.ConversionCertaintyKnock>教化尝试认可度损失：{0}</EnhancedIdeology.ConversionCertaintyKnock>
   <EnhancedIdeology.ConversionCertaintyKnock.Tip>道德向导赢得教化辩论但未立即转化棋子时，对方认可度乘以此系数。1倍=认可度80%的棋子保持80%；0.8倍=认可度80%的棋子降至64%。越低则教化尝试影响越大。</EnhancedIdeology.ConversionCertaintyKnock.Tip>
+  <EnhancedIdeology.ConversionReach>教化范围</EnhancedIdeology.ConversionReach>
+  <EnhancedIdeology.ConversionReach.Tip>角色可自行转向、或在信仰危机中投向哪些文化。</EnhancedIdeology.ConversionReach.Tip>
+  <EnhancedIdeology.ConversionReach.Global>全局</EnhancedIdeology.ConversionReach.Global>
+  <EnhancedIdeology.ConversionReach.Global.Tip>世界上的任何文化都是可能的目标。</EnhancedIdeology.ConversionReach.Global.Tip>
+  <EnhancedIdeology.ConversionReach.Exposure>接触</EnhancedIdeology.ConversionReach.Exposure>
+  <EnhancedIdeology.ConversionReach.Exposure.Tip>若殖民地在过去一年中与某文化有足够接触，该文化即为可能的目标：访客、商人与客人、远行队拜访、任务以及通讯台通话都会累计。盟友派系以及地图上的非敌对人员始终计入。</EnhancedIdeology.ConversionReach.Exposure.Tip>
+  <EnhancedIdeology.ConversionReach.Local>仅限本地</EnhancedIdeology.ConversionReach.Local>
+  <EnhancedIdeology.ConversionReach.Local.Tip>仅当同一地图或同一远行队中有非敌对人员信奉某文化时，该文化才是可能的目标。</EnhancedIdeology.ConversionReach.Local.Tip>
   <EnhancedIdeology.ConvictionDecayRate>信念衰减：{0}/象</EnhancedIdeology.ConvictionDecayRate>
   <EnhancedIdeology.ConvictionDecayRate.Tip>戒律每象损失的信念强度。与特性相关的戒律则会向该特性的立场漂移。注意：100%信念对应戒律平均值20，上限为50。越高则越需要强化信仰。</EnhancedIdeology.ConvictionDecayRate.Tip>
   <EnhancedIdeology.PreceptOppositionScale>对立立场反对度：{0}</EnhancedIdeology.PreceptOppositionScale>

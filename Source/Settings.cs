@@ -34,6 +34,10 @@ public class Settings : ModSettings
     private IdeoChangeNotificationMode _ideoChangeNotification = IdeoChangeNotificationMode.Letter;
     public IdeoChangeNotificationMode IdeoChangeNotification => _ideoChangeNotification;
 
+    // Which ideoligions a pawn can drift into without a preacher present.
+    private ConversionReachMode _conversionReachMode = ConversionReachMode.Exposure;
+    public ConversionReachMode ConversionReachMode => _conversionReachMode;
+
     // How fast certainty relaxes toward its setpoint each day (dc/dt = k * (target - c)).
     private float _certaintyDriftRate = DefaultCertaintyDriftRate;
     public float CertaintyDriftRate => _certaintyDriftRate;
@@ -112,6 +116,7 @@ public class Settings : ModSettings
         Scribe_Values.Look(ref _debugInteractionWorkers, "debugInteractionWorkers", false);
         Scribe_Values.Look(ref _showOpinionTab, "showOpinionTab", true);
         Scribe_Values.Look(ref _ideoChangeNotification, "ideoChangeNotification", IdeoChangeNotificationMode.Letter);
+        Scribe_Values.Look(ref _conversionReachMode, "conversionReachMode", ConversionReachMode.Exposure);
         Scribe_Values.Look(ref _certaintyDriftRate, "certaintyDriftRate", DefaultCertaintyDriftRate);
         Scribe_Values.Look(ref _relationalMaxRange, "relationalMaxRange", DefaultRelationalMaxRange);
         Scribe_Values.Look(ref _practiceMaxRange, "practiceMaxRange", DefaultPracticeMaxRange);
@@ -149,6 +154,17 @@ public class Settings : ModSettings
         SubHeader(listingStandard, "EnhancedIdeology.SubSection.Conversion");
         MultiplierSlider(listingStandard, "EnhancedIdeology.ConversionPace", ref _conversionPace, 0.25f, 4f, DefaultConversionPace);
         MultiplierSlider(listingStandard, "EnhancedIdeology.ConversionCertaintyKnock", ref _conversionCertaintyKnock, 0.5f, 1f, DefaultConversionCertaintyKnock);
+        listingStandard.Label("EnhancedIdeology.ConversionReach".Translate(),
+            tooltip: "EnhancedIdeology.ConversionReach.Tip".Translate());
+        foreach (ConversionReachMode mode in Enum.GetValues(typeof(ConversionReachMode)))
+        {
+            if (listingStandard.RadioButton(("EnhancedIdeology.ConversionReach." + mode).Translate(),
+                    _conversionReachMode == mode, tabIn: 12f,
+                    tooltip: ("EnhancedIdeology.ConversionReach." + mode + ".Tip").Translate()))
+            {
+                _conversionReachMode = mode;
+            }
+        }
 
         Header(listingStandard, "EnhancedIdeology.Section.Precept");
         SubHeader(listingStandard, "EnhancedIdeology.SubSection.Belief");

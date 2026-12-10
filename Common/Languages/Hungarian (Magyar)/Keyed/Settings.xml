@@ -23,6 +23,14 @@
   <EnhancedIdeology.ConversionPace.Tip>Milyen gyorsan hagynak fel a karakterek önként egy nem illő hittel az alapértékhez képest. Magasabb = spontán áttérések valószínűbbek.</EnhancedIdeology.ConversionPace.Tip>
   <EnhancedIdeology.ConversionCertaintyKnock>Áttérítési kísérlet meggyőződés-vesztesége: {0}</EnhancedIdeology.ConversionCertaintyKnock>
   <EnhancedIdeology.ConversionCertaintyKnock.Tip>Ha az erkölcsi vezető megnyeri az áttérítési vitát, de a karakter nem tér át azonnal, a meggyőződésük ezzel szorzódik. 1x = egy 80%-os meggyőződésű karakter 80%-on marad; 0,8x = 80%-ról 64%-ra esik. Alacsonyabb = az áttérítési kísérletek hatásosabbak.</EnhancedIdeology.ConversionCertaintyKnock.Tip>
+  <EnhancedIdeology.ConversionReach>Áttérítés hatóköre</EnhancedIdeology.ConversionReach>
+  <EnhancedIdeology.ConversionReach.Tip>Mely ideológiákra térhet át egy karakter magától, vagy fordulhat hiterősis idején.</EnhancedIdeology.ConversionReach.Tip>
+  <EnhancedIdeology.ConversionReach.Global>Globális</EnhancedIdeology.ConversionReach.Global>
+  <EnhancedIdeology.ConversionReach.Global.Tip>A világ bármely ideológiája lehetséges cél.</EnhancedIdeology.ConversionReach.Global.Tip>
+  <EnhancedIdeology.ConversionReach.Exposure>Kapcsolat</EnhancedIdeology.ConversionReach.Exposure>
+  <EnhancedIdeology.ConversionReach.Exposure.Tip>Egy ideológia akkor lehetséges cél, ha a kolóniának az elmúlt évben elég kapcsolata volt vele: látogatók, kereskedők és vendégek, karavánlátogatások, küldetések és rádióhívások mind hozzájárulnak. A szövetséges frakciók és a térképen lévő nem ellenséges személyek mindig számítanak.</EnhancedIdeology.ConversionReach.Exposure.Tip>
+  <EnhancedIdeology.ConversionReach.Local>Csak helyi</EnhancedIdeology.ConversionReach.Local>
+  <EnhancedIdeology.ConversionReach.Local.Tip>Egy ideológia csak akkor lehetséges cél, ha egy nem ellenséges személy ugyanazon a térképen vagy karavánban követi.</EnhancedIdeology.ConversionReach.Local.Tip>
   <EnhancedIdeology.ConvictionDecayRate>Meggyőződés-kopás: {0}/negyed</EnhancedIdeology.ConvictionDecayRate>
   <EnhancedIdeology.ConvictionDecayRate.Tip>Mennyit veszítenek az előírások meggyőződés-erősségéből negyed évenként. A jellemvonáshoz kötött előírások ehelyett a jellemvonás álláspontja felé sodródnak. Megjegyzés: 100%-os meggyőződés egy 20-as előírás-átlagot jelent, a maximum 50. Magasabb = erősebb igény a hittételek megerősítésére.</EnhancedIdeology.ConvictionDecayRate.Tip>
   <EnhancedIdeology.PreceptOppositionScale>Ellentétes álláspont ellenállása: {0}</EnhancedIdeology.PreceptOppositionScale>

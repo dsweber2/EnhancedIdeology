@@ -44,8 +44,11 @@ internal static class ConversionEvaluator
         var current = data.IdeoOpinion(pawn.Ideo!);
         var candidates = new List<(Ideo? ideo, float chance, float weight)>();
 
+        // A directed attempt brings its ideo along. Only the undirected pool is limited by conversion reach.
         IEnumerable<Ideo> pool = whitelistIdeos
-            ?? (priorityIdeo != null ? [priorityIdeo] : Find.IdeoManager.IdeosListForReading);
+            ?? (priorityIdeo != null
+                ? [priorityIdeo]
+                : Find.IdeoManager.IdeosListForReading.Where(ideo => ConversionReach.IsReachable(pawn, ideo)));
         foreach (var ideo in pool)
         {
             if (ideo == pawn.Ideo || (excludeIdeos != null && excludeIdeos.Contains(ideo)))
@@ -100,7 +103,7 @@ internal static class ConversionEvaluator
                 continue;
 
             var opinion = data.IdeoOpinion(ideo);
-            if (opinion <= current)
+            if (opinion <= current || !ConversionReach.IsReachable(pawn, ideo))
                 continue;
 
             var chance = HazardConversionChance((opinion - current) / opinion, deltaDays, interval);
@@ -155,7 +158,7 @@ internal static class ConversionEvaluator
         var currentOpinion = data.IdeoOpinion(pawn.Ideo!);
 
         var bestIdeo = Find.IdeoManager.IdeosListForReading
-            .Where(ii => ii != pawn.Ideo)
+            .Where(ii => ii != pawn.Ideo && ConversionReach.IsReachable(pawn, ii))
             .MaxByWithFallback(ii => data.IdeoOpinion(ii!));
 
         // The conversion is told in the crisis letter, so it gets no notification of its own.

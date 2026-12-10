@@ -19,4 +19,6 @@
   <EnhancedIdeology.PawnOptionToolTip.FromMemesAndPrecepts>От черт и принципов: {0}</EnhancedIdeology.PawnOptionToolTip.FromMemesAndPrecepts>
   <EnhancedIdeology.PawnOptionToolTip.FromPersonalBeliefs>От личных убеждений: {0}</EnhancedIdeology.PawnOptionToolTip.FromPersonalBeliefs>
   <EnhancedIdeology.PawnOptionToolTip.FromInterpersonalRelationships>От межличностных отношений: {0}</EnhancedIdeology.PawnOptionToolTip.FromInterpersonalRelationships>
+  <EnhancedIdeology.Unreachable.NoContact>Слишком мало контакта с этой идеолигией за последний год, чтобы перейти в неё (контакт {0}, нужно больше {1}).</EnhancedIdeology.Unreachable.NoContact>
+  <EnhancedIdeology.Unreachable.NotLocal>Никто поблизости не придерживается этой идеолигии, поэтому она не цель обращения.</EnhancedIdeology.Unreachable.NotLocal>
 </LanguageData>

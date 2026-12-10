@@ -271,6 +271,30 @@ When certainty falls below the crisis threshold (default 25%, higher for volatil
 A pawn already near a mental break has an ordinary mood break instead.
 Otherwise the pawn switches to the faith it prefers most (if it prefers one), certainty resets to 1.5× the threshold, and it wanders in doubt, seeking contemplation or a religious book.
 
+### Conversion reach
+
+Spontaneous drift, a crisis of faith, a vanilla ideo-change break and the destruction of a religious book convert only to a *reachable* faith.
+Deliberate attempts (debates, the Convert ability, rituals, speeches) bring their faith along and ignore reach.
+The pawn's own faith, and any faith held by a colonist, slave or prisoner, is always reachable.
+The setting picks the rest:
+
+- **Global**: every faith is reachable.
+- **Exposure** (default): a faith is reachable if a non-hostile pawn on the same map holds it, an allied faction holds it, or the colony's contact with it over the past year sums to more than 6 (six days of visitors).
+- **Local only**: only a faith held by a non-hostile pawn on the same map counts. For a caravan, that is its own members and the non-hostile settlement it is at.
+
+Contact credits, each to every faith involved:
+
+| contact | credit |
+|---|---|
+| non-hostile group (lord) on a player map | 1 on first sight, +1 per full day it stays, no cap |
+| caravan arrives to trade with or visit a settlement | 2 |
+| quest accepted (each non-hostile faction involved) | 1 |
+| comms call to a faction or trade ship | 0.4 |
+
+Stay length stands in for the kind of visit, so no lord type is special-cased: passers-by and vanilla visitors earn 1, traders about 2, Hospitality guests 2–3.
+Each credit expires on its own a year after it was earned.
+The contact scan runs on load and on every long tick; the opinion card greys out unreachable faiths and says why in the tooltip.
+
 ## Children
 
 Babies have no ideoligion.

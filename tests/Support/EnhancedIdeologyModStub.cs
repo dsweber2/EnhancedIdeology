@@ -38,4 +38,6 @@ internal sealed class SimSettings
     public float SaveCompatMinCertainty { get; set; } = 0.125f;
     public float ConversionOpinionMultiplier { get; set; } = 1f;
     public IdeoChangeNotificationMode IdeoChangeNotification { get; set; } = IdeoChangeNotificationMode.Letter;
+    // Global in the sim so tests that do not set up contacts keep every ideo as a candidate.
+    public ConversionReachMode ConversionReachMode { get; set; } = ConversionReachMode.Global;
 }

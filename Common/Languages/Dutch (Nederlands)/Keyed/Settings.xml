@@ -23,6 +23,14 @@
   <EnhancedIdeology.ConversionPace.Tip>Hoe snel pionnen vanzelf een slecht passend geloof verlaten, ten opzichte van de standaardwaarde. Hoger = spontane bekeringen zijn waarschijnlijker.</EnhancedIdeology.ConversionPace.Tip>
   <EnhancedIdeology.ConversionCertaintyKnock>Zekerheidsverlies bij bekeringspoging: {0}</EnhancedIdeology.ConversionCertaintyKnock>
   <EnhancedIdeology.ConversionCertaintyKnock.Tip>Wanneer een morele gids een bekeringsdebat wint maar de pion niet direct bekeert, wordt diens zekerheid hiermee vermenigvuldigd. 1x = een pion met 80% zekerheid blijft op 80%; 0,8x = een pion met 80% zekerheid daalt naar 64%. Lager = bekeringspogingen hebben meer impact.</EnhancedIdeology.ConversionCertaintyKnock.Tip>
+  <EnhancedIdeology.ConversionReach>Bekeringsbereik</EnhancedIdeology.ConversionReach>
+  <EnhancedIdeology.ConversionReach.Tip>Naar welke ideoligieën een pion uit zichzelf kan overstappen, of zich in een geloofskrisis kan wenden.</EnhancedIdeology.ConversionReach.Tip>
+  <EnhancedIdeology.ConversionReach.Global>Globaal</EnhancedIdeology.ConversionReach.Global>
+  <EnhancedIdeology.ConversionReach.Global.Tip>Elke ideoligie in de wereld is een mogelijk doel.</EnhancedIdeology.ConversionReach.Global.Tip>
+  <EnhancedIdeology.ConversionReach.Exposure>Contact</EnhancedIdeology.ConversionReach.Exposure>
+  <EnhancedIdeology.ConversionReach.Exposure.Tip>Een ideoligie is een mogelijk doel als de kolonie het afgelopen jaar genoeg contact ermee heeft gehad: bezoekers, handelaren en gasten, karavaanbezoeken, missies en radiogesprekken dragen allemaal bij. Bondgenoot-facties en niet-vijandige personen op de kaart tellen altijd.</EnhancedIdeology.ConversionReach.Exposure.Tip>
+  <EnhancedIdeology.ConversionReach.Local>Alleen lokaal</EnhancedIdeology.ConversionReach.Local>
+  <EnhancedIdeology.ConversionReach.Local.Tip>Een ideoligie is alleen een mogelijk doel als een niet-vijandige persoon op dezelfde kaart of in dezelfde karavaan haar aanhangt.</EnhancedIdeology.ConversionReach.Local.Tip>
   <EnhancedIdeology.ConvictionDecayRate>Overtuigingsafname: {0}/quadrum</EnhancedIdeology.ConvictionDecayRate>
   <EnhancedIdeology.ConvictionDecayRate.Tip>Hoeveel overtuigingskracht leefregels per quadrum verliezen. Leefregels die aan een eigenschap gekoppeld zijn, drijven in plaats daarvan naar de houding van die eigenschap. Merk op dat 100% overtuiging overeenkomt met een leefregelsgemiddelde van 20; maximum is 50. Hoger = grotere behoefte om overtuigingen te versterken.</EnhancedIdeology.ConvictionDecayRate.Tip>
   <EnhancedIdeology.PreceptOppositionScale>Tegengesteld-standpunt verzet: {0}</EnhancedIdeology.PreceptOppositionScale>

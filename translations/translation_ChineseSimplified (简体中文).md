@@ -111,6 +111,14 @@
 | `EnhancedIdeology.ConversionPace.Tip` | How quickly pawns abandon a poorly-fitting faith on their own, relative to default. Higher = spontaneous conversions are more likely. | 棋子自发放弃不适合信仰的速度（相对于默认值）。越高则自发转化越容易发生。 |
 | `EnhancedIdeology.ConversionCertaintyKnock` | Conversion attempt Certainty loss: {0} | 教化尝试认可度损失：{0} |
 | `EnhancedIdeology.ConversionCertaintyKnock.Tip` | When a moral guide wins a conversion debate but doesn't immediately flip the pawn, their certainty is multiplied by this. 1x = an 80%-certain pawn stays at 80%; 0.8x = an 80%-certain pawn drops to 64%. Lower = conversion attempts more impactful. | 道德向导赢得教化辩论但未立即转化棋子时，对方认可度乘以此系数。1倍=认可度80%的棋子保持80%；0.8倍=认可度80%的棋子降至64%。越低则教化尝试影响越大。 |
+| `EnhancedIdeology.ConversionReach` | Conversion reach | 教化范围 |
+| `EnhancedIdeology.ConversionReach.Tip` | Which ideoligions a pawn can drift into on their own, or turn to in a crisis of faith. | 角色可自行转向、或在信仰危机中投向哪些文化。 |
+| `EnhancedIdeology.ConversionReach.Global` | Global | 全局 |
+| `EnhancedIdeology.ConversionReach.Global.Tip` | Every ideoligion in the world is a possible target. | 世界上的任何文化都是可能的目标。 |
+| `EnhancedIdeology.ConversionReach.Exposure` | Exposure | 接触 |
+| `EnhancedIdeology.ConversionReach.Exposure.Tip` | An ideoligion is a possible target if the colony has had enough contact in the past year: visitors, traders and guests, caravan visits, quests, and comms calls all contribute. Allied factions and map non-hostile pawns always count. | 若殖民地在过去一年中与某文化有足够接触，该文化即为可能的目标：访客、商人与客人、远行队拜访、任务以及通讯台通话都会累计。盟友派系以及地图上的非敌对人员始终计入。 |
+| `EnhancedIdeology.ConversionReach.Local` | Local only | 仅限本地 |
+| `EnhancedIdeology.ConversionReach.Local.Tip` | An ideoligion is a possible target only if held by a non-hostile pawn on the same map or caravan. | 仅当同一地图或同一远行队中有非敌对人员信奉某文化时，该文化才是可能的目标。 |
 | `EnhancedIdeology.ConvictionDecayRate` | Conviction decay: {0}/quadrum | 信念衰减：{0}/象 |
 | `EnhancedIdeology.ConvictionDecayRate.Tip` | How much conviction strength precepts lose per quadrum. Precepts linked to a trait drift toward the trait's stance instead. Note that 100% conviction is at a precept average of 20, max is 50. Higher = stronger need for reinforcing beliefs. | 戒律每象损失的信念强度。与特性相关的戒律则会向该特性的立场漂移。注意：100%信念对应戒律平均值20，上限为50。越高则越需要强化信仰。 |
 | `EnhancedIdeology.PreceptOppositionScale` | Opposite-stance opposition: {0} | 对立立场反对度：{0} |
@@ -155,6 +163,8 @@
 | `EnhancedIdeology.PawnOptionToolTip.FromMemesAndPrecepts` | From memes and precepts: {0} | 来自模因与戒律：{0} |
 | `EnhancedIdeology.PawnOptionToolTip.FromPersonalBeliefs` | From personal beliefs: {0} | 来自个人信仰：{0} |
 | `EnhancedIdeology.PawnOptionToolTip.FromInterpersonalRelationships` | From interpersonal relationships: {0} | 来自人际关系：{0} |
+| `EnhancedIdeology.Unreachable.NoContact` | Too little contact with this ideoligion in the past year to convert to it (contact {0}, needs more than {1}). | 过去一年与该文化接触太少，无法改信（接触 {0}，需要大于 {1}）。 |
+| `EnhancedIdeology.Unreachable.NotLocal` | Nobody nearby holds this ideoligion, so it is not a conversion target. | 附近无人信奉该文化，因此它不是教化目标。 |
 
 ## Keyed/TabSocial.xml
 

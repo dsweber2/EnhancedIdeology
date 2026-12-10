@@ -111,6 +111,14 @@
 | `EnhancedIdeology.ConversionPace.Tip` | How quickly pawns abandon a poorly-fitting faith on their own, relative to default. Higher = spontaneous conversions are more likely. | Наскільки швидко колоністи самостійно покидають погано відповідну їм віру відносно стандарту. Вище = спонтанні навернення частіші. |
 | `EnhancedIdeology.ConversionCertaintyKnock` | Conversion attempt Certainty loss: {0} | Втрата впевненості при спробі навернення: {0} |
 | `EnhancedIdeology.ConversionCertaintyKnock.Tip` | When a moral guide wins a conversion debate but doesn't immediately flip the pawn, their certainty is multiplied by this. 1x = an 80%-certain pawn stays at 80%; 0.8x = an 80%-certain pawn drops to 64%. Lower = conversion attempts more impactful. | Коли моральний провідник виграє дебати про навернення, але не переконує одразу, впевненість помножується на це значення. 1x = колоніст з 80% впевненості залишається на 80%; 0.8x = падає до 64%. Нижче = спроби навернення ефективніші. |
+| `EnhancedIdeology.ConversionReach` | Conversion reach | Охоплення навернення |
+| `EnhancedIdeology.ConversionReach.Tip` | Which ideoligions a pawn can drift into on their own, or turn to in a crisis of faith. | До яких ідеологій колоніст може перейти сам або звернутися під час кризи віри. |
+| `EnhancedIdeology.ConversionReach.Global` | Global | Глобально |
+| `EnhancedIdeology.ConversionReach.Global.Tip` | Every ideoligion in the world is a possible target. | Будь-яка ідеологія у світі — можлива ціль. |
+| `EnhancedIdeology.ConversionReach.Exposure` | Exposure | Контакт |
+| `EnhancedIdeology.ConversionReach.Exposure.Tip` | An ideoligion is a possible target if the colony has had enough contact in the past year: visitors, traders and guests, caravan visits, quests, and comms calls all contribute. Allied factions and map non-hostile pawns always count. | Ідеологія — можлива ціль, якщо колонія мала з нею достатньо контакту за останній рік: відвідувачі, торговці й гості, візити караванів, завдання та радіорозмови — усе це враховується. Союзні фракції та неворожі особи на мапі враховуються завжди. |
+| `EnhancedIdeology.ConversionReach.Local` | Local only | Лише локально |
+| `EnhancedIdeology.ConversionReach.Local.Tip` | An ideoligion is a possible target only if held by a non-hostile pawn on the same map or caravan. | Ідеологія — можлива ціль, лише якщо її сповідує неворожа особа на тій самій мапі або в тому самому каравані. |
 | `EnhancedIdeology.ConvictionDecayRate` | Conviction decay: {0}/quadrum | Спад переконань: {0}/квартал |
 | `EnhancedIdeology.ConvictionDecayRate.Tip` | How much conviction strength precepts lose per quadrum. Precepts linked to a trait drift toward the trait's stance instead. Note that 100% conviction is at a precept average of 20, max is 50. Higher = stronger need for reinforcing beliefs. | Наскільки сила переконань правил знижується за квартал. Правила, пов'язані з рисою, натомість зміщуються до позиції цієї риси. 100% переконаність відповідає середньому 20, максимум — 50. Вище = більша потреба в підкріпленні переконань. |
 | `EnhancedIdeology.PreceptOppositionScale` | Opposite-stance opposition: {0} | Протилежна позиція — опозиція: {0} |
@@ -155,6 +163,8 @@
 | `EnhancedIdeology.PawnOptionToolTip.FromMemesAndPrecepts` | From memes and precepts: {0} | Від рис та правил: {0} |
 | `EnhancedIdeology.PawnOptionToolTip.FromPersonalBeliefs` | From personal beliefs: {0} | Від особистих переконань: {0} |
 | `EnhancedIdeology.PawnOptionToolTip.FromInterpersonalRelationships` | From interpersonal relationships: {0} | Від міжособистісних стосунків: {0} |
+| `EnhancedIdeology.Unreachable.NoContact` | Too little contact with this ideoligion in the past year to convert to it (contact {0}, needs more than {1}). | Замало контакту з цією ідеологією за останній рік, щоб навернутися до неї (контакт {0}, потрібно більше ніж {1}). |
+| `EnhancedIdeology.Unreachable.NotLocal` | Nobody nearby holds this ideoligion, so it is not a conversion target. | Ніхто поблизу не сповідує цю ідеологію, тож вона не є ціллю навернення. |
 
 ## Keyed/TabSocial.xml
 

@@ -111,6 +111,14 @@
 | `EnhancedIdeology.ConversionPace.Tip` | How quickly pawns abandon a poorly-fitting faith on their own, relative to default. Higher = spontaneous conversions are more likely. | 폰이 잘 맞지 않는 사상을 스스로 얼마나 빠르게 떠나는지, 기본값 대비. 높을수록 = 자발적 교화가 더 일어나기 쉽습니다. |
 | `EnhancedIdeology.ConversionCertaintyKnock` | Conversion attempt Certainty loss: {0} | 교화 시도 믿음 손실: {0} |
 | `EnhancedIdeology.ConversionCertaintyKnock.Tip` | When a moral guide wins a conversion debate but doesn't immediately flip the pawn, their certainty is multiplied by this. 1x = an 80%-certain pawn stays at 80%; 0.8x = an 80%-certain pawn drops to 64%. Lower = conversion attempts more impactful. | 도덕적 지도자가 교화 토론에서 이겼지만 폰이 즉시 전향하지 않을 때, 믿음에 이 값을 곱합니다. 1x = 80% 믿음의 폰은 80%를 유지; 0.8x = 80% 믿음의 폰은 64%로 하락. 낮을수록 = 교화 시도의 영향이 더 큽니다. |
+| `EnhancedIdeology.ConversionReach` | Conversion reach | 교화 범위 |
+| `EnhancedIdeology.ConversionReach.Tip` | Which ideoligions a pawn can drift into on their own, or turn to in a crisis of faith. | 폰이 스스로 옮겨 가거나 신앙의 위기 때 기댈 수 있는 사상. |
+| `EnhancedIdeology.ConversionReach.Global` | Global | 전역 |
+| `EnhancedIdeology.ConversionReach.Global.Tip` | Every ideoligion in the world is a possible target. | 세계의 모든 사상이 대상이 될 수 있습니다. |
+| `EnhancedIdeology.ConversionReach.Exposure` | Exposure | 접촉 |
+| `EnhancedIdeology.ConversionReach.Exposure.Tip` | An ideoligion is a possible target if the colony has had enough contact in the past year: visitors, traders and guests, caravan visits, quests, and comms calls all contribute. Allied factions and map non-hostile pawns always count. | 정착지가 지난 1년간 해당 사상과 충분히 접촉했다면 대상이 될 수 있습니다. 방문객, 상인과 손님, 캐러밴 방문, 퀘스트, 통신 대화가 모두 더해집니다. 동맹 세력과 지도 위의 비적대적인 인물은 항상 포함됩니다. |
+| `EnhancedIdeology.ConversionReach.Local` | Local only | 현지만 |
+| `EnhancedIdeology.ConversionReach.Local.Tip` | An ideoligion is a possible target only if held by a non-hostile pawn on the same map or caravan. | 같은 지도나 같은 캐러밴에 있는 비적대적인 인물이 따르는 경우에만 그 사상이 대상이 됩니다. |
 | `EnhancedIdeology.ConvictionDecayRate` | Conviction decay: {0}/quadrum | 확신 쇠퇴: {0}/분기 |
 | `EnhancedIdeology.ConvictionDecayRate.Tip` | How much conviction strength precepts lose per quadrum. Precepts linked to a trait drift toward the trait's stance instead. Note that 100% conviction is at a precept average of 20, max is 50. Higher = stronger need for reinforcing beliefs. | 규율이 분기당 잃는 확신 강도. 특성과 연결된 규율은 대신 그 특성의 입장 쪽으로 이동합니다. 100% 확신은 규율 평균 20이며, 최대는 50입니다. 높을수록 = 신념을 강화해야 할 필요성이 더 강합니다. |
 | `EnhancedIdeology.PreceptOppositionScale` | Opposite-stance opposition: {0} | 반대 입장 반감: {0} |
@@ -155,6 +163,8 @@
 | `EnhancedIdeology.PawnOptionToolTip.FromMemesAndPrecepts` | From memes and precepts: {0} | 가르침과 규율에서: {0} |
 | `EnhancedIdeology.PawnOptionToolTip.FromPersonalBeliefs` | From personal beliefs: {0} | 개인 신념에서: {0} |
 | `EnhancedIdeology.PawnOptionToolTip.FromInterpersonalRelationships` | From interpersonal relationships: {0} | 대인 관계에서: {0} |
+| `EnhancedIdeology.Unreachable.NoContact` | Too little contact with this ideoligion in the past year to convert to it (contact {0}, needs more than {1}). | 지난 1년간 이 사상과의 접촉이 너무 적어 개종할 수 없습니다 (접촉 {0}, {1} 초과 필요). |
+| `EnhancedIdeology.Unreachable.NotLocal` | Nobody nearby holds this ideoligion, so it is not a conversion target. | 근처에 이 사상을 따르는 사람이 없어 교화 대상이 아닙니다. |
 
 ## Keyed/TabSocial.xml
 

@@ -19,4 +19,6 @@
   <EnhancedIdeology.PawnOptionToolTip.FromMemesAndPrecepts>Від рис та правил: {0}</EnhancedIdeology.PawnOptionToolTip.FromMemesAndPrecepts>
   <EnhancedIdeology.PawnOptionToolTip.FromPersonalBeliefs>Від особистих переконань: {0}</EnhancedIdeology.PawnOptionToolTip.FromPersonalBeliefs>
   <EnhancedIdeology.PawnOptionToolTip.FromInterpersonalRelationships>Від міжособистісних стосунків: {0}</EnhancedIdeology.PawnOptionToolTip.FromInterpersonalRelationships>
+  <EnhancedIdeology.Unreachable.NoContact>Замало контакту з цією ідеологією за останній рік, щоб навернутися до неї (контакт {0}, потрібно більше ніж {1}).</EnhancedIdeology.Unreachable.NoContact>
+  <EnhancedIdeology.Unreachable.NotLocal>Ніхто поблизу не сповідує цю ідеологію, тож вона не є ціллю навернення.</EnhancedIdeology.Unreachable.NotLocal>
 </LanguageData>

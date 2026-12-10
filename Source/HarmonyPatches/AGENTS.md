@@ -24,6 +24,9 @@ Harmony patches on vanilla entry points. Each file patches one or a small cluste
 - `CompAbilityEffect_Convert_Reroute.cs` — replaces ability conversion with EB path; also patches tooltip
 - `CompAbilityEffect_Reassure_Reroute.cs` — replaces ability reassure with `AbilityReassure.Resolve`; also patches validity check and tooltip
 
+**Conversion reach contacts:**
+- `IdeoContact_Events.cs` — credits faction ideos to `IdeoContactLog`: comms calls to a faction or trade ship (`Radio`), accepted quests (`Quest`, each non-hostile involved faction), caravan trade/visit arrivals (`CaravanVisit`)
+
 **UI injection:**
 - `SocialCardUtility_DrawCertainty.cs` — injects extended certainty bar and setpoint marker into the social card; refreshes the shown pawn through `RecacheSetpointIfStale`; tooltip from `UI/CertaintyBar.Tooltip`
 - `SocialCardUtility_OpinionButton.cs` — when `Settings.ShowOpinionTab` is off, adds an "Ideology..." button left of vanilla "Choose role..." that toggles `UI/Window_OpinionCard`; a prefix/postfix on `DrawPawnRole` narrows the role row so vanilla's role tooltip ends before the button, and redraws the divider line at full width (only when `drawLine` is true, which only the social card passes)

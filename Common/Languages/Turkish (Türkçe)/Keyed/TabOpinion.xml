@@ -19,4 +19,6 @@
   <EnhancedIdeology.PawnOptionToolTip.FromMemesAndPrecepts>İlkeler ve öğretilerden: {0}</EnhancedIdeology.PawnOptionToolTip.FromMemesAndPrecepts>
   <EnhancedIdeology.PawnOptionToolTip.FromPersonalBeliefs>Kişisel inançlardan: {0}</EnhancedIdeology.PawnOptionToolTip.FromPersonalBeliefs>
   <EnhancedIdeology.PawnOptionToolTip.FromInterpersonalRelationships>Kişilerarası ilişkilerden: {0}</EnhancedIdeology.PawnOptionToolTip.FromInterpersonalRelationships>
+  <EnhancedIdeology.Unreachable.NoContact>Geçen yıl bu ideodinle ihtidâ için çok az temas oldu (temas {0}, {1} değerinden fazlası gerekir).</EnhancedIdeology.Unreachable.NoContact>
+  <EnhancedIdeology.Unreachable.NotLocal>Yakınlarda bu ideodine bağlı kimse yok, bu yüzden ihtidâ hedefi değil.</EnhancedIdeology.Unreachable.NotLocal>
 </LanguageData>

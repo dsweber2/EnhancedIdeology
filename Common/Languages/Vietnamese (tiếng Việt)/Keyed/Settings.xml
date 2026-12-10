@@ -23,6 +23,14 @@
   <EnhancedIdeology.ConversionPace.Tip>Tốc độ nhân vật tự bỏ tín ngưỡng không phù hợp, so với mặc định. Cao hơn = cải đạo tự phát có nhiều khả năng xảy ra hơn.</EnhancedIdeology.ConversionPace.Tip>
   <EnhancedIdeology.ConversionCertaintyKnock>Mất độ chắc chắn khi cố cải đạo: {0}</EnhancedIdeology.ConversionCertaintyKnock>
   <EnhancedIdeology.ConversionCertaintyKnock.Tip>Khi người hướng đạo thắng tranh luận cải đạo nhưng không lập tức thay đổi nhân vật, độ chắc chắn của họ được nhân với hệ số này. 1x = nhân vật 80% chắc chắn giữ nguyên ở 80%; 0.8x = nhân vật 80% giảm xuống 64%. Thấp hơn = lần cố cải đạo có tác động mạnh hơn.</EnhancedIdeology.ConversionCertaintyKnock.Tip>
+  <EnhancedIdeology.ConversionReach>Phạm vi cải đạo</EnhancedIdeology.ConversionReach>
+  <EnhancedIdeology.ConversionReach.Tip>Những tín ngưỡng mà nhân vật có thể tự chuyển sang, hoặc tìm đến khi khủng hoảng đức tin.</EnhancedIdeology.ConversionReach.Tip>
+  <EnhancedIdeology.ConversionReach.Global>Toàn cầu</EnhancedIdeology.ConversionReach.Global>
+  <EnhancedIdeology.ConversionReach.Global.Tip>Mọi tín ngưỡng trên thế giới đều là mục tiêu khả dĩ.</EnhancedIdeology.ConversionReach.Global.Tip>
+  <EnhancedIdeology.ConversionReach.Exposure>Tiếp xúc</EnhancedIdeology.ConversionReach.Exposure>
+  <EnhancedIdeology.ConversionReach.Exposure.Tip>Một tín ngưỡng là mục tiêu khả dĩ nếu thuộc địa đã tiếp xúc đủ với nó trong năm qua: khách ghé thăm, thương nhân và khách lưu trú, chuyến thăm bằng đoàn lữ hành, nhiệm vụ và cuộc gọi liên lạc đều được tính. Phe đồng minh và những người không thù địch trên bản đồ luôn được tính.</EnhancedIdeology.ConversionReach.Exposure.Tip>
+  <EnhancedIdeology.ConversionReach.Local>Chỉ tại chỗ</EnhancedIdeology.ConversionReach.Local>
+  <EnhancedIdeology.ConversionReach.Local.Tip>Một tín ngưỡng chỉ là mục tiêu khả dĩ nếu có người không thù địch trên cùng bản đồ hoặc cùng đoàn lữ hành theo nó.</EnhancedIdeology.ConversionReach.Local.Tip>
   <EnhancedIdeology.ConvictionDecayRate>Phân rã niềm tin: {0}/quý</EnhancedIdeology.ConvictionDecayRate>
   <EnhancedIdeology.ConvictionDecayRate.Tip>Mức độ sức mạnh niềm tin mà các giới luật mất đi mỗi quý. Các giới luật gắn với một đặc điểm sẽ thay vào đó trôi dần về lập trường của đặc điểm đó. Lưu ý rằng 100% niềm tin tương ứng với mức trung bình giới luật là 20, tối đa là 50. Cao hơn = nhu cầu củng cố niềm tin mạnh hơn.</EnhancedIdeology.ConvictionDecayRate.Tip>
   <EnhancedIdeology.PreceptOppositionScale>Phản đối lập trường đối lập: {0}</EnhancedIdeology.PreceptOppositionScale>

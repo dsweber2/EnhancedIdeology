@@ -23,6 +23,14 @@
   <EnhancedIdeology.ConversionPace.Tip>Наскільки швидко колоністи самостійно покидають погано відповідну їм віру відносно стандарту. Вище = спонтанні навернення частіші.</EnhancedIdeology.ConversionPace.Tip>
   <EnhancedIdeology.ConversionCertaintyKnock>Втрата впевненості при спробі навернення: {0}</EnhancedIdeology.ConversionCertaintyKnock>
   <EnhancedIdeology.ConversionCertaintyKnock.Tip>Коли моральний провідник виграє дебати про навернення, але не переконує одразу, впевненість помножується на це значення. 1x = колоніст з 80% впевненості залишається на 80%; 0.8x = падає до 64%. Нижче = спроби навернення ефективніші.</EnhancedIdeology.ConversionCertaintyKnock.Tip>
+  <EnhancedIdeology.ConversionReach>Охоплення навернення</EnhancedIdeology.ConversionReach>
+  <EnhancedIdeology.ConversionReach.Tip>До яких ідеологій колоніст може перейти сам або звернутися під час кризи віри.</EnhancedIdeology.ConversionReach.Tip>
+  <EnhancedIdeology.ConversionReach.Global>Глобально</EnhancedIdeology.ConversionReach.Global>
+  <EnhancedIdeology.ConversionReach.Global.Tip>Будь-яка ідеологія у світі — можлива ціль.</EnhancedIdeology.ConversionReach.Global.Tip>
+  <EnhancedIdeology.ConversionReach.Exposure>Контакт</EnhancedIdeology.ConversionReach.Exposure>
+  <EnhancedIdeology.ConversionReach.Exposure.Tip>Ідеологія — можлива ціль, якщо колонія мала з нею достатньо контакту за останній рік: відвідувачі, торговці й гості, візити караванів, завдання та радіорозмови — усе це враховується. Союзні фракції та неворожі особи на мапі враховуються завжди.</EnhancedIdeology.ConversionReach.Exposure.Tip>
+  <EnhancedIdeology.ConversionReach.Local>Лише локально</EnhancedIdeology.ConversionReach.Local>
+  <EnhancedIdeology.ConversionReach.Local.Tip>Ідеологія — можлива ціль, лише якщо її сповідує неворожа особа на тій самій мапі або в тому самому каравані.</EnhancedIdeology.ConversionReach.Local.Tip>
   <EnhancedIdeology.ConvictionDecayRate>Спад переконань: {0}/квартал</EnhancedIdeology.ConvictionDecayRate>
   <EnhancedIdeology.ConvictionDecayRate.Tip>Наскільки сила переконань правил знижується за квартал. Правила, пов'язані з рисою, натомість зміщуються до позиції цієї риси. 100% переконаність відповідає середньому 20, максимум — 50. Вище = більша потреба в підкріпленні переконань.</EnhancedIdeology.ConvictionDecayRate.Tip>
   <EnhancedIdeology.PreceptOppositionScale>Протилежна позиція — опозиція: {0}</EnhancedIdeology.PreceptOppositionScale>

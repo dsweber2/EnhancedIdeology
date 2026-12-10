@@ -23,6 +23,14 @@
   <EnhancedIdeology.ConversionPace.Tip>棋子自發放棄不合適信仰的速度，相對於預設值。數值越高，自發皈依越可能發生。</EnhancedIdeology.ConversionPace.Tip>
   <EnhancedIdeology.ConversionCertaintyKnock>皈依嘗試感悟損失：{0}</EnhancedIdeology.ConversionCertaintyKnock>
   <EnhancedIdeology.ConversionCertaintyKnock.Tip>當道德引導者贏得皈依辯論但棋子未立即轉變時，其感悟乘以此係數。1倍＝感悟80%的棋子維持80%；0.8倍＝感悟80%的棋子降至64%。數值越低，皈依嘗試影響越大。</EnhancedIdeology.ConversionCertaintyKnock.Tip>
+  <EnhancedIdeology.ConversionReach>皈依範圍</EnhancedIdeology.ConversionReach>
+  <EnhancedIdeology.ConversionReach.Tip>角色可自行轉向、或在信仰危機中投向哪些理念。</EnhancedIdeology.ConversionReach.Tip>
+  <EnhancedIdeology.ConversionReach.Global>全域</EnhancedIdeology.ConversionReach.Global>
+  <EnhancedIdeology.ConversionReach.Global.Tip>世界上的任何理念都是可能的目標。</EnhancedIdeology.ConversionReach.Global.Tip>
+  <EnhancedIdeology.ConversionReach.Exposure>接觸</EnhancedIdeology.ConversionReach.Exposure>
+  <EnhancedIdeology.ConversionReach.Exposure.Tip>若殖民地在過去一年中與某理念有足夠接觸，該理念即為可能的目標：訪客、商人與客人、遠征隊拜訪、任務以及通訊台通話都會累計。盟友派系以及地圖上的非敵對人員一律計入。</EnhancedIdeology.ConversionReach.Exposure.Tip>
+  <EnhancedIdeology.ConversionReach.Local>僅限本地</EnhancedIdeology.ConversionReach.Local>
+  <EnhancedIdeology.ConversionReach.Local.Tip>僅當同一地圖或同一遠征隊中有非敵對人員信奉某理念時，該理念才是可能的目標。</EnhancedIdeology.ConversionReach.Local.Tip>
   <EnhancedIdeology.ConvictionDecayRate>信念衰退：{0}/月</EnhancedIdeology.ConvictionDecayRate>
   <EnhancedIdeology.ConvictionDecayRate.Tip>戒律每月損失的信念強度。與特性相關的戒律則會向該特性的立場漂移。注意：平均戒律值20對應100%信念，最大值為50。數值越高，強化信念的需求越迫切。</EnhancedIdeology.ConvictionDecayRate.Tip>
   <EnhancedIdeology.PreceptOppositionScale>對立立場反對度：{0}</EnhancedIdeology.PreceptOppositionScale>

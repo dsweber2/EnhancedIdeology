@@ -111,6 +111,14 @@
 | `EnhancedIdeology.ConversionPace.Tip` | How quickly pawns abandon a poorly-fitting faith on their own, relative to default. Higher = spontaneous conversions are more likely. | Quão rapidamente os colonos abandonam uma fé mal adequada por conta própria, em relação ao padrão. Maior = conversões espontâneas são mais prováveis. |
 | `EnhancedIdeology.ConversionCertaintyKnock` | Conversion attempt Certainty loss: {0} | Perda de certeza por tentativa de conversão: {0} |
 | `EnhancedIdeology.ConversionCertaintyKnock.Tip` | When a moral guide wins a conversion debate but doesn't immediately flip the pawn, their certainty is multiplied by this. 1x = an 80%-certain pawn stays at 80%; 0.8x = an 80%-certain pawn drops to 64%. Lower = conversion attempts more impactful. | Quando um guia moral vence um debate de conversão mas não converte o colono imediatamente, a certeza dele é multiplicada por isso. 1x = um colono com 80% de certeza permanece em 80%; 0,8x = um colono com 80% cai para 64%. Menor = tentativas de conversão mais impactantes. |
+| `EnhancedIdeology.ConversionReach` | Conversion reach | Alcance de conversão |
+| `EnhancedIdeology.ConversionReach.Tip` | Which ideoligions a pawn can drift into on their own, or turn to in a crisis of faith. | Para quais ideologias um colono pode migrar por conta própria, ou recorrer numa crise de fé. |
+| `EnhancedIdeology.ConversionReach.Global` | Global | Global |
+| `EnhancedIdeology.ConversionReach.Global.Tip` | Every ideoligion in the world is a possible target. | Qualquer ideologia do mundo é um alvo possível. |
+| `EnhancedIdeology.ConversionReach.Exposure` | Exposure | Exposição |
+| `EnhancedIdeology.ConversionReach.Exposure.Tip` | An ideoligion is a possible target if the colony has had enough contact in the past year: visitors, traders and guests, caravan visits, quests, and comms calls all contribute. Allied factions and map non-hostile pawns always count. | Uma ideologia é um alvo possível se a colônia teve contato suficiente com ela no último ano: visitantes, comerciantes e hóspedes, visitas de caravana, missões e chamadas de rádio contribuem. Facções aliadas e pessoas não hostis no mapa sempre contam. |
+| `EnhancedIdeology.ConversionReach.Local` | Local only | Apenas local |
+| `EnhancedIdeology.ConversionReach.Local.Tip` | An ideoligion is a possible target only if held by a non-hostile pawn on the same map or caravan. | Uma ideologia só é um alvo possível se uma pessoa não hostil no mesmo mapa ou caravana a seguir. |
 | `EnhancedIdeology.ConvictionDecayRate` | Conviction decay: {0}/quadrum | Decaimento de convicção: {0}/trimestre |
 | `EnhancedIdeology.ConvictionDecayRate.Tip` | How much conviction strength precepts lose per quadrum. Precepts linked to a trait drift toward the trait's stance instead. Note that 100% conviction is at a precept average of 20, max is 50. Higher = stronger need for reinforcing beliefs. | Quanto de força de convicção os preceitos perdem por trimestre. Preceitos ligados a um traço tendem, em vez disso, à posição do traço. Note que 100% de convicção está em uma média de preceito de 20, máximo é 50. Maior = necessidade mais forte de reforçar crenças. |
 | `EnhancedIdeology.PreceptOppositionScale` | Opposite-stance opposition: {0} | Oposição a postura contrária: {0} |
@@ -155,6 +163,8 @@
 | `EnhancedIdeology.PawnOptionToolTip.FromMemesAndPrecepts` | From memes and precepts: {0} | De memes e preceitos: {0} |
 | `EnhancedIdeology.PawnOptionToolTip.FromPersonalBeliefs` | From personal beliefs: {0} | De crenças pessoais: {0} |
 | `EnhancedIdeology.PawnOptionToolTip.FromInterpersonalRelationships` | From interpersonal relationships: {0} | De relacionamentos interpessoais: {0} |
+| `EnhancedIdeology.Unreachable.NoContact` | Too little contact with this ideoligion in the past year to convert to it (contact {0}, needs more than {1}). | Pouco contato com esta ideologia no último ano para se converter a ela (contato {0}, precisa de mais de {1}). |
+| `EnhancedIdeology.Unreachable.NotLocal` | Nobody nearby holds this ideoligion, so it is not a conversion target. | Ninguém por perto segue esta ideologia, então ela não é um alvo de conversão. |
 
 ## Keyed/TabSocial.xml
 

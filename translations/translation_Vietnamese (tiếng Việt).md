@@ -111,6 +111,14 @@
 | `EnhancedIdeology.ConversionPace.Tip` | How quickly pawns abandon a poorly-fitting faith on their own, relative to default. Higher = spontaneous conversions are more likely. | Tốc độ nhân vật tự bỏ tín ngưỡng không phù hợp, so với mặc định. Cao hơn = cải đạo tự phát có nhiều khả năng xảy ra hơn. |
 | `EnhancedIdeology.ConversionCertaintyKnock` | Conversion attempt Certainty loss: {0} | Mất độ chắc chắn khi cố cải đạo: {0} |
 | `EnhancedIdeology.ConversionCertaintyKnock.Tip` | When a moral guide wins a conversion debate but doesn't immediately flip the pawn, their certainty is multiplied by this. 1x = an 80%-certain pawn stays at 80%; 0.8x = an 80%-certain pawn drops to 64%. Lower = conversion attempts more impactful. | Khi người hướng đạo thắng tranh luận cải đạo nhưng không lập tức thay đổi nhân vật, độ chắc chắn của họ được nhân với hệ số này. 1x = nhân vật 80% chắc chắn giữ nguyên ở 80%; 0.8x = nhân vật 80% giảm xuống 64%. Thấp hơn = lần cố cải đạo có tác động mạnh hơn. |
+| `EnhancedIdeology.ConversionReach` | Conversion reach | Phạm vi cải đạo |
+| `EnhancedIdeology.ConversionReach.Tip` | Which ideoligions a pawn can drift into on their own, or turn to in a crisis of faith. | Những tín ngưỡng mà nhân vật có thể tự chuyển sang, hoặc tìm đến khi khủng hoảng đức tin. |
+| `EnhancedIdeology.ConversionReach.Global` | Global | Toàn cầu |
+| `EnhancedIdeology.ConversionReach.Global.Tip` | Every ideoligion in the world is a possible target. | Mọi tín ngưỡng trên thế giới đều là mục tiêu khả dĩ. |
+| `EnhancedIdeology.ConversionReach.Exposure` | Exposure | Tiếp xúc |
+| `EnhancedIdeology.ConversionReach.Exposure.Tip` | An ideoligion is a possible target if the colony has had enough contact in the past year: visitors, traders and guests, caravan visits, quests, and comms calls all contribute. Allied factions and map non-hostile pawns always count. | Một tín ngưỡng là mục tiêu khả dĩ nếu thuộc địa đã tiếp xúc đủ với nó trong năm qua: khách ghé thăm, thương nhân và khách lưu trú, chuyến thăm bằng đoàn lữ hành, nhiệm vụ và cuộc gọi liên lạc đều được tính. Phe đồng minh và những người không thù địch trên bản đồ luôn được tính. |
+| `EnhancedIdeology.ConversionReach.Local` | Local only | Chỉ tại chỗ |
+| `EnhancedIdeology.ConversionReach.Local.Tip` | An ideoligion is a possible target only if held by a non-hostile pawn on the same map or caravan. | Một tín ngưỡng chỉ là mục tiêu khả dĩ nếu có người không thù địch trên cùng bản đồ hoặc cùng đoàn lữ hành theo nó. |
 | `EnhancedIdeology.ConvictionDecayRate` | Conviction decay: {0}/quadrum | Phân rã niềm tin: {0}/quý |
 | `EnhancedIdeology.ConvictionDecayRate.Tip` | How much conviction strength precepts lose per quadrum. Precepts linked to a trait drift toward the trait's stance instead. Note that 100% conviction is at a precept average of 20, max is 50. Higher = stronger need for reinforcing beliefs. | Mức độ sức mạnh niềm tin mà các giới luật mất đi mỗi quý. Các giới luật gắn với một đặc điểm sẽ thay vào đó trôi dần về lập trường của đặc điểm đó. Lưu ý rằng 100% niềm tin tương ứng với mức trung bình giới luật là 20, tối đa là 50. Cao hơn = nhu cầu củng cố niềm tin mạnh hơn. |
 | `EnhancedIdeology.PreceptOppositionScale` | Opposite-stance opposition: {0} | Phản đối lập trường đối lập: {0} |
@@ -155,6 +163,8 @@
 | `EnhancedIdeology.PawnOptionToolTip.FromMemesAndPrecepts` | From memes and precepts: {0} | Từ kỷ vật và giới luật: {0} |
 | `EnhancedIdeology.PawnOptionToolTip.FromPersonalBeliefs` | From personal beliefs: {0} | Từ niềm tin cá nhân: {0} |
 | `EnhancedIdeology.PawnOptionToolTip.FromInterpersonalRelationships` | From interpersonal relationships: {0} | Từ quan hệ cá nhân: {0} |
+| `EnhancedIdeology.Unreachable.NoContact` | Too little contact with this ideoligion in the past year to convert to it (contact {0}, needs more than {1}). | Quá ít tiếp xúc với tín ngưỡng này trong năm qua để cải đạo theo (tiếp xúc {0}, cần hơn {1}). |
+| `EnhancedIdeology.Unreachable.NotLocal` | Nobody nearby holds this ideoligion, so it is not a conversion target. | Không ai gần đây theo tín ngưỡng này, nên nó không phải mục tiêu cải đạo. |
 
 ## Keyed/TabSocial.xml
 

@@ -19,4 +19,6 @@
   <EnhancedIdeology.PawnOptionToolTip.FromMemesAndPrecepts>Mémekből és előírásokból: {0}</EnhancedIdeology.PawnOptionToolTip.FromMemesAndPrecepts>
   <EnhancedIdeology.PawnOptionToolTip.FromPersonalBeliefs>Személyes meggyőződésből: {0}</EnhancedIdeology.PawnOptionToolTip.FromPersonalBeliefs>
   <EnhancedIdeology.PawnOptionToolTip.FromInterpersonalRelationships>Személyközi kapcsolatokból: {0}</EnhancedIdeology.PawnOptionToolTip.FromInterpersonalRelationships>
+  <EnhancedIdeology.Unreachable.NoContact>Túl kevés kapcsolat ezzel az ideológiával az elmúlt évben az áttéréshez (kapcsolat {0}, több mint {1} kell).</EnhancedIdeology.Unreachable.NoContact>
+  <EnhancedIdeology.Unreachable.NotLocal>A közelben senki sem követi ezt az ideológiát, így nem áttérési cél.</EnhancedIdeology.Unreachable.NotLocal>
 </LanguageData>

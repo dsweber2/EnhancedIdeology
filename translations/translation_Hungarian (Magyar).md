@@ -111,6 +111,14 @@
 | `EnhancedIdeology.ConversionPace.Tip` | How quickly pawns abandon a poorly-fitting faith on their own, relative to default. Higher = spontaneous conversions are more likely. | Milyen gyorsan hagynak fel a karakterek önként egy nem illő hittel az alapértékhez képest. Magasabb = spontán áttérések valószínűbbek. |
 | `EnhancedIdeology.ConversionCertaintyKnock` | Conversion attempt Certainty loss: {0} | Áttérítési kísérlet meggyőződés-vesztesége: {0} |
 | `EnhancedIdeology.ConversionCertaintyKnock.Tip` | When a moral guide wins a conversion debate but doesn't immediately flip the pawn, their certainty is multiplied by this. 1x = an 80%-certain pawn stays at 80%; 0.8x = an 80%-certain pawn drops to 64%. Lower = conversion attempts more impactful. | Ha az erkölcsi vezető megnyeri az áttérítési vitát, de a karakter nem tér át azonnal, a meggyőződésük ezzel szorzódik. 1x = egy 80%-os meggyőződésű karakter 80%-on marad; 0,8x = 80%-ról 64%-ra esik. Alacsonyabb = az áttérítési kísérletek hatásosabbak. |
+| `EnhancedIdeology.ConversionReach` | Conversion reach | Áttérítés hatóköre |
+| `EnhancedIdeology.ConversionReach.Tip` | Which ideoligions a pawn can drift into on their own, or turn to in a crisis of faith. | Mely ideológiákra térhet át egy karakter magától, vagy fordulhat hiterősis idején. |
+| `EnhancedIdeology.ConversionReach.Global` | Global | Globális |
+| `EnhancedIdeology.ConversionReach.Global.Tip` | Every ideoligion in the world is a possible target. | A világ bármely ideológiája lehetséges cél. |
+| `EnhancedIdeology.ConversionReach.Exposure` | Exposure | Kapcsolat |
+| `EnhancedIdeology.ConversionReach.Exposure.Tip` | An ideoligion is a possible target if the colony has had enough contact in the past year: visitors, traders and guests, caravan visits, quests, and comms calls all contribute. Allied factions and map non-hostile pawns always count. | Egy ideológia akkor lehetséges cél, ha a kolóniának az elmúlt évben elég kapcsolata volt vele: látogatók, kereskedők és vendégek, karavánlátogatások, küldetések és rádióhívások mind hozzájárulnak. A szövetséges frakciók és a térképen lévő nem ellenséges személyek mindig számítanak. |
+| `EnhancedIdeology.ConversionReach.Local` | Local only | Csak helyi |
+| `EnhancedIdeology.ConversionReach.Local.Tip` | An ideoligion is a possible target only if held by a non-hostile pawn on the same map or caravan. | Egy ideológia csak akkor lehetséges cél, ha egy nem ellenséges személy ugyanazon a térképen vagy karavánban követi. |
 | `EnhancedIdeology.ConvictionDecayRate` | Conviction decay: {0}/quadrum | Meggyőződés-kopás: {0}/negyed |
 | `EnhancedIdeology.ConvictionDecayRate.Tip` | How much conviction strength precepts lose per quadrum. Precepts linked to a trait drift toward the trait's stance instead. Note that 100% conviction is at a precept average of 20, max is 50. Higher = stronger need for reinforcing beliefs. | Mennyit veszítenek az előírások meggyőződés-erősségéből negyed évenként. A jellemvonáshoz kötött előírások ehelyett a jellemvonás álláspontja felé sodródnak. Megjegyzés: 100%-os meggyőződés egy 20-as előírás-átlagot jelent, a maximum 50. Magasabb = erősebb igény a hittételek megerősítésére. |
 | `EnhancedIdeology.PreceptOppositionScale` | Opposite-stance opposition: {0} | Ellentétes álláspont ellenállása: {0} |
@@ -155,6 +163,8 @@
 | `EnhancedIdeology.PawnOptionToolTip.FromMemesAndPrecepts` | From memes and precepts: {0} | Mémekből és előírásokból: {0} |
 | `EnhancedIdeology.PawnOptionToolTip.FromPersonalBeliefs` | From personal beliefs: {0} | Személyes meggyőződésből: {0} |
 | `EnhancedIdeology.PawnOptionToolTip.FromInterpersonalRelationships` | From interpersonal relationships: {0} | Személyközi kapcsolatokból: {0} |
+| `EnhancedIdeology.Unreachable.NoContact` | Too little contact with this ideoligion in the past year to convert to it (contact {0}, needs more than {1}). | Túl kevés kapcsolat ezzel az ideológiával az elmúlt évben az áttéréshez (kapcsolat {0}, több mint {1} kell). |
+| `EnhancedIdeology.Unreachable.NotLocal` | Nobody nearby holds this ideoligion, so it is not a conversion target. | A közelben senki sem követi ezt az ideológiát, így nem áttérési cél. |
 
 ## Keyed/TabSocial.xml
 

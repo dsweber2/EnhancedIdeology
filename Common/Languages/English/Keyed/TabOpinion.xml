@@ -18,4 +18,6 @@
   <EnhancedIdeology.PawnOptionToolTip.FromMemesAndPrecepts>From memes and precepts: {0}</EnhancedIdeology.PawnOptionToolTip.FromMemesAndPrecepts>
   <EnhancedIdeology.PawnOptionToolTip.FromPersonalBeliefs>From personal beliefs: {0}</EnhancedIdeology.PawnOptionToolTip.FromPersonalBeliefs>
   <EnhancedIdeology.PawnOptionToolTip.FromInterpersonalRelationships>From interpersonal relationships: {0}</EnhancedIdeology.PawnOptionToolTip.FromInterpersonalRelationships>
+  <EnhancedIdeology.Unreachable.NoContact>Too little contact with this ideoligion in the past year to convert to it (contact {0}, needs more than {1}).</EnhancedIdeology.Unreachable.NoContact>
+  <EnhancedIdeology.Unreachable.NotLocal>Nobody nearby holds this ideoligion, so it is not a conversion target.</EnhancedIdeology.Unreachable.NotLocal>
 </LanguageData>

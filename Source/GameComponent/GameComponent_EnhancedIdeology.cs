@@ -36,6 +36,8 @@ internal sealed partial class GameComponent_EnhancedIdeology(Game game) : GameCo
 
     public PawnIdeoTracker PawnTracker { get; } = new();
     public IdeoPawnTracker IdeoTracker { get; } = new();
+    internal IdeoContactLog Contacts { get; } = new();
+    internal IdeoPresence Presence { get; } = new();
 
     // Ladders as they were when the loaded game was saved; null for a new game or a save made before ladders were
     // saved. Components load before the world and maps, so this is set before any pawn stance is remapped.
@@ -51,6 +53,7 @@ internal sealed partial class GameComponent_EnhancedIdeology(Game game) : GameCo
             _savedLadders = LadderMigration.CaptureAll();
         }
         Scribe_Collections.Look(ref _savedLadders!, "savedLadders", LookMode.Value, LookMode.Deep);
+        Contacts.ExposeData();
     }
 
     // Set so that an offset of 8 at default

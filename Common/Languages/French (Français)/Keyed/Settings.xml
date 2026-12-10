@@ -23,6 +23,14 @@
   <EnhancedIdeology.ConversionPace.Tip>Vitesse à laquelle les colons abandonnent d'eux-mêmes une foi mal adaptée, par rapport au défaut. Plus élevé = conversions spontanées plus fréquentes.</EnhancedIdeology.ConversionPace.Tip>
   <EnhancedIdeology.ConversionCertaintyKnock>Perte de certitude lors d'une tentative de conversion : {0}</EnhancedIdeology.ConversionCertaintyKnock>
   <EnhancedIdeology.ConversionCertaintyKnock.Tip>Quand un guide moral remporte un débat de conversion sans convertir immédiatement, la certitude est multipliée par cette valeur. 1x = un colon à 80% reste à 80% ; 0,8x = il tombe à 64%. Plus bas = tentatives plus percutantes.</EnhancedIdeology.ConversionCertaintyKnock.Tip>
+  <EnhancedIdeology.ConversionReach>Portée de conversion</EnhancedIdeology.ConversionReach>
+  <EnhancedIdeology.ConversionReach.Tip>Les idéoligions vers lesquelles un colon peut glisser de lui-même, ou se tourner lors d'une crise de foi.</EnhancedIdeology.ConversionReach.Tip>
+  <EnhancedIdeology.ConversionReach.Global>Globale</EnhancedIdeology.ConversionReach.Global>
+  <EnhancedIdeology.ConversionReach.Global.Tip>Toute idéoligion du monde est une cible possible.</EnhancedIdeology.ConversionReach.Global.Tip>
+  <EnhancedIdeology.ConversionReach.Exposure>Exposition</EnhancedIdeology.ConversionReach.Exposure>
+  <EnhancedIdeology.ConversionReach.Exposure.Tip>Une idéoligion est une cible possible si la colonie a eu assez de contacts avec elle au cours de l'année écoulée : visiteurs, marchands et invités, visites en caravane, quêtes et appels radio y contribuent tous. Les factions alliées et les personnes non hostiles sur la carte comptent toujours.</EnhancedIdeology.ConversionReach.Exposure.Tip>
+  <EnhancedIdeology.ConversionReach.Local>Locale uniquement</EnhancedIdeology.ConversionReach.Local>
+  <EnhancedIdeology.ConversionReach.Local.Tip>Une idéoligion n'est une cible possible que si une personne non hostile sur la même carte ou dans la même caravane la suit.</EnhancedIdeology.ConversionReach.Local.Tip>
   <EnhancedIdeology.ConvictionDecayRate>Déclin de la conviction : {0}/saison</EnhancedIdeology.ConvictionDecayRate>
   <EnhancedIdeology.ConvictionDecayRate.Tip>Perte de conviction des préceptes par saison. Les préceptes liés à un trait dérivent plutôt vers la position de ce trait. Notez que 100% de conviction correspond à une moyenne de précepte de 20, le maximum étant 50. Plus élevé = besoin plus fort de renforcer les croyances.</EnhancedIdeology.ConvictionDecayRate.Tip>
   <EnhancedIdeology.PreceptOppositionScale>Opposition à la stance adverse : {0}</EnhancedIdeology.PreceptOppositionScale>

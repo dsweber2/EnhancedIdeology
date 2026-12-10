@@ -111,6 +111,14 @@
 | `EnhancedIdeology.ConversionPace.Tip` | How quickly pawns abandon a poorly-fitting faith on their own, relative to default. Higher = spontaneous conversions are more likely. | Jak szybko piony same porzucają słabo pasującą wiarę, względem wartości domyślnej. Wyższe = spontaniczne nawrócenia są częstsze. |
 | `EnhancedIdeology.ConversionCertaintyKnock` | Conversion attempt Certainty loss: {0} | Utrata pewności przy próbie nawrócenia: {0} |
 | `EnhancedIdeology.ConversionCertaintyKnock.Tip` | When a moral guide wins a conversion debate but doesn't immediately flip the pawn, their certainty is multiplied by this. 1x = an 80%-certain pawn stays at 80%; 0.8x = an 80%-certain pawn drops to 64%. Lower = conversion attempts more impactful. | Gdy przewodnik moralny wygra debatę nawrócenia, ale pion natychmiast nie zmienia wiary, jego pewność jest mnożona przez tę wartość. 1x = pion o 80% pewności pozostaje na 80%; 0,8x = spada do 64%. Niższe = próby nawrócenia mają większy efekt. |
+| `EnhancedIdeology.ConversionReach` | Conversion reach | Zasięg nawrócenia |
+| `EnhancedIdeology.ConversionReach.Tip` | Which ideoligions a pawn can drift into on their own, or turn to in a crisis of faith. | Na które ideologie pion może sam przejść lub zwrócić się ku nim w kryzysie wiary. |
+| `EnhancedIdeology.ConversionReach.Global` | Global | Globalny |
+| `EnhancedIdeology.ConversionReach.Global.Tip` | Every ideoligion in the world is a possible target. | Każda ideologia na świecie jest możliwym celem. |
+| `EnhancedIdeology.ConversionReach.Exposure` | Exposure | Kontakt |
+| `EnhancedIdeology.ConversionReach.Exposure.Tip` | An ideoligion is a possible target if the colony has had enough contact in the past year: visitors, traders and guests, caravan visits, quests, and comms calls all contribute. Allied factions and map non-hostile pawns always count. | Ideologia jest możliwym celem, jeśli kolonia miała z nią wystarczająco dużo kontaktu w ciągu ostatniego roku: odwiedzający, handlarze i goście, wizyty karawan, zadania i rozmowy radiowe — wszystko się liczy. Sojusznicze frakcje i niewrogie osoby na mapie liczą się zawsze. |
+| `EnhancedIdeology.ConversionReach.Local` | Local only | Tylko lokalnie |
+| `EnhancedIdeology.ConversionReach.Local.Tip` | An ideoligion is a possible target only if held by a non-hostile pawn on the same map or caravan. | Ideologia jest możliwym celem tylko wtedy, gdy wyznaje ją niewroga osoba na tej samej mapie lub w tej samej karawanie. |
 | `EnhancedIdeology.ConvictionDecayRate` | Conviction decay: {0}/quadrum | Zanik przekonań: {0}/kwartał |
 | `EnhancedIdeology.ConvictionDecayRate.Tip` | How much conviction strength precepts lose per quadrum. Precepts linked to a trait drift toward the trait's stance instead. Note that 100% conviction is at a precept average of 20, max is 50. Higher = stronger need for reinforcing beliefs. | O ile zmniejsza się siła przekonań zasad na kwartał. Zasady powiązane z cechą dryfują zamiast tego ku stanowisku tej cechy. 100% przekonań odpowiada średniej zasady wynoszącej 20, maksimum to 50. Wyższe = większa potrzeba umacniania wiary. |
 | `EnhancedIdeology.PreceptOppositionScale` | Opposite-stance opposition: {0} | Sprzeciw wobec przeciwnej postawy: {0} |
@@ -155,6 +163,8 @@
 | `EnhancedIdeology.PawnOptionToolTip.FromMemesAndPrecepts` | From memes and precepts: {0} | Z poglądów i zasad: {0} |
 | `EnhancedIdeology.PawnOptionToolTip.FromPersonalBeliefs` | From personal beliefs: {0} | Z osobistych przekonań: {0} |
 | `EnhancedIdeology.PawnOptionToolTip.FromInterpersonalRelationships` | From interpersonal relationships: {0} | Z relacji interpersonalnych: {0} |
+| `EnhancedIdeology.Unreachable.NoContact` | Too little contact with this ideoligion in the past year to convert to it (contact {0}, needs more than {1}). | Za mało kontaktu z tą ideologią w ciągu ostatniego roku, by się na nią nawrócić (kontakt {0}, potrzeba więcej niż {1}). |
+| `EnhancedIdeology.Unreachable.NotLocal` | Nobody nearby holds this ideoligion, so it is not a conversion target. | Nikt w pobliżu nie wyznaje tej ideologii, więc nie jest celem nawrócenia. |
 
 ## Keyed/TabSocial.xml
 

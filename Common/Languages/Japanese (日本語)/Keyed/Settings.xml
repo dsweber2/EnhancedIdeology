@@ -23,6 +23,14 @@
   <EnhancedIdeology.ConversionPace.Tip>ポーンが自発的に合わない信仰を捨てる速さ（デフォルト比）。高いほど自発的な改宗が起こりやすい。</EnhancedIdeology.ConversionPace.Tip>
   <EnhancedIdeology.ConversionCertaintyKnock>改宗試みによる信仰度低下: {0}</EnhancedIdeology.ConversionCertaintyKnock>
   <EnhancedIdeology.ConversionCertaintyKnock.Tip>道徳的指導者が改宗議論に勝ってもポーンがすぐに改宗しない場合、信仰度がこの値で乗算される。1x=80%信仰度のポーンが80%のまま。0.8x=80%が64%に低下。低いほど改宗試みの影響が大きい。</EnhancedIdeology.ConversionCertaintyKnock.Tip>
+  <EnhancedIdeology.ConversionReach>改宗の範囲</EnhancedIdeology.ConversionReach>
+  <EnhancedIdeology.ConversionReach.Tip>ポーンが自然に移る、または信仰の危機の際に頼ることができる思想。</EnhancedIdeology.ConversionReach.Tip>
+  <EnhancedIdeology.ConversionReach.Global>全体</EnhancedIdeology.ConversionReach.Global>
+  <EnhancedIdeology.ConversionReach.Global.Tip>世界のあらゆる思想が対象になり得ます。</EnhancedIdeology.ConversionReach.Global.Tip>
+  <EnhancedIdeology.ConversionReach.Exposure>接触</EnhancedIdeology.ConversionReach.Exposure>
+  <EnhancedIdeology.ConversionReach.Exposure.Tip>過去1年間にコロニーがその思想と十分に接触していれば対象になり得ます。訪問者、商人や客人、キャラバンでの訪問、クエスト、通信での会話がすべて加算されます。同盟勢力とマップ上の非敵対的な人物は常に数えられます。</EnhancedIdeology.ConversionReach.Exposure.Tip>
+  <EnhancedIdeology.ConversionReach.Local>ローカルのみ</EnhancedIdeology.ConversionReach.Local>
+  <EnhancedIdeology.ConversionReach.Local.Tip>同じマップまたは同じキャラバンにいる非敵対的な人物が信仰している場合のみ、その思想が対象になります。</EnhancedIdeology.ConversionReach.Local.Tip>
   <EnhancedIdeology.ConvictionDecayRate>確信の減衰: {0}/節</EnhancedIdeology.ConvictionDecayRate>
   <EnhancedIdeology.ConvictionDecayRate.Tip>戒律が節ごとに失う確信強度。性格に結びついた戒律は、代わりにその性格の立場へと移っていく。100%確信は戒律平均20、最大50。高いほど信条強化の必要性が高まる。</EnhancedIdeology.ConvictionDecayRate.Tip>
   <EnhancedIdeology.PreceptOppositionScale>対立姿勢への反発: {0}</EnhancedIdeology.PreceptOppositionScale>

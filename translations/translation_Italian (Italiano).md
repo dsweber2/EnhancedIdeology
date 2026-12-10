@@ -111,6 +111,14 @@
 | `EnhancedIdeology.ConversionPace.Tip` | How quickly pawns abandon a poorly-fitting faith on their own, relative to default. Higher = spontaneous conversions are more likely. | Quanto velocemente i pedoni abbandonano da soli una fede poco adatta, rispetto all'impostazione predefinita. Più alto = le conversioni spontanee sono più probabili. |
 | `EnhancedIdeology.ConversionCertaintyKnock` | Conversion attempt Certainty loss: {0} | Perdita di certezza per tentativo di conversione: {0} |
 | `EnhancedIdeology.ConversionCertaintyKnock.Tip` | When a moral guide wins a conversion debate but doesn't immediately flip the pawn, their certainty is multiplied by this. 1x = an 80%-certain pawn stays at 80%; 0.8x = an 80%-certain pawn drops to 64%. Lower = conversion attempts more impactful. | Quando una guida morale vince un dibattito di conversione ma non converte immediatamente il pedone, la sua certezza viene moltiplicata per questo valore. 1x = un pedone all'80% di certezza rimane all'80%; 0,8x = scende al 64%. Più basso = i tentativi di conversione sono più incisivi. |
+| `EnhancedIdeology.ConversionReach` | Conversion reach | Portata della conversione |
+| `EnhancedIdeology.ConversionReach.Tip` | Which ideoligions a pawn can drift into on their own, or turn to in a crisis of faith. | Le ideoligioni verso cui un pedone può spostarsi da solo, o a cui rivolgersi in una crisi di fede. |
+| `EnhancedIdeology.ConversionReach.Global` | Global | Globale |
+| `EnhancedIdeology.ConversionReach.Global.Tip` | Every ideoligion in the world is a possible target. | Ogni ideoligione del mondo è un possibile obiettivo. |
+| `EnhancedIdeology.ConversionReach.Exposure` | Exposure | Esposizione |
+| `EnhancedIdeology.ConversionReach.Exposure.Tip` | An ideoligion is a possible target if the colony has had enough contact in the past year: visitors, traders and guests, caravan visits, quests, and comms calls all contribute. Allied factions and map non-hostile pawns always count. | Un'ideoligione è un possibile obiettivo se la colonia ha avuto abbastanza contatti con essa nell'ultimo anno: visitatori, mercanti e ospiti, visite in carovana, missioni e chiamate radio contribuiscono tutti. Le fazioni alleate e le persone non ostili sulla mappa contano sempre. |
+| `EnhancedIdeology.ConversionReach.Local` | Local only | Solo locale |
+| `EnhancedIdeology.ConversionReach.Local.Tip` | An ideoligion is a possible target only if held by a non-hostile pawn on the same map or caravan. | Un'ideoligione è un possibile obiettivo solo se la segue una persona non ostile sulla stessa mappa o nella stessa carovana. |
 | `EnhancedIdeology.ConvictionDecayRate` | Conviction decay: {0}/quadrum | Decadimento della convinzione: {0}/quadro |
 | `EnhancedIdeology.ConvictionDecayRate.Tip` | How much conviction strength precepts lose per quadrum. Precepts linked to a trait drift toward the trait's stance instead. Note that 100% conviction is at a precept average of 20, max is 50. Higher = stronger need for reinforcing beliefs. | Quanta forza di convinzione perdono i precetti per quadro. I precetti legati a un tratto tendono invece verso la posizione del tratto. Nota: 100% di convinzione corrisponde a una media di precetto di 20, massimo 50. Più alto = maggiore necessità di rafforzare le credenze. |
 | `EnhancedIdeology.PreceptOppositionScale` | Opposite-stance opposition: {0} | Opposizione alla posizione contraria: {0} |
@@ -155,6 +163,8 @@
 | `EnhancedIdeology.PawnOptionToolTip.FromMemesAndPrecepts` | From memes and precepts: {0} | Da meme e precetti: {0} |
 | `EnhancedIdeology.PawnOptionToolTip.FromPersonalBeliefs` | From personal beliefs: {0} | Da credenze personali: {0} |
 | `EnhancedIdeology.PawnOptionToolTip.FromInterpersonalRelationships` | From interpersonal relationships: {0} | Da relazioni interpersonali: {0} |
+| `EnhancedIdeology.Unreachable.NoContact` | Too little contact with this ideoligion in the past year to convert to it (contact {0}, needs more than {1}). | Troppo pochi contatti con questa ideoligione nell'ultimo anno per convertirsi (contatto {0}, serve più di {1}). |
+| `EnhancedIdeology.Unreachable.NotLocal` | Nobody nearby holds this ideoligion, so it is not a conversion target. | Nessuno nelle vicinanze segue questa ideoligione, quindi non è un obiettivo di conversione. |
 
 ## Keyed/TabSocial.xml
 

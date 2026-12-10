@@ -111,6 +111,14 @@
 | `EnhancedIdeology.ConversionPace.Tip` | How quickly pawns abandon a poorly-fitting faith on their own, relative to default. Higher = spontaneous conversions are more likely. | ポーンが自発的に合わない信仰を捨てる速さ（デフォルト比）。高いほど自発的な改宗が起こりやすい。 |
 | `EnhancedIdeology.ConversionCertaintyKnock` | Conversion attempt Certainty loss: {0} | 改宗試みによる信仰度低下: {0} |
 | `EnhancedIdeology.ConversionCertaintyKnock.Tip` | When a moral guide wins a conversion debate but doesn't immediately flip the pawn, their certainty is multiplied by this. 1x = an 80%-certain pawn stays at 80%; 0.8x = an 80%-certain pawn drops to 64%. Lower = conversion attempts more impactful. | 道徳的指導者が改宗議論に勝ってもポーンがすぐに改宗しない場合、信仰度がこの値で乗算される。1x=80%信仰度のポーンが80%のまま。0.8x=80%が64%に低下。低いほど改宗試みの影響が大きい。 |
+| `EnhancedIdeology.ConversionReach` | Conversion reach | 改宗の範囲 |
+| `EnhancedIdeology.ConversionReach.Tip` | Which ideoligions a pawn can drift into on their own, or turn to in a crisis of faith. | ポーンが自然に移る、または信仰の危機の際に頼ることができる思想。 |
+| `EnhancedIdeology.ConversionReach.Global` | Global | 全体 |
+| `EnhancedIdeology.ConversionReach.Global.Tip` | Every ideoligion in the world is a possible target. | 世界のあらゆる思想が対象になり得ます。 |
+| `EnhancedIdeology.ConversionReach.Exposure` | Exposure | 接触 |
+| `EnhancedIdeology.ConversionReach.Exposure.Tip` | An ideoligion is a possible target if the colony has had enough contact in the past year: visitors, traders and guests, caravan visits, quests, and comms calls all contribute. Allied factions and map non-hostile pawns always count. | 過去1年間にコロニーがその思想と十分に接触していれば対象になり得ます。訪問者、商人や客人、キャラバンでの訪問、クエスト、通信での会話がすべて加算されます。同盟勢力とマップ上の非敵対的な人物は常に数えられます。 |
+| `EnhancedIdeology.ConversionReach.Local` | Local only | ローカルのみ |
+| `EnhancedIdeology.ConversionReach.Local.Tip` | An ideoligion is a possible target only if held by a non-hostile pawn on the same map or caravan. | 同じマップまたは同じキャラバンにいる非敵対的な人物が信仰している場合のみ、その思想が対象になります。 |
 | `EnhancedIdeology.ConvictionDecayRate` | Conviction decay: {0}/quadrum | 確信の減衰: {0}/節 |
 | `EnhancedIdeology.ConvictionDecayRate.Tip` | How much conviction strength precepts lose per quadrum. Precepts linked to a trait drift toward the trait's stance instead. Note that 100% conviction is at a precept average of 20, max is 50. Higher = stronger need for reinforcing beliefs. | 戒律が節ごとに失う確信強度。性格に結びついた戒律は、代わりにその性格の立場へと移っていく。100%確信は戒律平均20、最大50。高いほど信条強化の必要性が高まる。 |
 | `EnhancedIdeology.PreceptOppositionScale` | Opposite-stance opposition: {0} | 対立姿勢への反発: {0} |
@@ -155,6 +163,8 @@
 | `EnhancedIdeology.PawnOptionToolTip.FromMemesAndPrecepts` | From memes and precepts: {0} | ミームと戒律から: {0} |
 | `EnhancedIdeology.PawnOptionToolTip.FromPersonalBeliefs` | From personal beliefs: {0} | 個人の信条から: {0} |
 | `EnhancedIdeology.PawnOptionToolTip.FromInterpersonalRelationships` | From interpersonal relationships: {0} | 対人関係から: {0} |
+| `EnhancedIdeology.Unreachable.NoContact` | Too little contact with this ideoligion in the past year to convert to it (contact {0}, needs more than {1}). | 過去1年間のこの思想との接触が少なすぎて改宗できません（接触 {0}、{1} より多く必要）。 |
+| `EnhancedIdeology.Unreachable.NotLocal` | Nobody nearby holds this ideoligion, so it is not a conversion target. | 近くにこの思想を信仰する者がいないため、改宗の対象ではありません。 |
 
 ## Keyed/TabSocial.xml
 

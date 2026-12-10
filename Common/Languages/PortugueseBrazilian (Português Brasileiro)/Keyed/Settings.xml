@@ -23,6 +23,14 @@
   <EnhancedIdeology.ConversionPace.Tip>Quão rapidamente os colonos abandonam uma fé mal adequada por conta própria, em relação ao padrão. Maior = conversões espontâneas são mais prováveis.</EnhancedIdeology.ConversionPace.Tip>
   <EnhancedIdeology.ConversionCertaintyKnock>Perda de certeza por tentativa de conversão: {0}</EnhancedIdeology.ConversionCertaintyKnock>
   <EnhancedIdeology.ConversionCertaintyKnock.Tip>Quando um guia moral vence um debate de conversão mas não converte o colono imediatamente, a certeza dele é multiplicada por isso. 1x = um colono com 80% de certeza permanece em 80%; 0,8x = um colono com 80% cai para 64%. Menor = tentativas de conversão mais impactantes.</EnhancedIdeology.ConversionCertaintyKnock.Tip>
+  <EnhancedIdeology.ConversionReach>Alcance de conversão</EnhancedIdeology.ConversionReach>
+  <EnhancedIdeology.ConversionReach.Tip>Para quais ideologias um colono pode migrar por conta própria, ou recorrer numa crise de fé.</EnhancedIdeology.ConversionReach.Tip>
+  <EnhancedIdeology.ConversionReach.Global>Global</EnhancedIdeology.ConversionReach.Global>
+  <EnhancedIdeology.ConversionReach.Global.Tip>Qualquer ideologia do mundo é um alvo possível.</EnhancedIdeology.ConversionReach.Global.Tip>
+  <EnhancedIdeology.ConversionReach.Exposure>Exposição</EnhancedIdeology.ConversionReach.Exposure>
+  <EnhancedIdeology.ConversionReach.Exposure.Tip>Uma ideologia é um alvo possível se a colônia teve contato suficiente com ela no último ano: visitantes, comerciantes e hóspedes, visitas de caravana, missões e chamadas de rádio contribuem. Facções aliadas e pessoas não hostis no mapa sempre contam.</EnhancedIdeology.ConversionReach.Exposure.Tip>
+  <EnhancedIdeology.ConversionReach.Local>Apenas local</EnhancedIdeology.ConversionReach.Local>
+  <EnhancedIdeology.ConversionReach.Local.Tip>Uma ideologia só é um alvo possível se uma pessoa não hostil no mesmo mapa ou caravana a seguir.</EnhancedIdeology.ConversionReach.Local.Tip>
   <EnhancedIdeology.ConvictionDecayRate>Decaimento de convicção: {0}/trimestre</EnhancedIdeology.ConvictionDecayRate>
   <EnhancedIdeology.ConvictionDecayRate.Tip>Quanto de força de convicção os preceitos perdem por trimestre. Preceitos ligados a um traço tendem, em vez disso, à posição do traço. Note que 100% de convicção está em uma média de preceito de 20, máximo é 50. Maior = necessidade mais forte de reforçar crenças.</EnhancedIdeology.ConvictionDecayRate.Tip>
   <EnhancedIdeology.PreceptOppositionScale>Oposição a postura contrária: {0}</EnhancedIdeology.PreceptOppositionScale>

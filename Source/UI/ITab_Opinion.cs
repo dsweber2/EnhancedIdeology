@@ -8,6 +8,12 @@ internal sealed class ITab_Opinion : ITab
         labelKey = "EnhancedIdeology.TabOpinion";
     }
 
+    public override void OnOpen()
+    {
+        base.OnOpen();
+        OpinionCard.Notify_Opened();
+    }
+
     protected override void FillTab()
     {
         var card = new OpinionCard(SelPawn);

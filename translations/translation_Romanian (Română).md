@@ -111,6 +111,14 @@
 | `EnhancedIdeology.ConversionPace.Tip` | How quickly pawns abandon a poorly-fitting faith on their own, relative to default. Higher = spontaneous conversions are more likely. | Cât de repede abandonează personajele de la sine o credință nepotrivită, față de implicit. Mai mare = conversii spontane mai probabile. |
 | `EnhancedIdeology.ConversionCertaintyKnock` | Conversion attempt Certainty loss: {0} | Pierdere certitudine la tentativă de conversie: {0} |
 | `EnhancedIdeology.ConversionCertaintyKnock.Tip` | When a moral guide wins a conversion debate but doesn't immediately flip the pawn, their certainty is multiplied by this. 1x = an 80%-certain pawn stays at 80%; 0.8x = an 80%-certain pawn drops to 64%. Lower = conversion attempts more impactful. | Când un ghid moral câștigă o dezbatere de conversie fără a converti imediat personajul, certitudinea acestuia este înmulțită cu aceasta. 1x = un personaj cu 80% certitudine rămâne la 80%; 0,8x = un personaj cu 80% certitudine scade la 64%. Mai mic = tentative de conversie mai impactante. |
+| `EnhancedIdeology.ConversionReach` | Conversion reach | Raza de conversie |
+| `EnhancedIdeology.ConversionReach.Tip` | Which ideoligions a pawn can drift into on their own, or turn to in a crisis of faith. | Spre ce ideoligionuri poate trece un personaj de la sine, sau la care se poate întoarce într-o criză de credință. |
+| `EnhancedIdeology.ConversionReach.Global` | Global | Global |
+| `EnhancedIdeology.ConversionReach.Global.Tip` | Every ideoligion in the world is a possible target. | Orice ideoligion din lume este o țintă posibilă. |
+| `EnhancedIdeology.ConversionReach.Exposure` | Exposure | Expunere |
+| `EnhancedIdeology.ConversionReach.Exposure.Tip` | An ideoligion is a possible target if the colony has had enough contact in the past year: visitors, traders and guests, caravan visits, quests, and comms calls all contribute. Allied factions and map non-hostile pawns always count. | Un ideoligion este o țintă posibilă dacă colonia a avut suficient contact cu el în ultimul an: vizitatorii, negustorii și oaspeții, vizitele cu caravana, misiunile și apelurile radio contribuie toate. Facțiunile aliate și persoanele neostile de pe hartă contează mereu. |
+| `EnhancedIdeology.ConversionReach.Local` | Local only | Doar local |
+| `EnhancedIdeology.ConversionReach.Local.Tip` | An ideoligion is a possible target only if held by a non-hostile pawn on the same map or caravan. | Un ideoligion este o țintă posibilă doar dacă îl urmează o persoană neostilă de pe aceeași hartă sau din aceeași caravană. |
 | `EnhancedIdeology.ConvictionDecayRate` | Conviction decay: {0}/quadrum | Degradare convingere: {0}/quadrum |
 | `EnhancedIdeology.ConvictionDecayRate.Tip` | How much conviction strength precepts lose per quadrum. Precepts linked to a trait drift toward the trait's stance instead. Note that 100% conviction is at a precept average of 20, max is 50. Higher = stronger need for reinforcing beliefs. | Cât de multă putere a convingerii pierd preceptele pe quadrum. Preceptele legate de o trăsătură derivă în schimb spre poziția trăsăturii. Rețineți că 100% convingere corespunde unei medii de precepte de 20, maximum este 50. Mai mare = nevoie mai puternică de a întări credințele. |
 | `EnhancedIdeology.PreceptOppositionScale` | Opposite-stance opposition: {0} | Opoziție față de poziție opusă: {0} |
@@ -155,6 +163,8 @@
 | `EnhancedIdeology.PawnOptionToolTip.FromMemesAndPrecepts` | From memes and precepts: {0} | Din meme și precepte: {0} |
 | `EnhancedIdeology.PawnOptionToolTip.FromPersonalBeliefs` | From personal beliefs: {0} | Din credințe personale: {0} |
 | `EnhancedIdeology.PawnOptionToolTip.FromInterpersonalRelationships` | From interpersonal relationships: {0} | Din relații interpersonale: {0} |
+| `EnhancedIdeology.Unreachable.NoContact` | Too little contact with this ideoligion in the past year to convert to it (contact {0}, needs more than {1}). | Prea puțin contact cu acest ideoligion în ultimul an pentru a se converti la el (contact {0}, este nevoie de mai mult de {1}). |
+| `EnhancedIdeology.Unreachable.NotLocal` | Nobody nearby holds this ideoligion, so it is not a conversion target. | Nimeni din apropiere nu urmează acest ideoligion, deci nu este o țintă de convertire. |
 
 ## Keyed/TabSocial.xml
 

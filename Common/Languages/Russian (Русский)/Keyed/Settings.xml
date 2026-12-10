@@ -23,6 +23,14 @@
   <EnhancedIdeology.ConversionPace.Tip>Насколько быстро персонажи самостоятельно отказываются от плохо подходящей веры относительно стандарта. Выше = спонтанные обращения более вероятны.</EnhancedIdeology.ConversionPace.Tip>
   <EnhancedIdeology.ConversionCertaintyKnock>Потеря уверенности при попытке обращения: {0}</EnhancedIdeology.ConversionCertaintyKnock>
   <EnhancedIdeology.ConversionCertaintyKnock.Tip>Когда моральный наставник побеждает в споре об обращении, но не переворачивает персонажа немедленно, его уверенность умножается на это значение. 1x = персонаж с 80% уверенностью остаётся на 80%; 0.8x = персонаж с 80% падает до 64%. Ниже = попытки обращения более действенны.</EnhancedIdeology.ConversionCertaintyKnock.Tip>
+  <EnhancedIdeology.ConversionReach>Охват обращения</EnhancedIdeology.ConversionReach>
+  <EnhancedIdeology.ConversionReach.Tip>В какие идеолигии персонаж может перейти сам или к каким обратиться во время кризиса веры.</EnhancedIdeology.ConversionReach.Tip>
+  <EnhancedIdeology.ConversionReach.Global>Глобально</EnhancedIdeology.ConversionReach.Global>
+  <EnhancedIdeology.ConversionReach.Global.Tip>Любая идеолигия в мире — возможная цель.</EnhancedIdeology.ConversionReach.Global.Tip>
+  <EnhancedIdeology.ConversionReach.Exposure>Контакт</EnhancedIdeology.ConversionReach.Exposure>
+  <EnhancedIdeology.ConversionReach.Exposure.Tip>Идеолигия — возможная цель, если у колонии был с ней достаточный контакт за последний год: посетители, торговцы и гости, визиты караванов, задания и радиопереговоры — всё это учитывается. Союзные фракции и невраждебные персонажи на карте учитываются всегда.</EnhancedIdeology.ConversionReach.Exposure.Tip>
+  <EnhancedIdeology.ConversionReach.Local>Только локально</EnhancedIdeology.ConversionReach.Local>
+  <EnhancedIdeology.ConversionReach.Local.Tip>Идеолигия — возможная цель, только если её придерживается невраждебный персонаж на той же карте или в том же караване.</EnhancedIdeology.ConversionReach.Local.Tip>
   <EnhancedIdeology.ConvictionDecayRate>Угасание убеждённости: {0}/квартал</EnhancedIdeology.ConvictionDecayRate>
   <EnhancedIdeology.ConvictionDecayRate.Tip>Насколько ослабевает убеждённость в принципах за квартал. Принципы, связанные с чертой характера, вместо этого смещаются к позиции этой черты. Заметьте: 100% убеждённость соответствует среднему значению принципа 20, максимум — 50. Выше = сильнее нужда в подкреплении убеждений.</EnhancedIdeology.ConvictionDecayRate.Tip>
   <EnhancedIdeology.PreceptOppositionScale>Противостояние противоположным позициям: {0}</EnhancedIdeology.PreceptOppositionScale>

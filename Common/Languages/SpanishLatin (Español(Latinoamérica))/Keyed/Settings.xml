@@ -23,6 +23,14 @@
   <EnhancedIdeology.ConversionPace.Tip>Qué tan rápido los peones abandonan una fe que no les cuadra por cuenta propia, relativo al valor predeterminado. Mayor = las conversiones espontáneas son más probables.</EnhancedIdeology.ConversionPace.Tip>
   <EnhancedIdeology.ConversionCertaintyKnock>Pérdida de certeza en intento de conversión: {0}</EnhancedIdeology.ConversionCertaintyKnock>
   <EnhancedIdeology.ConversionCertaintyKnock.Tip>Cuando un guía moral gana un debate de conversión pero no convierte al peón de inmediato, su certeza se multiplica por esto. 1x = un peón con 80% de certeza se queda en 80%; 0.8x = cae a 64%. Menor = los intentos de conversión son más impactantes.</EnhancedIdeology.ConversionCertaintyKnock.Tip>
+  <EnhancedIdeology.ConversionReach>Alcance de conversión</EnhancedIdeology.ConversionReach>
+  <EnhancedIdeology.ConversionReach.Tip>A qué ideoligiones puede pasarse un peón por su cuenta, o a cuáles acudir en una crisis de fe.</EnhancedIdeology.ConversionReach.Tip>
+  <EnhancedIdeology.ConversionReach.Global>Global</EnhancedIdeology.ConversionReach.Global>
+  <EnhancedIdeology.ConversionReach.Global.Tip>Cualquier ideoligión del mundo es un posible objetivo.</EnhancedIdeology.ConversionReach.Global.Tip>
+  <EnhancedIdeology.ConversionReach.Exposure>Exposición</EnhancedIdeology.ConversionReach.Exposure>
+  <EnhancedIdeology.ConversionReach.Exposure.Tip>Una ideoligión es un posible objetivo si la colonia tuvo suficiente contacto con ella en el último año: visitantes, comerciantes e invitados, visitas en caravana, misiones y llamadas por radio contribuyen. Las facciones aliadas y las personas no hostiles en el mapa siempre cuentan.</EnhancedIdeology.ConversionReach.Exposure.Tip>
+  <EnhancedIdeology.ConversionReach.Local>Solo local</EnhancedIdeology.ConversionReach.Local>
+  <EnhancedIdeology.ConversionReach.Local.Tip>Una ideoligión solo es un posible objetivo si la sigue una persona no hostil en el mismo mapa o caravana.</EnhancedIdeology.ConversionReach.Local.Tip>
   <EnhancedIdeology.ConvictionDecayRate>Decaimiento de convicción: {0}/cuadrun</EnhancedIdeology.ConvictionDecayRate>
   <EnhancedIdeology.ConvictionDecayRate.Tip>Cuánta fuerza de convicción pierden los preceptos por cuadrun. Los preceptos vinculados a un rasgo derivan en cambio hacia la postura del rasgo. Nota: 100% de convicción equivale a un promedio de precepto de 20; el máximo es 50. Mayor = mayor necesidad de reforzar las creencias.</EnhancedIdeology.ConvictionDecayRate.Tip>
   <EnhancedIdeology.PreceptOppositionScale>Oposición de postura contraria: {0}</EnhancedIdeology.PreceptOppositionScale>

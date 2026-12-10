@@ -26,6 +26,13 @@ internal sealed class Window_OpinionCard : Window
 
     protected override float Margin => 0f;
 
+    // Before base.PreOpen, which measures InitialSize with the first card.
+    public override void PreOpen()
+    {
+        OpinionCard.Notify_Opened();
+        base.PreOpen();
+    }
+
     public override Vector2 InitialSize
     {
         get

@@ -23,6 +23,14 @@
   <EnhancedIdeology.ConversionPace.Tip>Wie schnell Kolonisten von selbst einen schlecht passenden Glauben aufgeben, relativ zur Standardeinstellung. Höher = spontane Bekehrungen sind wahrscheinlicher.</EnhancedIdeology.ConversionPace.Tip>
   <EnhancedIdeology.ConversionCertaintyKnock>Glaubensverlust bei Bekehrungsversuch: {0}</EnhancedIdeology.ConversionCertaintyKnock>
   <EnhancedIdeology.ConversionCertaintyKnock.Tip>Wenn ein Moralführer eine Bekehrungsdebatte gewinnt, aber den Kolonisten nicht sofort bekehrt, wird dessen Glaube mit diesem Wert multipliziert. 1x = ein Kolonist mit 80% Glaube bleibt bei 80%; 0,8x = er fällt auf 64%. Niedriger = Bekehrungsversuche wirkungsvoller.</EnhancedIdeology.ConversionCertaintyKnock.Tip>
+  <EnhancedIdeology.ConversionReach>Bekehrungsreichweite</EnhancedIdeology.ConversionReach>
+  <EnhancedIdeology.ConversionReach.Tip>Zu welchen Ideologien ein Kolonist von selbst wechseln oder sich in einer Glaubenskrise wenden kann.</EnhancedIdeology.ConversionReach.Tip>
+  <EnhancedIdeology.ConversionReach.Global>Global</EnhancedIdeology.ConversionReach.Global>
+  <EnhancedIdeology.ConversionReach.Global.Tip>Jede Ideologie der Welt ist ein mögliches Ziel.</EnhancedIdeology.ConversionReach.Global.Tip>
+  <EnhancedIdeology.ConversionReach.Exposure>Kontakt</EnhancedIdeology.ConversionReach.Exposure>
+  <EnhancedIdeology.ConversionReach.Exposure.Tip>Eine Ideologie ist ein mögliches Ziel, wenn die Kolonie im vergangenen Jahr genug Kontakt mit ihr hatte: Besucher, Händler und Gäste, Karawanenbesuche, Quests und Funkgespräche tragen alle dazu bei. Verbündete Fraktionen und nicht feindliche Personen auf der Karte zählen immer.</EnhancedIdeology.ConversionReach.Exposure.Tip>
+  <EnhancedIdeology.ConversionReach.Local>Nur lokal</EnhancedIdeology.ConversionReach.Local>
+  <EnhancedIdeology.ConversionReach.Local.Tip>Eine Ideologie ist nur dann ein mögliches Ziel, wenn eine nicht feindliche Person auf derselben Karte oder in derselben Karawane ihr folgt.</EnhancedIdeology.ConversionReach.Local.Tip>
   <EnhancedIdeology.ConvictionDecayRate>Überzeugungsverfall: {0}/Quartal</EnhancedIdeology.ConvictionDecayRate>
   <EnhancedIdeology.ConvictionDecayRate.Tip>Wie stark die Überzeugungsstärke der Gebote pro Quartal abnimmt. Gebote, die mit einem Merkmal verknüpft sind, driften stattdessen zur Haltung des Merkmals. Hinweis: 100% Überzeugung entspricht einem Gebotsdurchschnitt von 20, Maximum ist 50. Höher = stärkerer Bedarf, Überzeugungen zu festigen.</EnhancedIdeology.ConvictionDecayRate.Tip>
   <EnhancedIdeology.PreceptOppositionScale>Entgegengesetzte Haltung: {0}</EnhancedIdeology.PreceptOppositionScale>

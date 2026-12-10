@@ -28,5 +28,6 @@ public abstract class SeededTest
         settings.ConversionCertaintyKnock = 0.8f;
         settings.CrisisThreshold = 0.25f;
         settings.PreceptOppositionScale = 1f;
+        settings.ConversionReachMode = ConversionReachMode.Global;
     }
 }

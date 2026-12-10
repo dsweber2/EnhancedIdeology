@@ -41,6 +41,12 @@ internal sealed class OpinionCard
     private enum StanceSort { ByStrength, ByContributionDesc, ByContributionAsc, ByIssueAsc, ByIssueDesc }
     private static StanceSort stanceSort = StanceSort.ByStrength;
 
+    // The pawn the contact scan last ran for. A host resets it when it opens, so the card rescans on open and on
+    // each change of pawn, not every frame.
+    private static Pawn? scannedFor;
+
+    internal static void Notify_Opened() => scannedFor = null;
+
     private readonly Pawn pawn;
     private readonly IdeoTrackerData data;
     private readonly List<Ideo> ideos;
@@ -64,6 +70,11 @@ internal sealed class OpinionCard
         this.pawn = pawn;
         var comp = Current.Game.GetComponent<GameComponent_EnhancedIdeology>();
         data = comp.PawnTracker.EnsurePawnHasIdeoTracker(pawn);
+        if (pawn != scannedFor)
+        {
+            comp.ScanContacts();
+            scannedFor = pawn;
+        }
 
         // Base opinions first: a recache of them marks the setpoint stale.
         data.RecacheBaseOpinionsIfStale();
@@ -292,8 +303,11 @@ internal sealed class OpinionCard
             if (Mouse.IsOver(iconRect))
                 Widgets.DrawHighlight(iconRect);
             ideo.DrawIcon(iconRect);
+            var unreachableReason = ConversionReach.UnreachableReason(pawn, ideo);
             Text.Anchor = TextAnchor.MiddleLeft;
+            GUI.color = unreachableReason != null ? Color.gray : Color.white;
             Widgets.Label(textRect, ideo.name);
+            GUI.color = Color.white;
             Text.Anchor = TextAnchor.UpperLeft;
 
             // Every bar reserves the marker strip and carries the crisis-of-faith tick (grey while the fill is
@@ -332,6 +346,8 @@ internal sealed class OpinionCard
                     tip += "EnhancedIdeology.PawnOptionToolTip.FromMemesAndPrecepts".Translate(opinionRundown.BaseOpinion.ToStringPercent()) + "\n";
                     tip += "EnhancedIdeology.PawnOptionToolTip.FromPersonalBeliefs".Translate(opinionRundown.PersonalOpinion.ToStringPercent()) + "\n";
                     tip += "EnhancedIdeology.PawnOptionToolTip.FromInterpersonalRelationships".Translate(opinionRundown.RelationshipOpinion.ToStringPercent()) + "\n";
+                    if (unreachableReason != null)
+                        tip += "\n" + unreachableReason + "\n";
                     if (Prefs.DevMode)
                     {
                         tip += "\n== Dev Mode details ==";

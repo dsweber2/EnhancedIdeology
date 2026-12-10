@@ -42,6 +42,7 @@ internal sealed class WITab_Caravan_Opinion : WITab
     public override void OnOpen()
     {
         base.OnOpen();
+        OpinionCard.Notify_Opened();
         EnsureSpecificTabPawnValid();
         specificOpinionTabForPawn ??= Pawns.FirstOrDefault();
     }

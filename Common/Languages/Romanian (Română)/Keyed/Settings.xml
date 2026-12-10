@@ -23,6 +23,14 @@
   <EnhancedIdeology.ConversionPace.Tip>Cât de repede abandonează personajele de la sine o credință nepotrivită, față de implicit. Mai mare = conversii spontane mai probabile.</EnhancedIdeology.ConversionPace.Tip>
   <EnhancedIdeology.ConversionCertaintyKnock>Pierdere certitudine la tentativă de conversie: {0}</EnhancedIdeology.ConversionCertaintyKnock>
   <EnhancedIdeology.ConversionCertaintyKnock.Tip>Când un ghid moral câștigă o dezbatere de conversie fără a converti imediat personajul, certitudinea acestuia este înmulțită cu aceasta. 1x = un personaj cu 80% certitudine rămâne la 80%; 0,8x = un personaj cu 80% certitudine scade la 64%. Mai mic = tentative de conversie mai impactante.</EnhancedIdeology.ConversionCertaintyKnock.Tip>
+  <EnhancedIdeology.ConversionReach>Raza de conversie</EnhancedIdeology.ConversionReach>
+  <EnhancedIdeology.ConversionReach.Tip>Spre ce ideoligionuri poate trece un personaj de la sine, sau la care se poate întoarce într-o criză de credință.</EnhancedIdeology.ConversionReach.Tip>
+  <EnhancedIdeology.ConversionReach.Global>Global</EnhancedIdeology.ConversionReach.Global>
+  <EnhancedIdeology.ConversionReach.Global.Tip>Orice ideoligion din lume este o țintă posibilă.</EnhancedIdeology.ConversionReach.Global.Tip>
+  <EnhancedIdeology.ConversionReach.Exposure>Expunere</EnhancedIdeology.ConversionReach.Exposure>
+  <EnhancedIdeology.ConversionReach.Exposure.Tip>Un ideoligion este o țintă posibilă dacă colonia a avut suficient contact cu el în ultimul an: vizitatorii, negustorii și oaspeții, vizitele cu caravana, misiunile și apelurile radio contribuie toate. Facțiunile aliate și persoanele neostile de pe hartă contează mereu.</EnhancedIdeology.ConversionReach.Exposure.Tip>
+  <EnhancedIdeology.ConversionReach.Local>Doar local</EnhancedIdeology.ConversionReach.Local>
+  <EnhancedIdeology.ConversionReach.Local.Tip>Un ideoligion este o țintă posibilă doar dacă îl urmează o persoană neostilă de pe aceeași hartă sau din aceeași caravană.</EnhancedIdeology.ConversionReach.Local.Tip>
   <EnhancedIdeology.ConvictionDecayRate>Degradare convingere: {0}/quadrum</EnhancedIdeology.ConvictionDecayRate>
   <EnhancedIdeology.ConvictionDecayRate.Tip>Cât de multă putere a convingerii pierd preceptele pe quadrum. Preceptele legate de o trăsătură derivă în schimb spre poziția trăsăturii. Rețineți că 100% convingere corespunde unei medii de precepte de 20, maximum este 50. Mai mare = nevoie mai puternică de a întări credințele.</EnhancedIdeology.ConvictionDecayRate.Tip>
   <EnhancedIdeology.PreceptOppositionScale>Opoziție față de poziție opusă: {0}</EnhancedIdeology.PreceptOppositionScale>

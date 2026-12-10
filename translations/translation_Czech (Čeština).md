@@ -111,6 +111,14 @@
 | `EnhancedIdeology.ConversionPace.Tip` | How quickly pawns abandon a poorly-fitting faith on their own, relative to default. Higher = spontaneous conversions are more likely. | Jak rychle pawni sami opouštějí nevyhovující víru, relativně k výchozí hodnotě. Vyšší = spontánní konverze jsou pravděpodobnější. |
 | `EnhancedIdeology.ConversionCertaintyKnock` | Conversion attempt Certainty loss: {0} | Ztráta jistoty při pokusu o konverzi: {0} |
 | `EnhancedIdeology.ConversionCertaintyKnock.Tip` | When a moral guide wins a conversion debate but doesn't immediately flip the pawn, their certainty is multiplied by this. 1x = an 80%-certain pawn stays at 80%; 0.8x = an 80%-certain pawn drops to 64%. Lower = conversion attempts more impactful. | Když morální průvodce vyhraje konverzní debatu, ale pawn se okamžitě nepřevede, jeho jistota se vynásobí touto hodnotou. 1× = pawn s 80% jistotou zůstane na 80 %; 0,8× = pawn s 80% jistotou klesne na 64 %. Nižší = pokusy o konverzi jsou účinnější. |
+| `EnhancedIdeology.ConversionReach` | Conversion reach | Dosah konverze |
+| `EnhancedIdeology.ConversionReach.Tip` | Which ideoligions a pawn can drift into on their own, or turn to in a crisis of faith. | Ke kterým ideobožstvím může pawn sám přejít nebo se k nim obrátit v krizi víry. |
+| `EnhancedIdeology.ConversionReach.Global` | Global | Globální |
+| `EnhancedIdeology.ConversionReach.Global.Tip` | Every ideoligion in the world is a possible target. | Každé ideobožství na světě je možným cílem. |
+| `EnhancedIdeology.ConversionReach.Exposure` | Exposure | Kontakt |
+| `EnhancedIdeology.ConversionReach.Exposure.Tip` | An ideoligion is a possible target if the colony has had enough contact in the past year: visitors, traders and guests, caravan visits, quests, and comms calls all contribute. Allied factions and map non-hostile pawns always count. | Ideobožství je možným cílem, pokud s ním kolonie měla v uplynulém roce dost kontaktu: přispívají návštěvníci, obchodníci a hosté, návštěvy karavan, úkoly i rádiové hovory. Spojenecké frakce a osoby na mapě, které nejsou nepřátelské, se počítají vždy. |
+| `EnhancedIdeology.ConversionReach.Local` | Local only | Pouze místní |
+| `EnhancedIdeology.ConversionReach.Local.Tip` | An ideoligion is a possible target only if held by a non-hostile pawn on the same map or caravan. | Ideobožství je možným cílem jen tehdy, když ho vyznává osoba, která není nepřátelská, na stejné mapě nebo ve stejné karavaně. |
 | `EnhancedIdeology.ConvictionDecayRate` | Conviction decay: {0}/quadrum | Rozpad přesvědčení: {0}/quadrum |
 | `EnhancedIdeology.ConvictionDecayRate.Tip` | How much conviction strength precepts lose per quadrum. Precepts linked to a trait drift toward the trait's stance instead. Note that 100% conviction is at a precept average of 20, max is 50. Higher = stronger need for reinforcing beliefs. | O kolik síla přesvědčení zásad klesá za quadrum. Zásady spojené s rysem se místo toho posouvají k postoji daného rysu. Pozn.: 100% přesvědčení odpovídá průměru zásad 20, maximum je 50. Vyšší = silnější potřeba posilovat přesvědčení. |
 | `EnhancedIdeology.PreceptOppositionScale` | Opposite-stance opposition: {0} | Odpor k opačnému postoji: {0} |
@@ -155,6 +163,8 @@
 | `EnhancedIdeology.PawnOptionToolTip.FromMemesAndPrecepts` | From memes and precepts: {0} | Z přesvědčení a zásad: {0} |
 | `EnhancedIdeology.PawnOptionToolTip.FromPersonalBeliefs` | From personal beliefs: {0} | Z osobních přesvědčení: {0} |
 | `EnhancedIdeology.PawnOptionToolTip.FromInterpersonalRelationships` | From interpersonal relationships: {0} | Z mezilidských vztahů: {0} |
+| `EnhancedIdeology.Unreachable.NoContact` | Too little contact with this ideoligion in the past year to convert to it (contact {0}, needs more than {1}). | Příliš málo kontaktu s tímto ideobožstvím v uplynulém roce na konverzi (kontakt {0}, je potřeba více než {1}). |
+| `EnhancedIdeology.Unreachable.NotLocal` | Nobody nearby holds this ideoligion, so it is not a conversion target. | Nikdo poblíž toto ideobožství nevyznává, takže není cílem konverze. |
 
 ## Keyed/TabSocial.xml
 

@@ -111,6 +111,14 @@
 | `EnhancedIdeology.ConversionPace.Tip` | How quickly pawns abandon a poorly-fitting faith on their own, relative to default. Higher = spontaneous conversions are more likely. | Velocitat a la qual els peons abandonen espontàniament una fe poc adequada, en relació al valor predeterminat. Més alt = conversions espontànies més probables. |
 | `EnhancedIdeology.ConversionCertaintyKnock` | Conversion attempt Certainty loss: {0} | Pèrdua de certesa per intent de conversió: {0} |
 | `EnhancedIdeology.ConversionCertaintyKnock.Tip` | When a moral guide wins a conversion debate but doesn't immediately flip the pawn, their certainty is multiplied by this. 1x = an 80%-certain pawn stays at 80%; 0.8x = an 80%-certain pawn drops to 64%. Lower = conversion attempts more impactful. | Quan un guia moral guanya un debat de conversió però no canvia el peó immediatament, la seva certesa es multiplica per aquest valor. 1x = un peó amb 80% de certesa es queda al 80%; 0,8x = cau al 64%. Més baix = intents de conversió més impactants. |
+| `EnhancedIdeology.ConversionReach` | Conversion reach | Abast de conversió |
+| `EnhancedIdeology.ConversionReach.Tip` | Which ideoligions a pawn can drift into on their own, or turn to in a crisis of faith. | A quines ideoligions pot passar-se un peó pel seu compte, o a quines pot recórrer en una crisi de fe. |
+| `EnhancedIdeology.ConversionReach.Global` | Global | Global |
+| `EnhancedIdeology.ConversionReach.Global.Tip` | Every ideoligion in the world is a possible target. | Qualsevol ideoligió del món és un objectiu possible. |
+| `EnhancedIdeology.ConversionReach.Exposure` | Exposure | Exposició |
+| `EnhancedIdeology.ConversionReach.Exposure.Tip` | An ideoligion is a possible target if the colony has had enough contact in the past year: visitors, traders and guests, caravan visits, quests, and comms calls all contribute. Allied factions and map non-hostile pawns always count. | Una ideoligió és un objectiu possible si la colònia ha tingut prou contacte amb ella durant l'últim any: visitants, comerciants i convidats, visites en caravana, missions i trucades per ràdio hi contribueixen. Les faccions aliades i les persones no hostils al mapa sempre compten. |
+| `EnhancedIdeology.ConversionReach.Local` | Local only | Només local |
+| `EnhancedIdeology.ConversionReach.Local.Tip` | An ideoligion is a possible target only if held by a non-hostile pawn on the same map or caravan. | Una ideoligió només és un objectiu possible si la segueix una persona no hostil al mateix mapa o caravana. |
 | `EnhancedIdeology.ConvictionDecayRate` | Conviction decay: {0}/quadrum | Decaïment de la convicció: {0}/quàdrum |
 | `EnhancedIdeology.ConvictionDecayRate.Tip` | How much conviction strength precepts lose per quadrum. Precepts linked to a trait drift toward the trait's stance instead. Note that 100% conviction is at a precept average of 20, max is 50. Higher = stronger need for reinforcing beliefs. | Quanta força de convicció perden els preceptes per quàdrum. Els preceptes vinculats a un tret deriven en canvi cap a la postura del tret. Nota: el 100% de convicció correspon a una mitjana de preceptes de 20; el màxim és 50. Més alt = necessitat més forta de reforçar les creences. |
 | `EnhancedIdeology.PreceptOppositionScale` | Opposite-stance opposition: {0} | Oposició a la postura contrària: {0} |
@@ -155,6 +163,8 @@
 | `EnhancedIdeology.PawnOptionToolTip.FromMemesAndPrecepts` | From memes and precepts: {0} | De mems i preceptes: {0} |
 | `EnhancedIdeology.PawnOptionToolTip.FromPersonalBeliefs` | From personal beliefs: {0} | De creences personals: {0} |
 | `EnhancedIdeology.PawnOptionToolTip.FromInterpersonalRelationships` | From interpersonal relationships: {0} | De relacions interpersonals: {0} |
+| `EnhancedIdeology.Unreachable.NoContact` | Too little contact with this ideoligion in the past year to convert to it (contact {0}, needs more than {1}). | Massa poc contacte amb aquesta ideoligió durant l'últim any per convertir-s'hi (contacte {0}, cal més de {1}). |
+| `EnhancedIdeology.Unreachable.NotLocal` | Nobody nearby holds this ideoligion, so it is not a conversion target. | Ningú a prop segueix aquesta ideoligió, així que no és un objectiu de conversió. |
 
 ## Keyed/TabSocial.xml
 

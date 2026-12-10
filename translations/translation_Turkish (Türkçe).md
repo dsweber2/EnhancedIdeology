@@ -111,6 +111,14 @@
 | `EnhancedIdeology.ConversionPace.Tip` | How quickly pawns abandon a poorly-fitting faith on their own, relative to default. Higher = spontaneous conversions are more likely. | Karakterlerin uymayan bir inancı kendi kendine ne kadar hızlı terk ettiği, varsayılana göre. Yüksek değer = kendiliğinden ihtidâlar daha olası. |
 | `EnhancedIdeology.ConversionCertaintyKnock` | Conversion attempt Certainty loss: {0} | İhtidâ girişiminde iman kaybı: {0} |
 | `EnhancedIdeology.ConversionCertaintyKnock.Tip` | When a moral guide wins a conversion debate but doesn't immediately flip the pawn, their certainty is multiplied by this. 1x = an 80%-certain pawn stays at 80%; 0.8x = an 80%-certain pawn drops to 64%. Lower = conversion attempts more impactful. | Ahlak rehberi bir ihtidâ tartışmasını kazandığında ama karakteri hemen döndüremediğinde, karakterin imanı bununla çarpılır. 1x = %80 imanlı karakter %80'de kalır; 0.8x = %80 imanlı karakter %64'e düşer. Düşük değer = ihtidâ girişimleri daha etkili. |
+| `EnhancedIdeology.ConversionReach` | Conversion reach | İhtidâ menzili |
+| `EnhancedIdeology.ConversionReach.Tip` | Which ideoligions a pawn can drift into on their own, or turn to in a crisis of faith. | Bir karakterin kendiliğinden geçebileceği ya da iman krizinde yöneleceği ideodinler. |
+| `EnhancedIdeology.ConversionReach.Global` | Global | Küresel |
+| `EnhancedIdeology.ConversionReach.Global.Tip` | Every ideoligion in the world is a possible target. | Dünyadaki her ideodin olası bir hedeftir. |
+| `EnhancedIdeology.ConversionReach.Exposure` | Exposure | Temas |
+| `EnhancedIdeology.ConversionReach.Exposure.Tip` | An ideoligion is a possible target if the colony has had enough contact in the past year: visitors, traders and guests, caravan visits, quests, and comms calls all contribute. Allied factions and map non-hostile pawns always count. | Koloni geçen yıl bir ideodinle yeterince temas ettiyse o ideodin olası bir hedeftir: ziyaretçiler, tüccarlar ve misafirler, kervan ziyaretleri, görevler ve telsiz görüşmeleri katkıda bulunur. Müttefik fraksiyonlar ve haritadaki düşman olmayan kişiler her zaman sayılır. |
+| `EnhancedIdeology.ConversionReach.Local` | Local only | Yalnızca yerel |
+| `EnhancedIdeology.ConversionReach.Local.Tip` | An ideoligion is a possible target only if held by a non-hostile pawn on the same map or caravan. | Bir ideodin, yalnızca aynı haritada veya kervanda düşman olmayan bir kişi ona bağlıysa olası bir hedeftir. |
 | `EnhancedIdeology.ConvictionDecayRate` | Conviction decay: {0}/quadrum | İnanç bozunması: {0}/çeyrek |
 | `EnhancedIdeology.ConvictionDecayRate.Tip` | How much conviction strength precepts lose per quadrum. Precepts linked to a trait drift toward the trait's stance instead. Note that 100% conviction is at a precept average of 20, max is 50. Higher = stronger need for reinforcing beliefs. | Öğretilerin her çeyrekte ne kadar inanç gücü kaybedeceği. Bir kişisel özelliğe bağlı öğretiler bunun yerine o özelliğin tutumuna doğru kayar. %100 inancın öğreti ortalaması 20 olduğunu, maksimumun 50 olduğunu unutmayın. Yüksek değer = inançları pekiştirme ihtiyacı daha güçlü. |
 | `EnhancedIdeology.PreceptOppositionScale` | Opposite-stance opposition: {0} | Karşıt tutum muhalefeti: {0} |
@@ -155,6 +163,8 @@
 | `EnhancedIdeology.PawnOptionToolTip.FromMemesAndPrecepts` | From memes and precepts: {0} | İlkeler ve öğretilerden: {0} |
 | `EnhancedIdeology.PawnOptionToolTip.FromPersonalBeliefs` | From personal beliefs: {0} | Kişisel inançlardan: {0} |
 | `EnhancedIdeology.PawnOptionToolTip.FromInterpersonalRelationships` | From interpersonal relationships: {0} | Kişilerarası ilişkilerden: {0} |
+| `EnhancedIdeology.Unreachable.NoContact` | Too little contact with this ideoligion in the past year to convert to it (contact {0}, needs more than {1}). | Geçen yıl bu ideodinle ihtidâ için çok az temas oldu (temas {0}, {1} değerinden fazlası gerekir). |
+| `EnhancedIdeology.Unreachable.NotLocal` | Nobody nearby holds this ideoligion, so it is not a conversion target. | Yakınlarda bu ideodine bağlı kimse yok, bu yüzden ihtidâ hedefi değil. |
 
 ## Keyed/TabSocial.xml
 

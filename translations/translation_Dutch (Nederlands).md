@@ -111,6 +111,14 @@
 | `EnhancedIdeology.ConversionPace.Tip` | How quickly pawns abandon a poorly-fitting faith on their own, relative to default. Higher = spontaneous conversions are more likely. | Hoe snel pionnen vanzelf een slecht passend geloof verlaten, ten opzichte van de standaardwaarde. Hoger = spontane bekeringen zijn waarschijnlijker. |
 | `EnhancedIdeology.ConversionCertaintyKnock` | Conversion attempt Certainty loss: {0} | Zekerheidsverlies bij bekeringspoging: {0} |
 | `EnhancedIdeology.ConversionCertaintyKnock.Tip` | When a moral guide wins a conversion debate but doesn't immediately flip the pawn, their certainty is multiplied by this. 1x = an 80%-certain pawn stays at 80%; 0.8x = an 80%-certain pawn drops to 64%. Lower = conversion attempts more impactful. | Wanneer een morele gids een bekeringsdebat wint maar de pion niet direct bekeert, wordt diens zekerheid hiermee vermenigvuldigd. 1x = een pion met 80% zekerheid blijft op 80%; 0,8x = een pion met 80% zekerheid daalt naar 64%. Lager = bekeringspogingen hebben meer impact. |
+| `EnhancedIdeology.ConversionReach` | Conversion reach | Bekeringsbereik |
+| `EnhancedIdeology.ConversionReach.Tip` | Which ideoligions a pawn can drift into on their own, or turn to in a crisis of faith. | Naar welke ideoligieën een pion uit zichzelf kan overstappen, of zich in een geloofskrisis kan wenden. |
+| `EnhancedIdeology.ConversionReach.Global` | Global | Globaal |
+| `EnhancedIdeology.ConversionReach.Global.Tip` | Every ideoligion in the world is a possible target. | Elke ideoligie in de wereld is een mogelijk doel. |
+| `EnhancedIdeology.ConversionReach.Exposure` | Exposure | Contact |
+| `EnhancedIdeology.ConversionReach.Exposure.Tip` | An ideoligion is a possible target if the colony has had enough contact in the past year: visitors, traders and guests, caravan visits, quests, and comms calls all contribute. Allied factions and map non-hostile pawns always count. | Een ideoligie is een mogelijk doel als de kolonie het afgelopen jaar genoeg contact ermee heeft gehad: bezoekers, handelaren en gasten, karavaanbezoeken, missies en radiogesprekken dragen allemaal bij. Bondgenoot-facties en niet-vijandige personen op de kaart tellen altijd. |
+| `EnhancedIdeology.ConversionReach.Local` | Local only | Alleen lokaal |
+| `EnhancedIdeology.ConversionReach.Local.Tip` | An ideoligion is a possible target only if held by a non-hostile pawn on the same map or caravan. | Een ideoligie is alleen een mogelijk doel als een niet-vijandige persoon op dezelfde kaart of in dezelfde karavaan haar aanhangt. |
 | `EnhancedIdeology.ConvictionDecayRate` | Conviction decay: {0}/quadrum | Overtuigingsafname: {0}/quadrum |
 | `EnhancedIdeology.ConvictionDecayRate.Tip` | How much conviction strength precepts lose per quadrum. Precepts linked to a trait drift toward the trait's stance instead. Note that 100% conviction is at a precept average of 20, max is 50. Higher = stronger need for reinforcing beliefs. | Hoeveel overtuigingskracht leefregels per quadrum verliezen. Leefregels die aan een eigenschap gekoppeld zijn, drijven in plaats daarvan naar de houding van die eigenschap. Merk op dat 100% overtuiging overeenkomt met een leefregelsgemiddelde van 20; maximum is 50. Hoger = grotere behoefte om overtuigingen te versterken. |
 | `EnhancedIdeology.PreceptOppositionScale` | Opposite-stance opposition: {0} | Tegengesteld-standpunt verzet: {0} |
@@ -155,6 +163,8 @@
 | `EnhancedIdeology.PawnOptionToolTip.FromMemesAndPrecepts` | From memes and precepts: {0} | Van geloofsprincipes en leefregels: {0} |
 | `EnhancedIdeology.PawnOptionToolTip.FromPersonalBeliefs` | From personal beliefs: {0} | Van persoonlijke overtuigingen: {0} |
 | `EnhancedIdeology.PawnOptionToolTip.FromInterpersonalRelationships` | From interpersonal relationships: {0} | Van onderlinge relaties: {0} |
+| `EnhancedIdeology.Unreachable.NoContact` | Too little contact with this ideoligion in the past year to convert to it (contact {0}, needs more than {1}). | Te weinig contact met deze ideoligie het afgelopen jaar om je ertoe te bekeren (contact {0}, nodig meer dan {1}). |
+| `EnhancedIdeology.Unreachable.NotLocal` | Nobody nearby holds this ideoligion, so it is not a conversion target. | Niemand in de buurt hangt deze ideoligie aan, dus het is geen bekeringsdoel. |
 
 ## Keyed/TabSocial.xml
 
