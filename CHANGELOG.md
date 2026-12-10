@@ -7,6 +7,8 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+## [1.4.0] - 2026-12-09
+
 ### Added
 - Conversion reach setting: pawns can only drift into, or turn to in a crisis, faiths they have met. Exposure (default) needs allies, someone on the map, or enough positive contact in the past year (visitors, traders, caravan visits, quests, comms calls); Local only needs someone on the map; Global keeps the old behaviour. Debates, rituals and the Convert ability are not limited.
 - The opinion card greys out faiths a pawn cannot convert to and says why.
