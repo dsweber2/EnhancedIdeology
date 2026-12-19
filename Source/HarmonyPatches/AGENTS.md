@@ -19,7 +19,7 @@ Harmony patches on vanilla entry points. Each file patches one or a small cluste
 - `TraitSet_TraitAdded.cs` / `TraitSet_TraitRemoved.cs` — invalidate `OpinionCache` on trait change
 
 **Conversion / ritual reroutes:**
-- `RitualOutcomeEffectWorker_Conversion_Reroute.cs` — transpiler replacing vanilla ritual conversion with `CheckConversion`
+- `RitualOutcomeEffectWorker_Conversion_Reroute.cs` — transpiler replacing vanilla's certainty offset with `Rituals/ConversionRitual.Apply`
 - `RitualOutcomeEffectWorker_Speech_Reroute.cs` — same for speech ritual
 - `CompAbilityEffect_Convert_Reroute.cs` — replaces ability conversion with EB path; also patches tooltip
 - `CompAbilityEffect_Reassure_Reroute.cs` — replaces ability reassure with `AbilityReassure.Resolve`; also patches validity check and tooltip

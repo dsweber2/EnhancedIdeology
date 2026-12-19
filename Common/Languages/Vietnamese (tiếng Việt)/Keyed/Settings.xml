@@ -22,7 +22,7 @@
   <EnhancedIdeology.ConversionPace>Tốc độ cải đạo: {0}</EnhancedIdeology.ConversionPace>
   <EnhancedIdeology.ConversionPace.Tip>Tốc độ nhân vật tự bỏ tín ngưỡng không phù hợp, so với mặc định. Cao hơn = cải đạo tự phát có nhiều khả năng xảy ra hơn.</EnhancedIdeology.ConversionPace.Tip>
   <EnhancedIdeology.ConversionCertaintyKnock>Mất độ chắc chắn khi cố cải đạo: {0}</EnhancedIdeology.ConversionCertaintyKnock>
-  <EnhancedIdeology.ConversionCertaintyKnock.Tip>Khi người hướng đạo thắng tranh luận cải đạo nhưng không lập tức thay đổi nhân vật, độ chắc chắn của họ được nhân với hệ số này. 1x = nhân vật 80% chắc chắn giữ nguyên ở 80%; 0.8x = nhân vật 80% giảm xuống 64%. Thấp hơn = lần cố cải đạo có tác động mạnh hơn.</EnhancedIdeology.ConversionCertaintyKnock.Tip>
+  <EnhancedIdeology.ConversionCertaintyKnock.Tip>Khi một lần cố cải đạo thành công nhưng không lập tức thay đổi nhân vật, độ chắc chắn của họ được nhân với hệ số này. 0.8x = nhân vật 80% chắc chắn giảm xuống 64%. Thấp hơn = lần cố cải đạo có tác động mạnh hơn. Nghi lễ cải đạo áp dụng hệ số này hai lần cho mỗi bậc kết quả khi thành công, và nghịch đảo của nó một lần cho mỗi bậc khi thất bại.</EnhancedIdeology.ConversionCertaintyKnock.Tip>
   <EnhancedIdeology.ConversionReach>Phạm vi cải đạo</EnhancedIdeology.ConversionReach>
   <EnhancedIdeology.ConversionReach.Tip>Những tín ngưỡng mà nhân vật có thể tự chuyển sang, hoặc tìm đến khi khủng hoảng đức tin.</EnhancedIdeology.ConversionReach.Tip>
   <EnhancedIdeology.ConversionReach.Global>Toàn cầu</EnhancedIdeology.ConversionReach.Global>

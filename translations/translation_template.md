@@ -110,7 +110,7 @@
 | `EnhancedIdeology.ConversionPace` | Conversion pace: {0} |  |
 | `EnhancedIdeology.ConversionPace.Tip` | How quickly pawns abandon a poorly-fitting faith on their own, relative to default. Higher = spontaneous conversions are more likely. |  |
 | `EnhancedIdeology.ConversionCertaintyKnock` | Conversion attempt Certainty loss: {0} |  |
-| `EnhancedIdeology.ConversionCertaintyKnock.Tip` | When a moral guide wins a conversion debate but doesn't immediately flip the pawn, their certainty is multiplied by this. 1x = an 80%-certain pawn stays at 80%; 0.8x = an 80%-certain pawn drops to 64%. Lower = conversion attempts more impactful. |  |
+| `EnhancedIdeology.ConversionCertaintyKnock.Tip` | During a conversion attempt, if it's successful but doesn't immediately flip the pawn, multiply by this. 0.8x = an 80%-certain pawn drops to 64%. Lower = conversion attempts more impactful. Conversion rituals apply this twice per outcome step on success, and its inverse once per step on failure. |  |
 | `EnhancedIdeology.ConversionReach` | Conversion reach |  |
 | `EnhancedIdeology.ConversionReach.Tip` | Which ideoligions a pawn can drift into on their own, or turn to in a crisis of faith. |  |
 | `EnhancedIdeology.ConversionReach.Global` | Global |  |

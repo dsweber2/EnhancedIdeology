@@ -110,7 +110,7 @@
 | `EnhancedIdeology.ConversionPace` | Conversion pace: {0} | 改宗ペース: {0} |
 | `EnhancedIdeology.ConversionPace.Tip` | How quickly pawns abandon a poorly-fitting faith on their own, relative to default. Higher = spontaneous conversions are more likely. | ポーンが自発的に合わない信仰を捨てる速さ（デフォルト比）。高いほど自発的な改宗が起こりやすい。 |
 | `EnhancedIdeology.ConversionCertaintyKnock` | Conversion attempt Certainty loss: {0} | 改宗試みによる信仰度低下: {0} |
-| `EnhancedIdeology.ConversionCertaintyKnock.Tip` | When a moral guide wins a conversion debate but doesn't immediately flip the pawn, their certainty is multiplied by this. 1x = an 80%-certain pawn stays at 80%; 0.8x = an 80%-certain pawn drops to 64%. Lower = conversion attempts more impactful. | 道徳的指導者が改宗議論に勝ってもポーンがすぐに改宗しない場合、信仰度がこの値で乗算される。1x=80%信仰度のポーンが80%のまま。0.8x=80%が64%に低下。低いほど改宗試みの影響が大きい。 |
+| `EnhancedIdeology.ConversionCertaintyKnock.Tip` | During a conversion attempt, if it's successful but doesn't immediately flip the pawn, multiply by this. 0.8x = an 80%-certain pawn drops to 64%. Lower = conversion attempts more impactful. Conversion rituals apply this twice per outcome step on success, and its inverse once per step on failure. | 改宗試みが成功してもポーンがすぐに改宗しない場合、信仰度がこの値で乗算される。0.8x=80%信仰度のポーンが64%に低下。低いほど改宗試みの影響が大きい。改宗儀式は成功時に結果の段階ごとに2回この値を適用し、失敗時には段階ごとに1回その逆数を適用する。 |
 | `EnhancedIdeology.ConversionReach` | Conversion reach | 改宗の範囲 |
 | `EnhancedIdeology.ConversionReach.Tip` | Which ideoligions a pawn can drift into on their own, or turn to in a crisis of faith. | ポーンが自然に移る、または信仰の危機の際に頼ることができる思想。 |
 | `EnhancedIdeology.ConversionReach.Global` | Global | 全体 |

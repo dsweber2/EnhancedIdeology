@@ -222,7 +222,8 @@ The derivation and plots are in `analysis/conviction_valley.py`.
 - **The moral guide's Reassure ability** is the same-faith mirror: it pulls the target's most heterodox stances back toward the faith and raises certainty.
   A guide can reassure themselves.
 - **Rituals** with the belief-reinforcement outcome move every participant toward orthodoxy and full conviction on a good result, and away on a bad one.
-  The conversion ritual pulls the convertee's stances strongly toward the ritual's faith and checks conversion.
+  The conversion ritual pulls the convertee's stances strongly toward the ritual's faith, knocks certainty by the conversion knock squared per positivity step (Effective ×0.64, Masterful ×0.41 at the default 0.8), and checks conversion.
+  A bad conversion ritual entrenches the convertee in their own faith at 1.5× ritual strength and divides certainty by the knock once per step (Ineffective ×1.25, Terrible ×1.56).
 - **Books** carry conviction like a pawn, taken from their author.
   Reading walks each issue along the conviction valley toward the book's rung, by an arc per tick of the reading gain times the book's conviction on that issue.
   A book of one's own faith pulls a drifted stance back to orthodoxy, then hardens it toward full conviction, as contemplation does.

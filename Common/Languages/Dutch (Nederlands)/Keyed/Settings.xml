@@ -22,7 +22,7 @@
   <EnhancedIdeology.ConversionPace>Bekeringtempo: {0}</EnhancedIdeology.ConversionPace>
   <EnhancedIdeology.ConversionPace.Tip>Hoe snel pionnen vanzelf een slecht passend geloof verlaten, ten opzichte van de standaardwaarde. Hoger = spontane bekeringen zijn waarschijnlijker.</EnhancedIdeology.ConversionPace.Tip>
   <EnhancedIdeology.ConversionCertaintyKnock>Zekerheidsverlies bij bekeringspoging: {0}</EnhancedIdeology.ConversionCertaintyKnock>
-  <EnhancedIdeology.ConversionCertaintyKnock.Tip>Wanneer een morele gids een bekeringsdebat wint maar de pion niet direct bekeert, wordt diens zekerheid hiermee vermenigvuldigd. 1x = een pion met 80% zekerheid blijft op 80%; 0,8x = een pion met 80% zekerheid daalt naar 64%. Lager = bekeringspogingen hebben meer impact.</EnhancedIdeology.ConversionCertaintyKnock.Tip>
+  <EnhancedIdeology.ConversionCertaintyKnock.Tip>Wanneer een bekeringspoging slaagt maar de pion niet direct bekeert, wordt diens zekerheid hiermee vermenigvuldigd. 0,8x = een pion met 80% zekerheid daalt naar 64%. Lager = bekeringspogingen hebben meer impact. Bekeringsrituelen passen dit bij succes twee keer per uitkomststap toe, en bij mislukking het omgekeerde één keer per stap.</EnhancedIdeology.ConversionCertaintyKnock.Tip>
   <EnhancedIdeology.ConversionReach>Bekeringsbereik</EnhancedIdeology.ConversionReach>
   <EnhancedIdeology.ConversionReach.Tip>Naar welke ideoligieën een pion uit zichzelf kan overstappen, of zich in een geloofskrisis kan wenden.</EnhancedIdeology.ConversionReach.Tip>
   <EnhancedIdeology.ConversionReach.Global>Globaal</EnhancedIdeology.ConversionReach.Global>

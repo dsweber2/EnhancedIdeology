@@ -22,7 +22,7 @@
   <EnhancedIdeology.ConversionPace>Темп обращения: {0}</EnhancedIdeology.ConversionPace>
   <EnhancedIdeology.ConversionPace.Tip>Насколько быстро персонажи самостоятельно отказываются от плохо подходящей веры относительно стандарта. Выше = спонтанные обращения более вероятны.</EnhancedIdeology.ConversionPace.Tip>
   <EnhancedIdeology.ConversionCertaintyKnock>Потеря уверенности при попытке обращения: {0}</EnhancedIdeology.ConversionCertaintyKnock>
-  <EnhancedIdeology.ConversionCertaintyKnock.Tip>Когда моральный наставник побеждает в споре об обращении, но не переворачивает персонажа немедленно, его уверенность умножается на это значение. 1x = персонаж с 80% уверенностью остаётся на 80%; 0.8x = персонаж с 80% падает до 64%. Ниже = попытки обращения более действенны.</EnhancedIdeology.ConversionCertaintyKnock.Tip>
+  <EnhancedIdeology.ConversionCertaintyKnock.Tip>Когда попытка обращения успешна, но не обращает персонажа немедленно, его уверенность умножается на это значение. 0.8x = персонаж с 80% уверенностью падает до 64%. Ниже = попытки обращения более действенны. Ритуалы обращения применяют его дважды за каждую ступень исхода при успехе и обратное значение один раз за ступень при неудаче.</EnhancedIdeology.ConversionCertaintyKnock.Tip>
   <EnhancedIdeology.ConversionReach>Охват обращения</EnhancedIdeology.ConversionReach>
   <EnhancedIdeology.ConversionReach.Tip>В какие идеолигии персонаж может перейти сам или к каким обратиться во время кризиса веры.</EnhancedIdeology.ConversionReach.Tip>
   <EnhancedIdeology.ConversionReach.Global>Глобально</EnhancedIdeology.ConversionReach.Global>

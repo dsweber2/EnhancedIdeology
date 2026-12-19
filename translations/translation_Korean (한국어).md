@@ -110,7 +110,7 @@
 | `EnhancedIdeology.ConversionPace` | Conversion pace: {0} | 교화 속도: {0} |
 | `EnhancedIdeology.ConversionPace.Tip` | How quickly pawns abandon a poorly-fitting faith on their own, relative to default. Higher = spontaneous conversions are more likely. | 폰이 잘 맞지 않는 사상을 스스로 얼마나 빠르게 떠나는지, 기본값 대비. 높을수록 = 자발적 교화가 더 일어나기 쉽습니다. |
 | `EnhancedIdeology.ConversionCertaintyKnock` | Conversion attempt Certainty loss: {0} | 교화 시도 믿음 손실: {0} |
-| `EnhancedIdeology.ConversionCertaintyKnock.Tip` | When a moral guide wins a conversion debate but doesn't immediately flip the pawn, their certainty is multiplied by this. 1x = an 80%-certain pawn stays at 80%; 0.8x = an 80%-certain pawn drops to 64%. Lower = conversion attempts more impactful. | 도덕적 지도자가 교화 토론에서 이겼지만 폰이 즉시 전향하지 않을 때, 믿음에 이 값을 곱합니다. 1x = 80% 믿음의 폰은 80%를 유지; 0.8x = 80% 믿음의 폰은 64%로 하락. 낮을수록 = 교화 시도의 영향이 더 큽니다. |
+| `EnhancedIdeology.ConversionCertaintyKnock.Tip` | During a conversion attempt, if it's successful but doesn't immediately flip the pawn, multiply by this. 0.8x = an 80%-certain pawn drops to 64%. Lower = conversion attempts more impactful. Conversion rituals apply this twice per outcome step on success, and its inverse once per step on failure. | 교화 시도가 성공했지만 폰이 즉시 전향하지 않을 때, 믿음에 이 값을 곱합니다. 0.8x = 80% 믿음의 폰은 64%로 하락. 낮을수록 = 교화 시도의 영향이 더 큽니다. 교화 의식은 성공 시 결과 단계마다 이 값을 두 번 적용하고, 실패 시 단계마다 역수를 한 번 적용합니다. |
 | `EnhancedIdeology.ConversionReach` | Conversion reach | 교화 범위 |
 | `EnhancedIdeology.ConversionReach.Tip` | Which ideoligions a pawn can drift into on their own, or turn to in a crisis of faith. | 폰이 스스로 옮겨 가거나 신앙의 위기 때 기댈 수 있는 사상. |
 | `EnhancedIdeology.ConversionReach.Global` | Global | 전역 |

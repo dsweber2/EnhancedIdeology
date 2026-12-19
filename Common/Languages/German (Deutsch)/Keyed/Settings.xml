@@ -22,7 +22,7 @@
   <EnhancedIdeology.ConversionPace>Bekehrungstempo: {0}</EnhancedIdeology.ConversionPace>
   <EnhancedIdeology.ConversionPace.Tip>Wie schnell Kolonisten von selbst einen schlecht passenden Glauben aufgeben, relativ zur Standardeinstellung. Höher = spontane Bekehrungen sind wahrscheinlicher.</EnhancedIdeology.ConversionPace.Tip>
   <EnhancedIdeology.ConversionCertaintyKnock>Glaubensverlust bei Bekehrungsversuch: {0}</EnhancedIdeology.ConversionCertaintyKnock>
-  <EnhancedIdeology.ConversionCertaintyKnock.Tip>Wenn ein Moralführer eine Bekehrungsdebatte gewinnt, aber den Kolonisten nicht sofort bekehrt, wird dessen Glaube mit diesem Wert multipliziert. 1x = ein Kolonist mit 80% Glaube bleibt bei 80%; 0,8x = er fällt auf 64%. Niedriger = Bekehrungsversuche wirkungsvoller.</EnhancedIdeology.ConversionCertaintyKnock.Tip>
+  <EnhancedIdeology.ConversionCertaintyKnock.Tip>Wenn ein Bekehrungsversuch gelingt, den Kolonisten aber nicht sofort bekehrt, wird dessen Glaube mit diesem Wert multipliziert. 0,8x = ein Kolonist mit 80% Glaube fällt auf 64%. Niedriger = Bekehrungsversuche wirkungsvoller. Bekehrungsrituale wenden ihn bei Erfolg zweimal pro Ergebnisstufe an, bei Misserfolg seinen Kehrwert einmal pro Stufe.</EnhancedIdeology.ConversionCertaintyKnock.Tip>
   <EnhancedIdeology.ConversionReach>Bekehrungsreichweite</EnhancedIdeology.ConversionReach>
   <EnhancedIdeology.ConversionReach.Tip>Zu welchen Ideologien ein Kolonist von selbst wechseln oder sich in einer Glaubenskrise wenden kann.</EnhancedIdeology.ConversionReach.Tip>
   <EnhancedIdeology.ConversionReach.Global>Global</EnhancedIdeology.ConversionReach.Global>

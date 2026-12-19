@@ -22,7 +22,7 @@
   <EnhancedIdeology.ConversionPace>教化速度：{0}</EnhancedIdeology.ConversionPace>
   <EnhancedIdeology.ConversionPace.Tip>棋子自发放弃不适合信仰的速度（相对于默认值）。越高则自发转化越容易发生。</EnhancedIdeology.ConversionPace.Tip>
   <EnhancedIdeology.ConversionCertaintyKnock>教化尝试认可度损失：{0}</EnhancedIdeology.ConversionCertaintyKnock>
-  <EnhancedIdeology.ConversionCertaintyKnock.Tip>道德向导赢得教化辩论但未立即转化棋子时，对方认可度乘以此系数。1倍=认可度80%的棋子保持80%；0.8倍=认可度80%的棋子降至64%。越低则教化尝试影响越大。</EnhancedIdeology.ConversionCertaintyKnock.Tip>
+  <EnhancedIdeology.ConversionCertaintyKnock.Tip>教化尝试成功但未立即转化棋子时，对方认可度乘以此系数。0.8倍=认可度80%的棋子降至64%。越低则教化尝试影响越大。教化仪式成功时每级结果应用此系数两次，失败时每级应用其倒数一次。</EnhancedIdeology.ConversionCertaintyKnock.Tip>
   <EnhancedIdeology.ConversionReach>教化范围</EnhancedIdeology.ConversionReach>
   <EnhancedIdeology.ConversionReach.Tip>角色可自行转向、或在信仰危机中投向哪些文化。</EnhancedIdeology.ConversionReach.Tip>
   <EnhancedIdeology.ConversionReach.Global>全局</EnhancedIdeology.ConversionReach.Global>

@@ -22,7 +22,7 @@
   <EnhancedIdeology.ConversionPace>Ritmo di conversione: {0}</EnhancedIdeology.ConversionPace>
   <EnhancedIdeology.ConversionPace.Tip>Quanto velocemente i pedoni abbandonano da soli una fede poco adatta, rispetto all'impostazione predefinita. Più alto = le conversioni spontanee sono più probabili.</EnhancedIdeology.ConversionPace.Tip>
   <EnhancedIdeology.ConversionCertaintyKnock>Perdita di certezza per tentativo di conversione: {0}</EnhancedIdeology.ConversionCertaintyKnock>
-  <EnhancedIdeology.ConversionCertaintyKnock.Tip>Quando una guida morale vince un dibattito di conversione ma non converte immediatamente il pedone, la sua certezza viene moltiplicata per questo valore. 1x = un pedone all'80% di certezza rimane all'80%; 0,8x = scende al 64%. Più basso = i tentativi di conversione sono più incisivi.</EnhancedIdeology.ConversionCertaintyKnock.Tip>
+  <EnhancedIdeology.ConversionCertaintyKnock.Tip>Quando un tentativo di conversione riesce ma non converte immediatamente il pedone, la sua certezza viene moltiplicata per questo valore. 0,8x = un pedone all'80% di certezza scende al 64%. Più basso = i tentativi di conversione sono più incisivi. I rituali di conversione lo applicano due volte per ogni grado di esito in caso di successo, e il suo inverso una volta per grado in caso di fallimento.</EnhancedIdeology.ConversionCertaintyKnock.Tip>
   <EnhancedIdeology.ConversionReach>Portata della conversione</EnhancedIdeology.ConversionReach>
   <EnhancedIdeology.ConversionReach.Tip>Le ideoligioni verso cui un pedone può spostarsi da solo, o a cui rivolgersi in una crisi di fede.</EnhancedIdeology.ConversionReach.Tip>
   <EnhancedIdeology.ConversionReach.Global>Globale</EnhancedIdeology.ConversionReach.Global>

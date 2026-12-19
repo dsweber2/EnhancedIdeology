@@ -22,7 +22,7 @@
   <EnhancedIdeology.ConversionPace>Rythme de conversion : {0}</EnhancedIdeology.ConversionPace>
   <EnhancedIdeology.ConversionPace.Tip>Vitesse à laquelle les colons abandonnent d'eux-mêmes une foi mal adaptée, par rapport au défaut. Plus élevé = conversions spontanées plus fréquentes.</EnhancedIdeology.ConversionPace.Tip>
   <EnhancedIdeology.ConversionCertaintyKnock>Perte de certitude lors d'une tentative de conversion : {0}</EnhancedIdeology.ConversionCertaintyKnock>
-  <EnhancedIdeology.ConversionCertaintyKnock.Tip>Quand un guide moral remporte un débat de conversion sans convertir immédiatement, la certitude est multipliée par cette valeur. 1x = un colon à 80% reste à 80% ; 0,8x = il tombe à 64%. Plus bas = tentatives plus percutantes.</EnhancedIdeology.ConversionCertaintyKnock.Tip>
+  <EnhancedIdeology.ConversionCertaintyKnock.Tip>Quand une tentative de conversion réussit sans convertir immédiatement, la certitude est multipliée par cette valeur. 0,8x = un colon à 80% tombe à 64%. Plus bas = tentatives plus percutantes. Les rituels de conversion l'appliquent deux fois par palier de résultat en cas de succès, et son inverse une fois par palier en cas d'échec.</EnhancedIdeology.ConversionCertaintyKnock.Tip>
   <EnhancedIdeology.ConversionReach>Portée de conversion</EnhancedIdeology.ConversionReach>
   <EnhancedIdeology.ConversionReach.Tip>Les idéoligions vers lesquelles un colon peut glisser de lui-même, ou se tourner lors d'une crise de foi.</EnhancedIdeology.ConversionReach.Tip>
   <EnhancedIdeology.ConversionReach.Global>Globale</EnhancedIdeology.ConversionReach.Global>

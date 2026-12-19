@@ -22,7 +22,7 @@
   <EnhancedIdeology.ConversionPace>改宗ペース: {0}</EnhancedIdeology.ConversionPace>
   <EnhancedIdeology.ConversionPace.Tip>ポーンが自発的に合わない信仰を捨てる速さ（デフォルト比）。高いほど自発的な改宗が起こりやすい。</EnhancedIdeology.ConversionPace.Tip>
   <EnhancedIdeology.ConversionCertaintyKnock>改宗試みによる信仰度低下: {0}</EnhancedIdeology.ConversionCertaintyKnock>
-  <EnhancedIdeology.ConversionCertaintyKnock.Tip>道徳的指導者が改宗議論に勝ってもポーンがすぐに改宗しない場合、信仰度がこの値で乗算される。1x=80%信仰度のポーンが80%のまま。0.8x=80%が64%に低下。低いほど改宗試みの影響が大きい。</EnhancedIdeology.ConversionCertaintyKnock.Tip>
+  <EnhancedIdeology.ConversionCertaintyKnock.Tip>改宗試みが成功してもポーンがすぐに改宗しない場合、信仰度がこの値で乗算される。0.8x=80%信仰度のポーンが64%に低下。低いほど改宗試みの影響が大きい。改宗儀式は成功時に結果の段階ごとに2回この値を適用し、失敗時には段階ごとに1回その逆数を適用する。</EnhancedIdeology.ConversionCertaintyKnock.Tip>
   <EnhancedIdeology.ConversionReach>改宗の範囲</EnhancedIdeology.ConversionReach>
   <EnhancedIdeology.ConversionReach.Tip>ポーンが自然に移る、または信仰の危機の際に頼ることができる思想。</EnhancedIdeology.ConversionReach.Tip>
   <EnhancedIdeology.ConversionReach.Global>全体</EnhancedIdeology.ConversionReach.Global>

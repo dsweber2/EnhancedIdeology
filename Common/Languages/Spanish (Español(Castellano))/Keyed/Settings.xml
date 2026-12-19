@@ -22,7 +22,7 @@
   <EnhancedIdeology.ConversionPace>Ritmo de conversión: {0}</EnhancedIdeology.ConversionPace>
   <EnhancedIdeology.ConversionPace.Tip>Qué tan rápido abandonan los peones por sí solos una fe que no encaja, en relación al valor por defecto. Mayor = conversiones espontáneas más probables.</EnhancedIdeology.ConversionPace.Tip>
   <EnhancedIdeology.ConversionCertaintyKnock>Pérdida de certeza por intento de conversión: {0}</EnhancedIdeology.ConversionCertaintyKnock>
-  <EnhancedIdeology.ConversionCertaintyKnock.Tip>Cuando un guía moral gana un debate de conversión sin convertir al peón de inmediato, su certeza se multiplica por este valor. 1x = un peón con 80% de certeza permanece al 80%; 0.8x = cae al 64%. Menor = intentos de conversión más impactantes.</EnhancedIdeology.ConversionCertaintyKnock.Tip>
+  <EnhancedIdeology.ConversionCertaintyKnock.Tip>Cuando un intento de conversión tiene éxito pero no convierte al peón de inmediato, su certeza se multiplica por este valor. 0.8x = un peón con 80% de certeza cae al 64%. Menor = intentos de conversión más impactantes. Los rituales de conversión lo aplican dos veces por cada grado de resultado si tienen éxito, y su inverso una vez por grado si fracasan.</EnhancedIdeology.ConversionCertaintyKnock.Tip>
   <EnhancedIdeology.ConversionReach>Alcance de conversión</EnhancedIdeology.ConversionReach>
   <EnhancedIdeology.ConversionReach.Tip>A qué ideoligiones puede pasarse un peón por sí mismo, o a cuáles recurrir en una crisis de fe.</EnhancedIdeology.ConversionReach.Tip>
   <EnhancedIdeology.ConversionReach.Global>Global</EnhancedIdeology.ConversionReach.Global>

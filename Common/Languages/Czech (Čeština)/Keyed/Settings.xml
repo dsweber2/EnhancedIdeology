@@ -22,7 +22,7 @@
   <EnhancedIdeology.ConversionPace>Tempo konverze: {0}</EnhancedIdeology.ConversionPace>
   <EnhancedIdeology.ConversionPace.Tip>Jak rychle pawni sami opouštějí nevyhovující víru, relativně k výchozí hodnotě. Vyšší = spontánní konverze jsou pravděpodobnější.</EnhancedIdeology.ConversionPace.Tip>
   <EnhancedIdeology.ConversionCertaintyKnock>Ztráta jistoty při pokusu o konverzi: {0}</EnhancedIdeology.ConversionCertaintyKnock>
-  <EnhancedIdeology.ConversionCertaintyKnock.Tip>Když morální průvodce vyhraje konverzní debatu, ale pawn se okamžitě nepřevede, jeho jistota se vynásobí touto hodnotou. 1× = pawn s 80% jistotou zůstane na 80 %; 0,8× = pawn s 80% jistotou klesne na 64 %. Nižší = pokusy o konverzi jsou účinnější.</EnhancedIdeology.ConversionCertaintyKnock.Tip>
+  <EnhancedIdeology.ConversionCertaintyKnock.Tip>Při pokusu o konverzi, který uspěje, ale pawna okamžitě nepřevede, se jeho jistota vynásobí touto hodnotou. 0,8× = pawn s 80% jistotou klesne na 64 %. Nižší = pokusy o konverzi jsou účinnější. Konverzní rituály ji při úspěchu použijí dvakrát za každý stupeň výsledku a při neúspěchu jednou za stupeň její převrácenou hodnotu.</EnhancedIdeology.ConversionCertaintyKnock.Tip>
   <EnhancedIdeology.ConversionReach>Dosah konverze</EnhancedIdeology.ConversionReach>
   <EnhancedIdeology.ConversionReach.Tip>Ke kterým ideobožstvím může pawn sám přejít nebo se k nim obrátit v krizi víry.</EnhancedIdeology.ConversionReach.Tip>
   <EnhancedIdeology.ConversionReach.Global>Globální</EnhancedIdeology.ConversionReach.Global>

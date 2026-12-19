@@ -57,6 +57,7 @@
     <Compile Include="../Source/Precepts/TraitIssueLinks.cs" />
     <Compile Include="../Source/Interactions/InteractionWorker_AdvancedConversionAttempt.cs" />
     <Compile Include="../Source/Interactions/AbilityConversion.cs" />
+    <Compile Include="../Source/Rituals/ConversionRitual.cs" />
     <Compile Include="../Source/Precepts/ConvictionMath.cs" />
     <Compile Include="../Source/Interactions/AbilityReassure.cs" />
     <Compile Include="../Source/Interactions/InteractionWorker_IdeologicalDebateMeme.cs" />

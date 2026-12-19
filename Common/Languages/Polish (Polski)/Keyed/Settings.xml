@@ -22,7 +22,7 @@
   <EnhancedIdeology.ConversionPace>Tempo nawrócenia: {0}</EnhancedIdeology.ConversionPace>
   <EnhancedIdeology.ConversionPace.Tip>Jak szybko piony same porzucają słabo pasującą wiarę, względem wartości domyślnej. Wyższe = spontaniczne nawrócenia są częstsze.</EnhancedIdeology.ConversionPace.Tip>
   <EnhancedIdeology.ConversionCertaintyKnock>Utrata pewności przy próbie nawrócenia: {0}</EnhancedIdeology.ConversionCertaintyKnock>
-  <EnhancedIdeology.ConversionCertaintyKnock.Tip>Gdy przewodnik moralny wygra debatę nawrócenia, ale pion natychmiast nie zmienia wiary, jego pewność jest mnożona przez tę wartość. 1x = pion o 80% pewności pozostaje na 80%; 0,8x = spada do 64%. Niższe = próby nawrócenia mają większy efekt.</EnhancedIdeology.ConversionCertaintyKnock.Tip>
+  <EnhancedIdeology.ConversionCertaintyKnock.Tip>Gdy próba nawrócenia się powiedzie, ale pion natychmiast nie zmieni wiary, jego pewność jest mnożona przez tę wartość. 0,8x = pion o 80% pewności spada do 64%. Niższe = próby nawrócenia mają większy efekt. Rytuały nawrócenia stosują ją dwukrotnie na każdy stopień wyniku przy sukcesie, a przy porażce raz na stopień jej odwrotność.</EnhancedIdeology.ConversionCertaintyKnock.Tip>
   <EnhancedIdeology.ConversionReach>Zasięg nawrócenia</EnhancedIdeology.ConversionReach>
   <EnhancedIdeology.ConversionReach.Tip>Na które ideologie pion może sam przejść lub zwrócić się ku nim w kryzysie wiary.</EnhancedIdeology.ConversionReach.Tip>
   <EnhancedIdeology.ConversionReach.Global>Globalny</EnhancedIdeology.ConversionReach.Global>

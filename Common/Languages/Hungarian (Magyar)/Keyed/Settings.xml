@@ -22,7 +22,7 @@
   <EnhancedIdeology.ConversionPace>Áttérítési ütem: {0}</EnhancedIdeology.ConversionPace>
   <EnhancedIdeology.ConversionPace.Tip>Milyen gyorsan hagynak fel a karakterek önként egy nem illő hittel az alapértékhez képest. Magasabb = spontán áttérések valószínűbbek.</EnhancedIdeology.ConversionPace.Tip>
   <EnhancedIdeology.ConversionCertaintyKnock>Áttérítési kísérlet meggyőződés-vesztesége: {0}</EnhancedIdeology.ConversionCertaintyKnock>
-  <EnhancedIdeology.ConversionCertaintyKnock.Tip>Ha az erkölcsi vezető megnyeri az áttérítési vitát, de a karakter nem tér át azonnal, a meggyőződésük ezzel szorzódik. 1x = egy 80%-os meggyőződésű karakter 80%-on marad; 0,8x = 80%-ról 64%-ra esik. Alacsonyabb = az áttérítési kísérletek hatásosabbak.</EnhancedIdeology.ConversionCertaintyKnock.Tip>
+  <EnhancedIdeology.ConversionCertaintyKnock.Tip>Ha egy áttérítési kísérlet sikeres, de a karakter nem tér át azonnal, a meggyőződése ezzel szorzódik. 0,8x = egy 80%-os meggyőződésű karakter 64%-ra esik. Alacsonyabb = az áttérítési kísérletek hatásosabbak. Az áttérítési rituálék siker esetén eredményfokozatonként kétszer alkalmazzák, kudarc esetén fokozatonként egyszer a reciprokát.</EnhancedIdeology.ConversionCertaintyKnock.Tip>
   <EnhancedIdeology.ConversionReach>Áttérítés hatóköre</EnhancedIdeology.ConversionReach>
   <EnhancedIdeology.ConversionReach.Tip>Mely ideológiákra térhet át egy karakter magától, vagy fordulhat hiterősis idején.</EnhancedIdeology.ConversionReach.Tip>
   <EnhancedIdeology.ConversionReach.Global>Globális</EnhancedIdeology.ConversionReach.Global>

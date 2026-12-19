@@ -110,7 +110,7 @@
 | `EnhancedIdeology.ConversionPace` | Conversion pace: {0} | 皈依速度：{0} |
 | `EnhancedIdeology.ConversionPace.Tip` | How quickly pawns abandon a poorly-fitting faith on their own, relative to default. Higher = spontaneous conversions are more likely. | 棋子自發放棄不合適信仰的速度，相對於預設值。數值越高，自發皈依越可能發生。 |
 | `EnhancedIdeology.ConversionCertaintyKnock` | Conversion attempt Certainty loss: {0} | 皈依嘗試感悟損失：{0} |
-| `EnhancedIdeology.ConversionCertaintyKnock.Tip` | When a moral guide wins a conversion debate but doesn't immediately flip the pawn, their certainty is multiplied by this. 1x = an 80%-certain pawn stays at 80%; 0.8x = an 80%-certain pawn drops to 64%. Lower = conversion attempts more impactful. | 當道德引導者贏得皈依辯論但棋子未立即轉變時，其感悟乘以此係數。1倍＝感悟80%的棋子維持80%；0.8倍＝感悟80%的棋子降至64%。數值越低，皈依嘗試影響越大。 |
+| `EnhancedIdeology.ConversionCertaintyKnock.Tip` | During a conversion attempt, if it's successful but doesn't immediately flip the pawn, multiply by this. 0.8x = an 80%-certain pawn drops to 64%. Lower = conversion attempts more impactful. Conversion rituals apply this twice per outcome step on success, and its inverse once per step on failure. | 皈依嘗試成功但棋子未立即轉變時，其感悟乘以此係數。0.8倍＝感悟80%的棋子降至64%。數值越低，皈依嘗試影響越大。皈依儀式成功時每級結果套用此係數兩次，失敗時每級套用其倒數一次。 |
 | `EnhancedIdeology.ConversionReach` | Conversion reach | 皈依範圍 |
 | `EnhancedIdeology.ConversionReach.Tip` | Which ideoligions a pawn can drift into on their own, or turn to in a crisis of faith. | 角色可自行轉向、或在信仰危機中投向哪些理念。 |
 | `EnhancedIdeology.ConversionReach.Global` | Global | 全域 |

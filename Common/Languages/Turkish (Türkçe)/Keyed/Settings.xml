@@ -22,7 +22,7 @@
   <EnhancedIdeology.ConversionPace>İhtidâ hızı: {0}</EnhancedIdeology.ConversionPace>
   <EnhancedIdeology.ConversionPace.Tip>Karakterlerin uymayan bir inancı kendi kendine ne kadar hızlı terk ettiği, varsayılana göre. Yüksek değer = kendiliğinden ihtidâlar daha olası.</EnhancedIdeology.ConversionPace.Tip>
   <EnhancedIdeology.ConversionCertaintyKnock>İhtidâ girişiminde iman kaybı: {0}</EnhancedIdeology.ConversionCertaintyKnock>
-  <EnhancedIdeology.ConversionCertaintyKnock.Tip>Ahlak rehberi bir ihtidâ tartışmasını kazandığında ama karakteri hemen döndüremediğinde, karakterin imanı bununla çarpılır. 1x = %80 imanlı karakter %80'de kalır; 0.8x = %80 imanlı karakter %64'e düşer. Düşük değer = ihtidâ girişimleri daha etkili.</EnhancedIdeology.ConversionCertaintyKnock.Tip>
+  <EnhancedIdeology.ConversionCertaintyKnock.Tip>Bir ihtidâ girişimi başarılı olup karakteri hemen döndüremediğinde, karakterin imanı bununla çarpılır. 0.8x = %80 imanlı karakter %64'e düşer. Düşük değer = ihtidâ girişimleri daha etkili. İhtidâ ritüelleri başarıda her sonuç kademesi için bunu iki kez, başarısızlıkta ise her kademe için tersini bir kez uygular.</EnhancedIdeology.ConversionCertaintyKnock.Tip>
   <EnhancedIdeology.ConversionReach>İhtidâ menzili</EnhancedIdeology.ConversionReach>
   <EnhancedIdeology.ConversionReach.Tip>Bir karakterin kendiliğinden geçebileceği ya da iman krizinde yöneleceği ideodinler.</EnhancedIdeology.ConversionReach.Tip>
   <EnhancedIdeology.ConversionReach.Global>Küresel</EnhancedIdeology.ConversionReach.Global>

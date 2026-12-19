@@ -22,7 +22,7 @@
   <EnhancedIdeology.ConversionPace>皈依速度：{0}</EnhancedIdeology.ConversionPace>
   <EnhancedIdeology.ConversionPace.Tip>棋子自發放棄不合適信仰的速度，相對於預設值。數值越高，自發皈依越可能發生。</EnhancedIdeology.ConversionPace.Tip>
   <EnhancedIdeology.ConversionCertaintyKnock>皈依嘗試感悟損失：{0}</EnhancedIdeology.ConversionCertaintyKnock>
-  <EnhancedIdeology.ConversionCertaintyKnock.Tip>當道德引導者贏得皈依辯論但棋子未立即轉變時，其感悟乘以此係數。1倍＝感悟80%的棋子維持80%；0.8倍＝感悟80%的棋子降至64%。數值越低，皈依嘗試影響越大。</EnhancedIdeology.ConversionCertaintyKnock.Tip>
+  <EnhancedIdeology.ConversionCertaintyKnock.Tip>皈依嘗試成功但棋子未立即轉變時，其感悟乘以此係數。0.8倍＝感悟80%的棋子降至64%。數值越低，皈依嘗試影響越大。皈依儀式成功時每級結果套用此係數兩次，失敗時每級套用其倒數一次。</EnhancedIdeology.ConversionCertaintyKnock.Tip>
   <EnhancedIdeology.ConversionReach>皈依範圍</EnhancedIdeology.ConversionReach>
   <EnhancedIdeology.ConversionReach.Tip>角色可自行轉向、或在信仰危機中投向哪些理念。</EnhancedIdeology.ConversionReach.Tip>
   <EnhancedIdeology.ConversionReach.Global>全域</EnhancedIdeology.ConversionReach.Global>

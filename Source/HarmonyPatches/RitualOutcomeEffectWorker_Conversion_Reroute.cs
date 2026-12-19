@@ -5,7 +5,7 @@ namespace EnhancedIdeology.HarmonyPatches;
 
 // Replace vanilla's certainty-offset conversion logic with our stance-based system.
 // The transpiler surgically removes the ideoCertaintyOffset if/else block (SetIdeo / OffsetCertainty)
-// and replaces it with a call to ApplyConversionRitual, which does the 4x stance pull + CheckConversion.
+// and replaces it with a call to ApplyConversionRitual, which hands off to Rituals/ConversionRitual.
 // Everything else in Apply — quality calculation, the letter, development points, participant memories — is
 // untouched.
 [HarmonyPatch(typeof(RitualOutcomeEffectWorker_Conversion), "Apply")]
@@ -74,73 +74,20 @@ internal static class RitualOutcomeEffectWorker_Conversion_Reroute
     }
 
     // Called in place of the vanilla SetIdeo / OffsetCertainty block.
-    // Positive outcome: pulls the convertee 4x toward the moralist's ideo orthodoxy on every Moral issue,
-    // then fires a conversion attempt with the moralist's ideo as the priority candidate.
-    // Negative outcome: standard 1x erosion on the convertee (moves away from orthodoxy, strength → 0).
     private static void ApplyConversionRitual(LordJob_Ritual jobRitual, RitualOutcomePossibility outcome)
     {
-        if (outcome.positivityIndex == 0)
-        {
-            return;
-        }
-
-        var moralist = jobRitual.PawnWithRole("moralist");
         var convertee = jobRitual.PawnWithRole("convertee");
         if (convertee == null || !convertee.RaceProps.Humanlike)
         {
             return;
         }
 
-        var comp = Current.Game.GetComponent<GameComponent_EnhancedIdeology>();
-        var ritualIdeo = moralist?.Ideo ?? jobRitual.Ritual?.ideo;
+        var ritualIdeo = jobRitual.PawnWithRole("moralist")?.Ideo ?? jobRitual.Ritual?.ideo;
         if (ritualIdeo == null)
         {
             return;
         }
 
-        var converteeTracker = comp.PawnTracker.EnsurePawnHasIdeoTracker(convertee);
-        var baseStep = ConvictionMath.RitualBaseArc
-            * Math.Abs(outcome.positivityIndex)
-            * CertaintyLoss.Factor(convertee);
-
-        var preceptSource = outcome.positivityIndex > 0 ? ritualIdeo.precepts : convertee.Ideo?.precepts;
-        if (preceptSource == null)
-        {
-            return;
-        }
-
-        foreach (var precept in preceptSource)
-        {
-            var issue = precept.def.issue;
-            if (issue == null || PreceptPolicy.CategoryOf(issue) != PreceptCategory.Moral)
-            {
-                continue;
-            }
-
-            float targetRank, targetStrength;
-            if (outcome.positivityIndex > 0)
-            {
-                targetRank = IssueStanceTracker.HeldRank(ritualIdeo, issue);
-                targetStrength = ConvictionScale.AbsoluteMaxConvictionStrength;
-            }
-            else
-            {
-                targetRank = ConvictionMath.AwayFromFaithRank(
-                    issue, IssueStanceTracker.HeldRank(convertee.Ideo!, issue), converteeTracker.IssueStances().First(s => s.issue == issue).rank);
-                targetStrength = ConvictionScale.AwayFromFaithStrength;
-            }
-
-            ConvictionMath.ApplyRitualPull(comp, convertee, issue, targetRank, targetStrength, baseStep * ConversionRitualMultiplier);
-        }
-
-        if (outcome.positivityIndex > 0)
-        {
-            var oldIdeo = convertee.Ideo!;
-            var oldRole = oldIdeo.GetRole(convertee);
-            if (converteeTracker.CheckConversion(ritualIdeo, noBreakdown: true) == ConversionOutcome.Success)
-                IdeoChangeNotifier.NotifyConversion(convertee, oldIdeo, oldRole, "EnhancedIdeology.IdeoChange.Ritual");
-        }
+        ConversionRitual.Apply(convertee, ritualIdeo, outcome.positivityIndex);
     }
-
-    private const float ConversionRitualMultiplier = 4f;
 }
