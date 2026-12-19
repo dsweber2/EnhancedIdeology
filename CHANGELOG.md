@@ -12,6 +12,8 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ### Fixed
 - A failed conversion ritual no longer weakens the convertee's belief in their own faith. It now entrenches them in it.
+- Cybranian - Ideology Biomes: biome precepts no longer give faiths an arbitrary stance on one shared "biomes" axis that skewed opinions and debates. They no longer affect structural opinion.
+- Cybranian - Ideology Milestones: milestones are treated like Heroes and no longer affect structural opinion.
 
 ## [1.4.0] - 2026-12-09
 

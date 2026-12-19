@@ -220,6 +220,11 @@ internal static partial class PreceptPolicy
         // Cybranian - Ideology Heroes: each precept is one named figure of the faith, like a relic or ritual.
         // A faith holds many at once, so the rungs are not a ladder.
         "Heroes",
+        // Cybranian - Ideology Milestones: same shape as Heroes, one named event of the faith's history per precept.
+        "Milestones",
+        // Cybranian - Ideology Biomes: each precept is one (biome, rung) pair, and a faith holds many at once, so
+        // one rank per issue is meaningless. See docs/cybranian-milestones-biomes.md.
+        "LifeInBiome",
         // Not locally installed — safe PositiveOnly default pending ladder verification.
         "VRE_AndroidsIssue",
     ];

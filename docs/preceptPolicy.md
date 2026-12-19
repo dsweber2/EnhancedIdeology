@@ -224,6 +224,9 @@ Not one-rung Moral after review:
 Also multi-rung (`KnownPositiveOnlyIssues`):
 - `MI_ConversionPower`, `MI_MeditationFocusGain`, `MI_PruningSpeed`: each rung needs one meme, so the opposing rungs never meet in a faith.
 - `WeaponProficiency` (`Approved` → `Encouraged` → `Exalted`): stronger versions of one stance, with no opposing rung, and an outsider does not object.
+- `Heroes`, `Milestones` (`Positive` / `Negative` / `Neutral`): each precept is one named figure or event of the faith, and a faith holds many at once.
+- `LifeInBiome` (`Prohibited` → `Required`): each precept is one (biome, rung) pair, and a faith holds many at once, so one rank per issue has no meaning.
+  The right model is a Special payload compare per shared biome; see [cybranian-milestones-biomes.md](cybranian-milestones-biomes.md).
 
 ## UniversalPositive
 

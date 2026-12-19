@@ -62,6 +62,9 @@ Committed work lives in [todo.md](todo.md); how the current system works is in [
 - **[Ideological Virtues](https://steamcommunity.com/sharedfiles/filedetails/?id=3459205505):** probably similar to the xenotype match.
 - **[Ideology: More Precepts](https://steamcommunity.com/sharedfiles/filedetails/?id=2559533848)**
 - **[Mort's Ideologies](https://steamcommunity.com/workshop/filedetails/?id=2935990253):** Conservationist/Polluter and Empiricism/Faith have structural terms; check the rest.
+- **[Ideology Biomes](https://steamcommunity.com/sharedfiles/filedetails/?id=3852869737):** `LifeInBiome` is PositiveOnly for now.
+  A Special payload compare per shared biome, like `Weapons`, would let biome disagreement count.
+  Per-biome ladders are the only way a pawn grows to like the biome they live in, but they cost much more; see [docs/cybranian-milestones-biomes.md](docs/cybranian-milestones-biomes.md).
 - **[Gender Works](https://steamcommunity.com/sharedfiles/filedetails/?id=3573504386)**
 - rimtalk integration (or something like it) to generate book text descriptions and/or debates
 
