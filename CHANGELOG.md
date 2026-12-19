@@ -7,6 +7,8 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+## [1.4.1] - 2026-12-19
+
 ### Changed
 - Conversion rituals now affect certainty. An Effective ritual cuts the convertee's certainty to 64% of its value and a Masterful one to 41% (twice the Convert ability's knock per step, tied to the same setting). An Ineffective ritual raises it by 25% and a Terrible one by 56%.
 
